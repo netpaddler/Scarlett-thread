@@ -6,7 +6,7 @@
     "notes": [
       "Each link joins a stop in one book to a stop in another. from is the earlier text and to is the later one. Both ids must already exist in the graph files. Nothing here adds or changes a stop.",
       "type is one of quotation, fulfillment, allusion, typology, same_passage.",
-      "quotation: the later writer quotes the earlier words and says so. fulfillment: the New Testament states that the earlier word came true. allusion: shared wording with no citation formula. The note gives the wording on both sides.",
+      "quotation: the later writer quotes the earlier words and says so. fulfillment: a later passage states that the earlier word came true. allusion: shared wording with no citation formula. The note gives the wording on both sides.",
       "typology is interpretive. It is drawn dashed, the note says what Scripture does and does not state, and it is hidden by the same switch that hides the other interpretive lines.",
       "same_passage: two books each have a stop on the same passage. It is not a claim about fulfillment.",
       "Quotes are short ESV excerpts. Write ranges with the word to, never with a dash.",
@@ -20,7 +20,7 @@
     },
     "fulfillment": {
       "label": "Fulfilled",
-      "gloss": "The New Testament says the earlier word came true."
+      "gloss": "A later passage says the earlier word came true."
     },
     "allusion": {
       "label": "Echoed",
@@ -288,6 +288,238 @@
       "type": "typology",
       "refs": ["Luke 2:7", "Revelation 12:5", "Revelation 19:15"],
       "note": "John sees a woman in heaven: \"She gave birth to a male child, one who is to rule all the nations with a rod of iron\". Revelation 19:15 says the same of the rider called The Word of God, so most readers take the child to be Jesus. The vision is a picture and not a retelling of the night in Bethlehem. It moves straight from the birth to the child being caught up to God's throne. Readers also differ on who the woman is. This line is marked as interpretive."
+    },
+    {
+      "id": "x_ez1_same",
+      "from": "ez_call",
+      "to": "rvo_ezekiel1",
+      "type": "same_passage",
+      "refs": ["Ezekiel 1:1-28"],
+      "note": "Both books have a stop on Ezekiel's vision by the Chebar canal. The Ezekiel book reads it as the prophet's call. The Revelation book sets it beside John's vision of the throne in Revelation 4."
+    },
+    {
+      "id": "x_ez47_same",
+      "from": "ez_river",
+      "to": "rvo_ezekiel47",
+      "type": "same_passage",
+      "refs": ["Ezekiel 47:1-12"],
+      "note": "Both books have a stop on the river that flows from the temple. The Ezekiel book reads it within the temple vision. The Revelation book sets it beside the river of the water of life in Revelation 22."
+    },
+    {
+      "id": "x_ezrev21_same",
+      "from": "ezn_rev21",
+      "to": "rv_new_creation",
+      "type": "same_passage",
+      "refs": ["Revelation 21:1-3", "Revelation 21:10-27"],
+      "note": "The Ezekiel book ends its New Testament path at John's vision of the holy city. The Revelation book has that vision as a stop of its own."
+    },
+    {
+      "id": "x_ezrev22_same",
+      "from": "ezn_rev21",
+      "to": "rv_river",
+      "type": "same_passage",
+      "refs": ["Revelation 22:1-5"],
+      "note": "The Ezekiel stop on John's city includes the river of the water of life. The Revelation book has the river as a stop of its own."
+    },
+    {
+      "id": "x_ezrev20_same",
+      "from": "ezn_rev20",
+      "to": "rv_millennium",
+      "type": "same_passage",
+      "refs": ["Revelation 20:7-10"],
+      "note": "The Ezekiel book has a stop on Gog and Magog in Revelation 20. The Revelation book reads the same verses within its stop on the thousand years, where the views are explained."
+    },
+    {
+      "id": "x_jn2_same",
+      "from": "ezn_jn1",
+      "to": "k1n_temple",
+      "type": "same_passage",
+      "refs": ["John 2:19-21"],
+      "note": "Both books have a stop on Jesus' words, \"Destroy this temple, and in three days I will raise it up\", which John says were about the temple of his body. The Ezekiel book sets them beside the glory returning to the temple. The 1 Kings book sets them beside Solomon's temple."
+    },
+    {
+      "id": "x_lk4_same",
+      "from": "k1n_lk4",
+      "to": "k2n_lk4",
+      "type": "same_passage",
+      "refs": ["Luke 4:25-27"],
+      "note": "In the synagogue at Nazareth Jesus names two outsiders in one breath: the widow of Zarephath, to whom Elijah was sent, and Naaman the Syrian, whom Elisha cleansed. The 1 Kings book has the first half and the 2 Kings book the second."
+    },
+    {
+      "id": "x_mt1_kings_same",
+      "from": "k1n_mt1",
+      "to": "k2n_mt1",
+      "type": "same_passage",
+      "refs": ["Matthew 1:6-12"],
+      "note": "Both books have a stop on Matthew's genealogy of Jesus. The 1 Kings book follows it from David through Solomon and the kings. The 2 Kings book follows it through the deportation to Babylon."
+    },
+    {
+      "id": "x_hezekiah_same",
+      "from": "k2_hezekiah",
+      "to": "is_hezekiah",
+      "type": "same_passage",
+      "refs": ["2 Kings 18:13 to 19:37", "Isaiah 36:1 to 37:38"],
+      "note": "2 Kings 18 and 19 and Isaiah 36 and 37 tell the story of Sennacherib's threat and the LORD's deliverance in almost the same words. The Isaiah book has the story as a stop. The 2 Kings stop tells of Hezekiah's trust and reform and points there for the siege."
+    },
+    {
+      "id": "x_david_temple",
+      "from": "covenant_david",
+      "to": "k1_temple",
+      "type": "fulfillment",
+      "refs": ["2 Samuel 7:12-13", "1 Kings 8:15-20"],
+      "note": "God said of David's son, \"He shall build a house for my name\" (2 Samuel 7:13). At the dedication of the temple Solomon says, \"Now the LORD has fulfilled his promise that he made. For I have risen in the place of David my father, and sit on the throne of Israel, as the LORD promised, and I have built the house for the name of the LORD, the God of Israel\" (1 Kings 8:20). Solomon names the promise and says it came true. The promise of a throne forever reaches further than Solomon, as the rest of Kings shows."
+    },
+    {
+      "id": "x_david_lamp",
+      "from": "covenant_david",
+      "to": "k1_heart_turned",
+      "type": "allusion",
+      "refs": ["2 Samuel 7:14-15", "1 Kings 11:11-13", "1 Kings 11:36"],
+      "note": "God told David that when his son did wrong he would discipline him, \"but my steadfast love will not depart from him\" (2 Samuel 7:14-15). When Solomon turns to other gods, God tears most of the kingdom away, but says, \"I will give one tribe to your son, for the sake of David my servant\" (1 Kings 11:13), so that David \"may always have a lamp before me in Jerusalem\" (11:36). 1 Kings does not quote 2 Samuel, but the judgment is held back for David's sake, as the promise said."
+    },
+    {
+      "id": "x_lamp_lamp",
+      "from": "k1_heart_turned",
+      "to": "k2_joash",
+      "type": "allusion",
+      "refs": ["1 Kings 11:36", "2 Kings 8:19"],
+      "note": "The same word comes back. God leaves one tribe \"that David my servant may always have a lamp before me in Jerusalem\" (1 Kings 11:36). Generations later, under a wicked king of Judah, \"the LORD was not willing to destroy Judah, for the sake of David his servant, since he promised to give a lamp to him and to his sons forever\" (2 Kings 8:19). Soon after, Athaliah tries to wipe out the royal family, and one infant, Joash, is hidden."
+    },
+    {
+      "id": "x_mantle",
+      "from": "k1_horeb",
+      "to": "k2_chariot",
+      "type": "allusion",
+      "refs": ["1 Kings 19:16", "1 Kings 19:19", "2 Kings 2:13-15"],
+      "note": "At Horeb God tells Elijah to anoint Elisha as prophet in his place (1 Kings 19:16). Elijah finds him plowing and \"cast his cloak upon him\" (19:19). When Elijah is taken up, Elisha \"took up the cloak of Elijah that had fallen from him\" (2 Kings 2:13), strikes the Jordan with it, and the prophets say, \"The spirit of Elijah rests on Elisha\" (2:15). The two books tell one story across their join."
+    },
+    {
+      "id": "x_naboth_jehu",
+      "from": "k1_naboth",
+      "to": "k2_jehu",
+      "type": "fulfillment",
+      "refs": ["1 Kings 21:19", "1 Kings 21:23", "2 Kings 9:25-26", "2 Kings 9:36-37"],
+      "note": "Elijah told Ahab that he would be judged for Naboth's blood, and said, \"The dogs shall eat Jezebel within the walls of Jezreel\" (1 Kings 21:23). Jehu has Ahab's son thrown onto Naboth's plot of ground, recalling the LORD's word about Naboth's blood (2 Kings 9:25-26). When Jezebel dies, Jehu says, \"This is the word of the LORD, which he spoke by his servant Elijah the Tishbite\" (9:36). The later passage says the earlier word came true."
+    },
+    {
+      "id": "x_widow_nain",
+      "from": "k1_elijah_widow",
+      "to": "k2n_lk7",
+      "type": "allusion",
+      "refs": ["1 Kings 17:17-24", "Luke 7:11-17"],
+      "note": "Elijah raises a widow's only son and \"delivered him to his mother\" (1 Kings 17:23). Jesus raises a widow's only son at Nain, and \"Jesus gave him to his mother\" (Luke 7:15). The crowd says, \"A great prophet has arisen among us!\" (7:16). Luke does not name Elijah here, but in the Greek Old Testament the closing words are the same, and he has just had Jesus speak of Elijah and the widow of Zarephath (4:25-26). The 2 Kings book sets this stop beside Elisha's raising of the Shunammite's son."
+    },
+    {
+      "id": "x_horeb",
+      "from": "dt_decalogue",
+      "to": "k1_horeb",
+      "type": "allusion",
+      "refs": ["Deuteronomy 5:2", "Deuteronomy 9:9", "1 Kings 19:8-12"],
+      "note": "Moses reminds Israel, \"The LORD our God made a covenant with us in Horeb\" (Deuteronomy 5:2), and says he stayed on the mountain \"forty days and forty nights\" without bread or water (9:9). Elijah goes \"forty days and forty nights to Horeb, the mount of God\" (1 Kings 19:8). The place and the number are the same. God passes by Elijah as he passed by Moses (Exodus 33:22 and 1 Kings 19:11), but this time he is not in the wind, the earthquake, or the fire."
+    },
+    {
+      "id": "x_shema_josiah",
+      "from": "dt_shema",
+      "to": "k2_josiah",
+      "type": "allusion",
+      "refs": ["Deuteronomy 6:5", "2 Kings 23:25"],
+      "note": "Moses commands, \"You shall love the LORD your God with all your heart and with all your soul and with all your might\" (Deuteronomy 6:5). Of Josiah the writer says, \"Before him there was no king like him, who turned to the LORD with all his heart and with all his soul and with all his might, according to all the Law of Moses\" (2 Kings 23:25). These three phrases stand together only in these two verses. Kings does not say it is quoting."
+    },
+    {
+      "id": "x_book_found",
+      "from": "dt_curses",
+      "to": "k2_josiah",
+      "type": "typology",
+      "refs": ["Deuteronomy 28:15", "2 Kings 22:8-13", "2 Kings 22:19", "2 Kings 23:2"],
+      "note": "This line is marked interpretive. In the temple the high priest finds \"the Book of the Law\" (2 Kings 22:8), later called \"the Book of the Covenant\" (23:2). When it is read Josiah tears his clothes, \"because our fathers have not obeyed the words of this book\" (22:13), and God speaks of the land becoming \"a desolation and a curse\" (22:19). Many interpreters identify the book with Deuteronomy, or a large part of it, because of its curses and the reforms that follow. 2 Kings does not name it."
+    },
+    {
+      "id": "x_siege_curse",
+      "from": "dt_curses",
+      "to": "ez_siege",
+      "type": "allusion",
+      "refs": ["Deuteronomy 28:52-57", "Leviticus 26:29", "Ezekiel 5:10"],
+      "note": "Among the curses for breaking the covenant, Moses warns of a siege so terrible that parents would eat \"the flesh of your sons and daughters\" (Deuteronomy 28:53). Ezekiel says of the coming siege of Jerusalem, \"fathers shall eat their sons in your midst, and sons shall eat their fathers\" (Ezekiel 5:10). Leviticus 26:29 has the same warning. Ezekiel does not cite Moses, but the curse he announces is the one the law named."
+    },
+    {
+      "id": "x_life_death",
+      "from": "dt_word_near",
+      "to": "ez_responsibility",
+      "type": "typology",
+      "refs": ["Deuteronomy 30:15", "Deuteronomy 30:19", "Ezekiel 18:23", "Ezekiel 18:32"],
+      "note": "This line is marked interpretive. Moses says, \"See, I have set before you today life and good, death and evil\", and, \"Therefore choose life\" (Deuteronomy 30:15, 30:19). Ezekiel ends his call to repent with, \"For I have no pleasure in the death of anyone, declares the Lord GOD; so turn, and live\" (Ezekiel 18:32). Both set life and death before the people and call them to choose. Ezekiel does not quote Deuteronomy."
+    },
+    {
+      "id": "x_glory_cloud",
+      "from": "k1_temple",
+      "to": "ez_glory_departs",
+      "type": "allusion",
+      "refs": ["1 Kings 8:10-11", "Ezekiel 10:4", "Ezekiel 10:18"],
+      "note": "When Solomon's temple was dedicated, \"a cloud filled the house of the LORD\" and \"the glory of the LORD filled the house of the LORD\" (1 Kings 8:10-11). In Ezekiel's vision \"the house was filled with the cloud, and the court was filled with the brightness of the glory of the LORD\" (Ezekiel 10:4), and then the glory goes out from the threshold of the house (10:18). The glory that came in at the dedication is seen leaving."
+    },
+    {
+      "id": "x_glory_fills",
+      "from": "k1_temple",
+      "to": "ez_glory_returns",
+      "type": "allusion",
+      "refs": ["1 Kings 8:11", "Ezekiel 43:5"],
+      "note": "At the dedication \"the glory of the LORD filled the house of the LORD\" (1 Kings 8:11). In Ezekiel's last vision, \"behold, the glory of the LORD filled the temple\" (Ezekiel 43:5). The words are nearly the same. Ezekiel does not cite Kings."
+    },
+    {
+      "id": "x_two_kingdoms",
+      "from": "k1_division",
+      "to": "ez_two_sticks",
+      "type": "allusion",
+      "refs": ["1 Kings 12:16-20", "Ezekiel 37:15-22"],
+      "note": "1 Kings 12 tells how the ten northern tribes broke away from David's house: \"So Israel has been in rebellion against the house of David to this day\" (12:19). Ezekiel promises that God will make them \"one nation\" with \"one king\", \"no longer divided into two kingdoms\" (Ezekiel 37:22), under \"my servant David\" (37:24). Ezekiel does not quote Kings, but the two kingdoms he speaks of are the ones that split there."
+    },
+    {
+      "id": "x_david_shepherd",
+      "from": "covenant_david",
+      "to": "ez_shepherd",
+      "type": "allusion",
+      "refs": ["2 Samuel 7:5", "2 Samuel 7:8", "Ezekiel 34:23-24"],
+      "note": "God's promise to David begins, \"Go and tell my servant David\" (2 Samuel 7:5), and recalls that God took him \"from the pasture, from following the sheep\" (7:8). Four centuries after David, Ezekiel hears God promise \"one shepherd, my servant David\" (Ezekiel 34:23). Ezekiel does not quote 2 Samuel, but he names the king and uses the title God gave him."
+    },
+    {
+      "id": "x_judah_right",
+      "from": "promise_judah",
+      "to": "ez_whose_right",
+      "type": "typology",
+      "refs": ["Genesis 49:10", "Ezekiel 21:27"],
+      "note": "This line is marked interpretive. Jacob said, \"The scepter shall not depart from Judah, nor the ruler's staff from between his feet, until tribute comes to him\" (Genesis 49:10). Ezekiel says the crown is removed, \"until he comes, the one to whom judgment belongs, and I will give it to him\" (Ezekiel 21:27). Many interpreters hear Genesis 49:10 behind Ezekiel's words, because both speak of royal power held until one comes to whom it belongs. Ezekiel does not quote Genesis, and the wording of both verses is debated."
+    },
+    {
+      "id": "x_right_gabriel",
+      "from": "ez_whose_right",
+      "to": "annunciation",
+      "type": "typology",
+      "refs": ["Ezekiel 21:26-27", "Luke 1:32-33"],
+      "note": "This line is marked interpretive. Ezekiel says the crown of David's line is removed until he comes, 'the one to whom judgment belongs', and God will give it to him. Gabriel tells Mary, \"the Lord God will give to him the throne of his father David\" (Luke 1:32). Gabriel does not quote Ezekiel. Christians have read the empty throne of Ezekiel 21 as waiting for Christ."
+    },
+    {
+      "id": "x_shoot_twig",
+      "from": "is_shoot",
+      "to": "ez_twig",
+      "type": "typology",
+      "refs": ["Isaiah 11:1", "Ezekiel 17:22-23"],
+      "note": "This line is marked interpretive. Isaiah promises \"a shoot from the stump of Jesse\" (Isaiah 11:1). Ezekiel hears God say he will take a tender twig from the top of the cedar, which stands for David's royal house, and plant it on a high mountain (Ezekiel 17:22). Both picture David's line cut down or carried off, and new growth from it by God's hand. Neither prophet quotes the other."
+    },
+    {
+      "id": "x_jezebel",
+      "from": "k1_ahab",
+      "to": "rv_churches",
+      "type": "allusion",
+      "refs": ["1 Kings 16:31", "1 Kings 21:25", "Revelation 2:20"],
+      "note": "Ahab took as his wife \"Jezebel the daughter of Ethbaal king of the Sidonians, and went and served Baal\" (1 Kings 16:31). In the letter to Thyatira Jesus says, \"you tolerate that woman Jezebel, who calls herself a prophetess\", who leads his servants into immorality and food sacrificed to idols (Revelation 2:20). Most readers take the name as a label for a false teacher in that church, chosen because Ahab's queen led Israel into Baal worship."
+    },
+    {
+      "id": "x_shut_sky",
+      "from": "k1_elijah_widow",
+      "to": "rv_trumpets",
+      "type": "typology",
+      "refs": ["1 Kings 17:1", "James 5:17", "Revelation 11:3-6"],
+      "note": "This line is marked interpretive. Elijah told Ahab, \"there shall be neither dew nor rain these years, except by my word\" (1 Kings 17:1). Of the two witnesses John says, \"They have the power to shut the sky, that no rain may fall during the days of their prophesying\" (Revelation 11:6). The picture is Elijah's, and the turning of water to blood in the same verse is Moses'. Who the two witnesses are is a matter of interpretation. Many Reformed readers take them as the witnessing church, in the power of Moses and Elijah. Others expect two individual prophets. This map does not choose."
     }
   ],
   "threads": [
@@ -307,7 +539,7 @@
       "id": "thread_king",
       "title": "The King",
       "line": "Follow the promised king from Judah's scepter and David's throne to the King of kings.",
-      "nodes": ["promise_judah", "covenant_david", "is_child", "is_shoot", "annunciation", "rv_lamb", "rv_return"]
+      "nodes": ["promise_judah", "covenant_david", "is_child", "is_shoot", "ez_shepherd", "annunciation", "rv_lamb", "rv_return"]
     },
     {
       "id": "thread_prophet_servant",
@@ -320,6 +552,24 @@
       "title": "The Curse and the Tree",
       "line": "The law puts a curse on the one hanged on a tree. Christ bore that curse on the cross, and the Bible ends with nothing accursed.",
       "nodes": ["dt_hanged", "dt_curses", "nt_gal3", "isn_1pet2", "rv_river"]
+    },
+    {
+      "id": "thread_lamp_david",
+      "title": "The Lamp for David",
+      "line": "God promised David a throne forever. Through a divided kingdom, a queen who tried to end the line, and the exile, he kept a lamp burning for David until the Son of David came.",
+      "nodes": ["covenant_david", "k1_solomon_throne", "k1_heart_turned", "k2_joash", "k2_jehoiachin", "ez_twig", "ez_whose_right", "ez_shepherd", "k2n_mt1", "annunciation"]
+    },
+    {
+      "id": "thread_glory",
+      "title": "The Glory and the Temple",
+      "line": "Follow the glory of God from Solomon's temple, out of Jerusalem in Ezekiel's vision and back again, to the Word made flesh and the city with no temple.",
+      "nodes": ["k1_temple", "ez_call", "ez_glory_departs", "ez_glory_returns", "ezn_jn1", "k1n_temple", "rv_new_creation", "rv_river"]
+    },
+    {
+      "id": "thread_elijah",
+      "title": "Elijah and the One Who Comes",
+      "line": "Follow Elijah from the drought and Mount Carmel to the chariot of fire, and on to John the Baptist, who came in his spirit and power to prepare the way for Jesus.",
+      "nodes": ["k1_elijah_widow", "k1_carmel", "k1_horeb", "k2_chariot", "k2n_lk1", "k2n_mt17"]
     }
   ]
 }

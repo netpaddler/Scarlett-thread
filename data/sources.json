@@ -45,6 +45,11 @@
     {
       "id": "objects",
       "label": "Inscriptions and objects in museums"
+    },
+    {
+      "id": "other_views",
+      "label": "Works from other traditions",
+      "note": "Cited so that a view this site describes, but does not hold, can be read in its own words."
     }
   ],
   "works": {
@@ -392,6 +397,82 @@
       "cite": "The law stele of Hammurabi. Louvre Museum, Paris, Sb 8.",
       "url": "https://collections.louvre.fr/en/ark:/53355/cl010174436",
       "url_label": "See it at the Louvre"
+    },
+    "block_ezek": {
+      "group": "reformed",
+      "short": "Block, The Book of Ezekiel",
+      "cite": "Daniel I. Block. The Book of Ezekiel. 2 volumes: Chapters 1 to 24 (1997) and Chapters 25 to 48 (1998). The New International Commentary on the Old Testament. Grand Rapids: Eerdmans. Cited by the verses commented on."
+    },
+    "duguid_ezek": {
+      "group": "reformed",
+      "short": "Duguid, Ezekiel",
+      "cite": "Iain M. Duguid. Ezekiel. The NIV Application Commentary. Grand Rapids: Zondervan, 1999. Cited by the verses commented on."
+    },
+    "wright_ezek": {
+      "group": "reformed",
+      "short": "Wright, The Message of Ezekiel",
+      "cite": "Christopher J. H. Wright. The Message of Ezekiel: A New Heart and a New Spirit. The Bible Speaks Today. Leicester: Inter-Varsity Press; Downers Grove, Illinois: InterVarsity Press, 2001. Cited by the verses commented on."
+    },
+    "fairbairn_ezek": {
+      "group": "reformed",
+      "short": "Fairbairn, Ezekiel",
+      "cite": "Patrick Fairbairn. Ezekiel and the Book of His Prophecy: An Exposition. Edinburgh: T. & T. Clark, 1851. Cited by the chapters commented on."
+    },
+    "dyer_bkc": {
+      "group": "other_views",
+      "short": "Dyer, \"Ezekiel\", Bible Knowledge Commentary",
+      "cite": "Charles H. Dyer. \"Ezekiel.\" In The Bible Knowledge Commentary: Old Testament, edited by John F. Walvoord and Roy B. Zuck. Wheaton, Illinois: Victor Books, 1985. Cited by the verses commented on.",
+      "note": "Dispensational. Cited so the literal future temple view can be read in its own words. It is not a Reformed work."
+    },
+    "provan_kings": {
+      "group": "reformed",
+      "short": "Provan, 1 and 2 Kings",
+      "cite": "Iain W. Provan. 1 and 2 Kings. New International Biblical Commentary. Peabody, Massachusetts: Hendrickson, 1995. Cited by the verses commented on."
+    },
+    "davis_1kings": {
+      "group": "reformed",
+      "short": "Davis, 1 Kings",
+      "cite": "Dale Ralph Davis. 1 Kings: The Wisdom and the Folly. Focus on the Bible. Fearn, Ross-shire: Christian Focus, 2002. Cited by the chapter commented on."
+    },
+    "davis_2kings": {
+      "group": "reformed",
+      "short": "Davis, 2 Kings",
+      "cite": "Dale Ralph Davis. 2 Kings: The Power and the Fury. Focus on the Bible. Fearn, Ross-shire: Christian Focus, 2005. Cited by the chapter commented on."
+    },
+    "wiseman_kings": {
+      "group": "reformed",
+      "short": "Wiseman, 1 and 2 Kings",
+      "cite": "Donald J. Wiseman. 1 and 2 Kings: An Introduction and Commentary. Tyndale Old Testament Commentaries. Leicester: Inter-Varsity Press; Downers Grove, Illinois: InterVarsity Press, 1993. Cited by the verses commented on."
+    },
+    "anet": {
+      "group": "history",
+      "short": "Pritchard, Ancient Near Eastern Texts",
+      "cite": "James B. Pritchard, editor. Ancient Near Eastern Texts Relating to the Old Testament. 3rd edition with supplement. Princeton: Princeton University Press, 1969. Cited for its translations of inscriptions."
+    },
+    "mesha_stele": {
+      "group": "objects",
+      "short": "The Mesha Stele",
+      "cite": "The Mesha Stele, also called the Moabite Stone. An inscription of Mesha, king of Moab. Musée du Louvre, Paris, AO 5066. Translated in Pritchard, Ancient Near Eastern Texts."
+    },
+    "tel_dan": {
+      "group": "objects",
+      "short": "The Tel Dan Stele",
+      "cite": "The Tel Dan Stele. An Aramaic inscription found at Tel Dan in 1993 and 1994. The Israel Museum, Jerusalem."
+    },
+    "kurkh": {
+      "group": "objects",
+      "short": "The Kurkh Monolith",
+      "cite": "The Kurkh Monolith of Shalmaneser III, king of Assyria. British Museum, London. Translated in Pritchard, Ancient Near Eastern Texts."
+    },
+    "black_obelisk": {
+      "group": "objects",
+      "short": "The Black Obelisk",
+      "cite": "The Black Obelisk of Shalmaneser III, king of Assyria. British Museum, London. Translated in Pritchard, Ancient Near Eastern Texts."
+    },
+    "jehoiachin_tablets": {
+      "group": "objects",
+      "short": "The Jehoiachin ration tablets",
+      "cite": "Babylonian ration tablets that name Jehoiachin, king of Judah, from the palace at Babylon. Vorderasiatisches Museum, Berlin. First published by Ernst F. Weidner in 1939. Translated in Pritchard, Ancient Near Eastern Texts."
     }
   },
   "scripture": {
@@ -1814,6 +1895,1053 @@
         "work": "beale_rev",
         "at": "on Revelation 22:1 to 2"
       }
+    ],
+    "ez_call": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 1:1 to 3:15",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "calvin_comm",
+        "at": "on Ezekiel 1 to 3"
+      },
+      {
+        "work": "bab_chr",
+        "says": "The Babylonian Chronicle records Nebuchadnezzar's capture of Jerusalem in 597 BC and the taking of its king."
+      }
+    ],
+    "ez_watchman": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 3:16 to 21 and 33:1 to 20",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "calvin_comm",
+        "at": "on Ezekiel 3:16 to 21"
+      },
+      {
+        "work": "duguid_ezek",
+        "at": "on Ezekiel 3:16 to 27 and 33:1 to 20"
+      }
+    ],
+    "ez_siege": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 4 to 5",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "calvin_comm",
+        "at": "on Ezekiel 4 to 5"
+      },
+      {
+        "work": "wright_ezek",
+        "at": "on Ezekiel 4 to 5"
+      }
+    ],
+    "ez_glory_departs": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 8 to 11",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "duguid_ezek",
+        "at": "on Ezekiel 8 to 11"
+      },
+      {
+        "work": "wright_ezek",
+        "at": "on Ezekiel 8 to 11"
+      },
+      {
+        "work": "calvin_comm",
+        "at": "on Ezekiel 8 to 11"
+      }
+    ],
+    "ez_new_heart": [
+      {
+        "work": "wcf",
+        "at": "10.1",
+        "says": "Effectual calling includes God taking away the heart of stone and giving a heart of flesh, words taken from Ezekiel 36:26."
+      },
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 11:19 to 20 and 36:22 to 32",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wright_ezek",
+        "at": "on Ezekiel 36"
+      },
+      {
+        "work": "calvin_comm",
+        "at": "on Ezekiel 11:19 to 20"
+      }
+    ],
+    "ez_foundling": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 16",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "duguid_ezek",
+        "at": "on Ezekiel 16"
+      },
+      {
+        "work": "calvin_comm",
+        "at": "on Ezekiel 16"
+      }
+    ],
+    "ez_twig": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 17:22 to 24",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "duguid_ezek",
+        "at": "on Ezekiel 17"
+      },
+      {
+        "work": "calvin_comm",
+        "at": "on Ezekiel 17:22 to 24"
+      }
+    ],
+    "ez_responsibility": [
+      {
+        "work": "wcf",
+        "at": "15.2",
+        "says": "Repentance unto life: a sinner, seeing and grieving for his sins, turns from them all to God."
+      },
+      {
+        "work": "wcf",
+        "at": "6.3"
+      },
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 18",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "calvin_comm",
+        "at": "on Ezekiel 18"
+      }
+    ],
+    "ez_whose_right": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 21:25 to 27",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "duguid_ezek",
+        "at": "on Ezekiel 21"
+      },
+      {
+        "work": "esvsb",
+        "at": "note on Ezekiel 21:27"
+      }
+    ],
+    "ez_fall_reported": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 33:21 to 33",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "thiele",
+        "says": "Thiele's chronology of the last kings of Judah, used for the dates of the siege and fall."
+      },
+      {
+        "work": "bab_chr"
+      }
+    ],
+    "ez_shepherd": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 34",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "duguid_ezek",
+        "at": "on Ezekiel 34"
+      },
+      {
+        "work": "wright_ezek",
+        "at": "on Ezekiel 34"
+      },
+      {
+        "work": "wsc",
+        "at": "26",
+        "says": "Christ as king rules and defends his people."
+      }
+    ],
+    "ez_dry_bones": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 37:1 to 14",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wright_ezek",
+        "at": "on Ezekiel 37"
+      },
+      {
+        "work": "duguid_ezek",
+        "at": "on Ezekiel 37"
+      }
+    ],
+    "ez_two_sticks": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 37:15 to 28",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "duguid_ezek",
+        "at": "on Ezekiel 37"
+      },
+      {
+        "work": "wcf",
+        "at": "7.6",
+        "says": "There is one covenant of grace, the same in substance under various administrations."
+      }
+    ],
+    "ez_gog": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 38 to 39",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "duguid_ezek",
+        "at": "on Ezekiel 38 to 39"
+      },
+      {
+        "work": "wright_ezek",
+        "at": "on Ezekiel 38 to 39"
+      },
+      {
+        "work": "beale_rev",
+        "at": "on Revelation 20:7 to 10"
+      },
+      {
+        "work": "dyer_bkc",
+        "at": "on Ezekiel 38 to 39",
+        "says": "The dispensational reading, a literal future invasion of Israel."
+      },
+      {
+        "work": "wsc",
+        "at": "26"
+      }
+    ],
+    "ez_temple": [
+      {
+        "work": "fairbairn_ezek",
+        "at": "on Ezekiel 40 to 48",
+        "says": "Reads the temple vision as symbolic, not as a building to be erected."
+      },
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 40 to 48",
+        "says": "Comments on these chapters."
+      },
+      {
+        "work": "duguid_ezek",
+        "at": "on Ezekiel 40 to 48"
+      },
+      {
+        "work": "wright_ezek",
+        "at": "on Ezekiel 40 to 48"
+      },
+      {
+        "work": "beale_temple",
+        "at": "chapter 11, \"The Temple in Ezekiel 40 to 48 and Its Relationship to the New Testament\""
+      },
+      {
+        "work": "dyer_bkc",
+        "at": "on Ezekiel 40 to 48",
+        "says": "The dispensational reading, a literal temple in the millennial kingdom."
+      },
+      {
+        "work": "wcf",
+        "at": "19.3",
+        "says": "The ceremonial laws, which prefigured Christ, are now abrogated under the new testament."
+      }
+    ],
+    "ez_glory_returns": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 43:1 to 9",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "beale_temple",
+        "at": "chapter 11, \"The Temple in Ezekiel 40 to 48 and Its Relationship to the New Testament\""
+      },
+      {
+        "work": "duguid_ezek",
+        "at": "on Ezekiel 43"
+      }
+    ],
+    "ez_river": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 47:1 to 12",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "beale_temple",
+        "at": "chapter 11, \"The Temple in Ezekiel 40 to 48 and Its Relationship to the New Testament\""
+      },
+      {
+        "work": "beale_rev",
+        "at": "on Revelation 22:1 to 2"
+      }
+    ],
+    "ez_lord_there": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 48:30 to 35",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wright_ezek",
+        "at": "on Ezekiel 48"
+      },
+      {
+        "work": "wsc",
+        "at": "1",
+        "says": "Man's chief end is to glorify God and to enjoy him forever."
+      }
+    ],
+    "ezn_jn10": [
+      {
+        "work": "calvin_comm",
+        "at": "on John 10:11 to 16"
+      },
+      {
+        "work": "duguid_ezek",
+        "at": "on Ezekiel 34"
+      }
+    ],
+    "ezn_jn3": [
+      {
+        "work": "calvin_comm",
+        "at": "on John 3:5"
+      },
+      {
+        "work": "wcf",
+        "at": "10.1"
+      },
+      {
+        "work": "esvsb",
+        "at": "note on John 3:5"
+      }
+    ],
+    "ezn_jn7": [
+      {
+        "work": "calvin_comm",
+        "at": "on John 7:37 to 39"
+      },
+      {
+        "work": "esvsb",
+        "at": "note on John 7:38"
+      }
+    ],
+    "ezn_jn1": [
+      {
+        "work": "calvin_comm",
+        "at": "on John 1:14 and 2:19 to 21"
+      },
+      {
+        "work": "beale_temple",
+        "says": "On Christ as the true temple."
+      }
+    ],
+    "ezn_rev20": [
+      {
+        "work": "beale_rev",
+        "at": "on Revelation 20:7 to 10"
+      },
+      {
+        "work": "hoekema",
+        "at": "chapter 14",
+        "says": "Sets out the main views of the thousand years."
+      }
+    ],
+    "ezn_rev21": [
+      {
+        "work": "beale_rev",
+        "at": "on Revelation 21:9 to 22:5"
+      },
+      {
+        "work": "beale_temple",
+        "at": "chapter 11, \"The Temple in Ezekiel 40 to 48 and Its Relationship to the New Testament\""
+      }
+    ],
+    "k1_solomon_throne": [
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 1:1 to 2:46",
+        "says": "Comments on these chapters."
+      },
+      {
+        "work": "davis_1kings",
+        "at": "chapters on 1 Kings 1 to 2",
+        "says": "Comments on these chapters."
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 1 Kings 1:1 to 2:46",
+        "says": "Comments on these chapters."
+      }
+    ],
+    "k1_wisdom": [
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 3:1 to 28",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_1kings",
+        "at": "chapter on 1 Kings 3",
+        "says": "Comments on this chapter."
+      },
+      {
+        "work": "esvsb",
+        "at": "notes on 1 Kings 3",
+        "says": "Notes on Gibeon and the request for wisdom."
+      }
+    ],
+    "k1_temple": [
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 6:1 to 8:66",
+        "says": "Comments on these chapters."
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 1 Kings 6:1 to 8:66",
+        "says": "Comments on these chapters."
+      },
+      {
+        "work": "beale_temple",
+        "says": "Beale traces the temple theme from Eden through Solomon's temple to Christ and the church."
+      }
+    ],
+    "k1_sheba": [
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 10:1 to 13",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 1 Kings 10:1 to 13",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "esvsb",
+        "at": "notes on 1 Kings 10",
+        "says": "Notes on where Sheba was."
+      }
+    ],
+    "k1o_kings_law": [
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 10:14 to 11:8",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_1kings",
+        "at": "chapters on 1 Kings 10 to 11",
+        "says": "Comments on these chapters."
+      },
+      {
+        "work": "esvsb",
+        "at": "notes on Deuteronomy 17:14 to 20 and 1 Kings 10 to 11",
+        "says": "Notes on the law for the king."
+      }
+    ],
+    "k1_heart_turned": [
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 11:1 to 43",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_1kings",
+        "at": "chapter on 1 Kings 11",
+        "says": "Comments on this chapter."
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 1 Kings 11:36",
+        "says": "Comments on this verse."
+      }
+    ],
+    "k1_division": [
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 12:1 to 24",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 1 Kings 12:1 to 24",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "thiele",
+        "says": "Thiele places the division of the kingdom in 931/930 BC."
+      }
+    ],
+    "k1_calves": [
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 12:25 to 33",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_1kings",
+        "at": "chapter on 1 Kings 12",
+        "says": "Comments on this chapter."
+      },
+      {
+        "work": "wsc",
+        "at": "51",
+        "says": "The second commandment forbids worshiping God by images or any other way not appointed in his word."
+      }
+    ],
+    "k1_ahab": [
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 16:29 to 34",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "kurkh",
+        "says": "Names Ahab the Israelite among the kings who fought Shalmaneser III at Qarqar."
+      },
+      {
+        "work": "anet",
+        "says": "Translation of the Kurkh Monolith."
+      }
+    ],
+    "k1_elijah_widow": [
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 17:1 to 24",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_1kings",
+        "at": "chapter on 1 Kings 17",
+        "says": "Comments on this chapter."
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 1 Kings 17:1 to 24",
+        "says": "Comments on these verses."
+      }
+    ],
+    "k1_carmel": [
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 18:1 to 46",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_1kings",
+        "at": "chapter on 1 Kings 18",
+        "says": "Comments on this chapter."
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 1 Kings 18:1 to 46",
+        "says": "Comments on these verses."
+      }
+    ],
+    "k1_horeb": [
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 19:1 to 21",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_1kings",
+        "at": "chapter on 1 Kings 19",
+        "says": "Comments on this chapter."
+      },
+      {
+        "work": "wcf",
+        "at": "3.5",
+        "says": "God chose his people to life out of his mere free grace and love, without any foresight of faith or good works in them."
+      }
+    ],
+    "k1_naboth": [
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 21:1 to 29",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_1kings",
+        "at": "chapter on 1 Kings 21",
+        "says": "Comments on this chapter."
+      }
+    ],
+    "k1_micaiah": [
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 22:1 to 40",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_1kings",
+        "at": "chapter on 1 Kings 22",
+        "says": "Comments on this chapter."
+      },
+      {
+        "work": "thiele",
+        "says": "Thiele dates Ahab's death to 853 BC, the year of the battle of Qarqar."
+      }
+    ],
+    "k1n_mt12": [
+      {
+        "work": "calvin_comm",
+        "at": "Harmony of the Gospels, on Matthew 12:38 to 42",
+        "says": "Comments on these verses."
+      }
+    ],
+    "k1n_lk4": [
+      {
+        "work": "calvin_comm",
+        "at": "Harmony of the Gospels, on Luke 4:16 to 30",
+        "says": "Comments on these verses."
+      }
+    ],
+    "k1n_jas5": [
+      {
+        "work": "calvin_comm",
+        "at": "on James 5:16 to 18",
+        "says": "Comments on these verses."
+      }
+    ],
+    "k1n_rom11": [
+      {
+        "work": "calvin_comm",
+        "at": "on Romans 11:1 to 6",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wcf",
+        "at": "3.5",
+        "says": "Election is of God's free grace and love, not of works foreseen."
+      }
+    ],
+    "k1n_temple": [
+      {
+        "work": "calvin_comm",
+        "at": "on John 2:19 to 21 and on Acts 7:47 to 50",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "beale_temple",
+        "says": "Beale reads Jesus and then the church as the true temple."
+      }
+    ],
+    "k1n_mt1": [
+      {
+        "work": "calvin_comm",
+        "at": "Harmony of the Gospels, on Matthew 1:1 to 17",
+        "says": "Comments on the genealogy."
+      },
+      {
+        "work": "esvsb",
+        "at": "notes on Matthew 1:1 to 17",
+        "says": "Notes on the three groups of fourteen and the names left out."
+      }
+    ],
+    "k2_chariot": [
+      {
+        "work": "provan_kings",
+        "at": "on 2 Kings 2:1 to 18",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_2kings",
+        "at": "on 2 Kings 2",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 2 Kings 2:1 to 18",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "esvsb",
+        "at": "notes on 2 Kings 2:9 to 12",
+        "says": "The double portion is the share of the firstborn heir."
+      }
+    ],
+    "k2_shunammite": [
+      {
+        "work": "provan_kings",
+        "at": "on 2 Kings 4:8 to 37",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_2kings",
+        "at": "on 2 Kings 4",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 2 Kings 4:8 to 37",
+        "says": "Comments on these verses."
+      }
+    ],
+    "k2_loaves": [
+      {
+        "work": "provan_kings",
+        "at": "on 2 Kings 4:42 to 44",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_2kings",
+        "at": "on 2 Kings 4",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 2 Kings 4:42 to 44",
+        "says": "Comments on these verses."
+      }
+    ],
+    "k2_naaman": [
+      {
+        "work": "provan_kings",
+        "at": "on 2 Kings 5",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_2kings",
+        "at": "on 2 Kings 5",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 2 Kings 5",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "calvin_comm",
+        "at": "on Luke 4:25 to 27",
+        "says": "Calvin's comments on Jesus' use of Naaman at Nazareth, in his Harmony of the Gospels."
+      }
+    ],
+    "k2_dothan": [
+      {
+        "work": "provan_kings",
+        "at": "on 2 Kings 6:8 to 23",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_2kings",
+        "at": "on 2 Kings 6",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 2 Kings 6:8 to 23",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wcf",
+        "at": "5.1",
+        "says": "God upholds, directs, disposes, and governs all creatures, actions, and things by his most wise and holy providence."
+      }
+    ],
+    "k2_jehu": [
+      {
+        "work": "provan_kings",
+        "at": "on 2 Kings 9 to 10",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_2kings",
+        "at": "on 2 Kings 9 to 10",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 2 Kings 9 to 10",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "thiele",
+        "says": "Dates the start of Jehu's reign to 841 BC."
+      },
+      {
+        "work": "black_obelisk",
+        "says": "Shows a king named in the caption as Jehu bringing tribute to Shalmaneser III."
+      },
+      {
+        "work": "wsc",
+        "at": "49 to 51",
+        "says": "The second commandment forbids worshiping God by images or any other way not appointed in his word."
+      }
+    ],
+    "k2_joash": [
+      {
+        "work": "provan_kings",
+        "at": "on 2 Kings 11",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_2kings",
+        "at": "on 2 Kings 11",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 2 Kings 11",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "thiele",
+        "says": "Dates Athaliah's reign to 841 to 835 BC."
+      },
+      {
+        "work": "robertson",
+        "says": "On the covenant with David as a stage of the one covenant of grace."
+      }
+    ],
+    "k2_samaria_falls": [
+      {
+        "work": "provan_kings",
+        "at": "on 2 Kings 17",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_2kings",
+        "at": "on 2 Kings 17",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 2 Kings 17",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "thiele",
+        "says": "Places the fall of Samaria in 723 or 722 BC."
+      }
+    ],
+    "k2_hezekiah": [
+      {
+        "work": "provan_kings",
+        "at": "on 2 Kings 18:1 to 8",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_2kings",
+        "at": "on 2 Kings 18",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 2 Kings 18:1 to 8",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wsc",
+        "at": "51",
+        "says": "The second commandment forbids worshiping God by images or any other way not appointed in his word."
+      },
+      {
+        "work": "taylor_prism",
+        "says": "Sennacherib's own account of his campaign against Judah in 701 BC."
+      }
+    ],
+    "k2_manasseh": [
+      {
+        "work": "provan_kings",
+        "at": "on 2 Kings 21",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_2kings",
+        "at": "on 2 Kings 21",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 2 Kings 21",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "thiele",
+        "says": "Dates Manasseh's reign from 697/696 to 642/641 BC, with the first years shared with Hezekiah."
+      },
+      {
+        "work": "wcf",
+        "at": "15.4",
+        "says": "As there is no sin so small but it deserves damnation, so there is no sin so great that it can bring damnation upon those who truly repent."
+      }
+    ],
+    "k2_josiah": [
+      {
+        "work": "provan_kings",
+        "at": "on 2 Kings 22 to 23",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_2kings",
+        "at": "on 2 Kings 22 to 23",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 2 Kings 22 to 23",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "esvsb",
+        "at": "notes on 2 Kings 22:8",
+        "says": "Notes that the Book of the Law may mean all or part of the Pentateuch, and that most scholars think a portion of Deuteronomy was found."
+      },
+      {
+        "work": "wcf",
+        "at": "1.1",
+        "says": "God was pleased to commit his word wholly to writing."
+      }
+    ],
+    "k2_jerusalem_falls": [
+      {
+        "work": "provan_kings",
+        "at": "on 2 Kings 24 to 25",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_2kings",
+        "at": "on 2 Kings 24 to 25",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 2 Kings 24 to 25",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "bab_chr",
+        "says": "The Babylonian Chronicle records Nebuchadnezzar's capture of Jerusalem in 597 BC and the king he set over it."
+      },
+      {
+        "work": "thiele",
+        "says": "Discusses the dates of the two captures of Jerusalem."
+      }
+    ],
+    "k2_jehoiachin": [
+      {
+        "work": "provan_kings",
+        "at": "on 2 Kings 25:27 to 30",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_2kings",
+        "at": "on 2 Kings 25",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 2 Kings 25:27 to 30",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "jehoiachin_tablets",
+        "says": "Ration tablets from Babylon name Jehoiachin, king of Judah, and his sons."
+      },
+      {
+        "work": "anet",
+        "says": "Translates the Jehoiachin ration tablets."
+      },
+      {
+        "work": "kitchen",
+        "says": "Discusses the Jehoiachin tablets and the kings of Judah in Babylonian records."
+      }
+    ],
+    "k2n_lk4": [
+      {
+        "work": "calvin_comm",
+        "at": "on Luke 4:25 to 27",
+        "says": "Calvin's comments in his Harmony of the Gospels."
+      }
+    ],
+    "k2n_lk7": [
+      {
+        "work": "calvin_comm",
+        "at": "on Luke 7:11 to 17",
+        "says": "Calvin's comments in his Harmony of the Gospels."
+      },
+      {
+        "work": "wlc",
+        "at": "87",
+        "says": "At the last day there will be a general resurrection of the dead, both of the just and the unjust."
+      }
+    ],
+    "k2n_mt14": [
+      {
+        "work": "calvin_comm",
+        "at": "on Matthew 14:13 to 21",
+        "says": "Calvin's comments in his Harmony of the Gospels."
+      }
+    ],
+    "k2n_lk1": [
+      {
+        "work": "calvin_comm",
+        "at": "on Luke 1:17",
+        "says": "Calvin's comments in his Harmony of the Gospels."
+      },
+      {
+        "work": "esvsb",
+        "at": "notes on Luke 1:17",
+        "says": "Comments on these verses."
+      }
+    ],
+    "k2n_mt17": [
+      {
+        "work": "calvin_comm",
+        "at": "on Matthew 17:1 to 13",
+        "says": "Calvin's comments in his Harmony of the Gospels."
+      },
+      {
+        "work": "wsc",
+        "at": "24",
+        "says": "Christ executes the office of a prophet in revealing to us, by his word and Spirit, the will of God for our salvation."
+      }
+    ],
+    "k2n_mt1": [
+      {
+        "work": "calvin_comm",
+        "at": "on Matthew 1:1 to 17",
+        "says": "Calvin's comments in his Harmony of the Gospels."
+      },
+      {
+        "work": "wcf",
+        "at": "8.2",
+        "says": "The Son of God took upon him man's nature, made of the substance of the virgin Mary."
+      },
+      {
+        "work": "esvsb",
+        "at": "notes on Matthew 1:1 to 17",
+        "says": "Comments on these verses."
+      }
     ]
   },
   "edges": {
@@ -2048,6 +3176,198 @@
         "work": "beale_rev",
         "at": "on Revelation 22:1 to 2"
       }
+    ],
+    "ez_twig>ez_shepherd": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 17:22 to 24"
+      }
+    ],
+    "ez_whose_right>ez_shepherd": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 21:25 to 27"
+      }
+    ],
+    "ez_two_sticks>ez_temple": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 37:26 to 28"
+      }
+    ],
+    "ez_new_heart>ezn_jn3": [
+      {
+        "work": "calvin_comm",
+        "at": "on John 3:5"
+      },
+      {
+        "work": "esvsb",
+        "at": "note on John 3:5"
+      }
+    ],
+    "ez_river>ezn_jn7": [
+      {
+        "work": "esvsb",
+        "at": "note on John 7:38"
+      }
+    ],
+    "ez_glory_returns>ezn_jn1": [
+      {
+        "work": "beale_temple",
+        "at": "chapter 11, \"The Temple in Ezekiel 40 to 48 and Its Relationship to the New Testament\""
+      }
+    ],
+    "ez_gog>ezn_rev20": [
+      {
+        "work": "beale_rev",
+        "at": "on Revelation 20:8"
+      }
+    ],
+    "ez_temple>ezn_rev21": [
+      {
+        "work": "beale_rev",
+        "at": "on Revelation 21:10 to 22"
+      },
+      {
+        "work": "beale_temple",
+        "at": "chapter 11, \"The Temple in Ezekiel 40 to 48 and Its Relationship to the New Testament\""
+      }
+    ],
+    "ez_lord_there>ezn_rev21": [
+      {
+        "work": "beale_rev",
+        "at": "on Revelation 21:12 to 13"
+      }
+    ],
+    "ez_river>ezn_rev21": [
+      {
+        "work": "beale_rev",
+        "at": "on Revelation 22:1 to 2"
+      }
+    ],
+    "ez_foundling>ezn_rev21": [
+      {
+        "work": "duguid_ezek",
+        "at": "on Ezekiel 16"
+      }
+    ],
+    "k1o_kings_law>k1_heart_turned": [
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 10:14 to 11:8",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "esvsb",
+        "at": "notes on 1 Kings 10:26 to 11:3",
+        "says": "Notes on the law for the king."
+      }
+    ],
+    "k1o_kings_law>k1_solomon_throne": [
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 2:1 to 4",
+        "says": "Comments on these verses."
+      }
+    ],
+    "k1_wisdom>k1n_mt12": [
+      {
+        "work": "calvin_comm",
+        "at": "Harmony of the Gospels, on Matthew 12:42",
+        "says": "Comments on this verse."
+      }
+    ],
+    "k1_temple>k1n_temple": [
+      {
+        "work": "beale_temple",
+        "says": "Beale reads Jesus as the true temple."
+      },
+      {
+        "work": "calvin_comm",
+        "at": "on John 2:19 to 21",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wcf",
+        "at": "7.5",
+        "says": "The old covenant ordinances foresignified Christ to come."
+      }
+    ],
+    "k1_heart_turned>k1n_mt1": [
+      {
+        "work": "wiseman_kings",
+        "at": "on 1 Kings 11:36",
+        "says": "Comments on this verse."
+      },
+      {
+        "work": "davis_1kings",
+        "at": "chapter on 1 Kings 11",
+        "says": "Comments on this chapter."
+      }
+    ],
+    "k1_horeb>k1n_rom11": [
+      {
+        "work": "calvin_comm",
+        "at": "on Romans 11:2 to 4",
+        "says": "Comments on these verses."
+      }
+    ],
+    "k1_naboth>k1_micaiah": [
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 22:37 to 38",
+        "says": "Comments on these verses."
+      }
+    ],
+    "k2_joash>k2_jehoiachin": [
+      {
+        "work": "provan_kings",
+        "at": "on 2 Kings 25:27 to 30",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_2kings",
+        "at": "on 2 Kings 25",
+        "says": "Comments on these verses."
+      }
+    ],
+    "k2_shunammite>k2n_lk7": [
+      {
+        "work": "calvin_comm",
+        "at": "on Luke 7:11 to 17",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "esvsb",
+        "at": "notes on Luke 7:11 to 17",
+        "says": "Comments on these verses."
+      }
+    ],
+    "k2_loaves>k2n_mt14": [
+      {
+        "work": "esvsb",
+        "at": "notes on 2 Kings 4:42 to 44",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "davis_2kings",
+        "at": "on 2 Kings 4",
+        "says": "Comments on these verses."
+      }
+    ],
+    "k2n_lk1>k2n_mt17": [
+      {
+        "work": "calvin_comm",
+        "at": "on Matthew 17:10 to 13",
+        "says": "Comments on these verses."
+      }
+    ],
+    "k2_jehoiachin>k2n_mt1": [
+      {
+        "work": "esvsb",
+        "at": "notes on Matthew 1:11 to 12",
+        "says": "Comments on these verses."
+      }
     ]
   },
   "links": {
@@ -2212,6 +3532,273 @@
         "work": "wcf",
         "at": "7.3",
         "says": "God freely offers sinners life and salvation by Jesus Christ."
+      }
+    ],
+    "x_ez1_same": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 1"
+      }
+    ],
+    "x_ez47_same": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 47:1 to 12"
+      },
+      {
+        "work": "beale_rev",
+        "at": "on Revelation 22:1 to 2"
+      }
+    ],
+    "x_ezrev21_same": [
+      {
+        "work": "beale_rev",
+        "at": "on Revelation 21:9 to 27"
+      }
+    ],
+    "x_ezrev22_same": [
+      {
+        "work": "beale_rev",
+        "at": "on Revelation 22:1 to 5"
+      }
+    ],
+    "x_ezrev20_same": [
+      {
+        "work": "beale_rev",
+        "at": "on Revelation 20:7 to 10"
+      }
+    ],
+    "x_jn2_same": [
+      {
+        "work": "calvin_comm",
+        "at": "on John 2:19 to 21"
+      }
+    ],
+    "x_lk4_same": [
+      {
+        "work": "calvin_comm",
+        "at": "on Luke 4:25 to 27"
+      }
+    ],
+    "x_mt1_kings_same": [
+      {
+        "work": "calvin_comm",
+        "at": "on Matthew 1:1 to 17"
+      }
+    ],
+    "x_hezekiah_same": [
+      {
+        "work": "provan_kings",
+        "at": "on 2 Kings 18 to 19"
+      },
+      {
+        "work": "young_isaiah",
+        "at": "on Isaiah 36 to 37"
+      }
+    ],
+    "x_david_temple": [
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 8:14 to 21"
+      },
+      {
+        "work": "robertson",
+        "says": "On the covenant with David and its outworking."
+      }
+    ],
+    "x_david_lamp": [
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 11:9 to 13 and 11:36"
+      },
+      {
+        "work": "davis_1kings",
+        "at": "on 1 Kings 11"
+      }
+    ],
+    "x_lamp_lamp": [
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 11:36 and 2 Kings 8:19"
+      },
+      {
+        "work": "davis_2kings",
+        "at": "on 2 Kings 8 and 11"
+      }
+    ],
+    "x_mantle": [
+      {
+        "work": "davis_2kings",
+        "at": "on 2 Kings 2"
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 1 Kings 19:19 to 21 and 2 Kings 2:13 to 15"
+      }
+    ],
+    "x_naboth_jehu": [
+      {
+        "work": "provan_kings",
+        "at": "on 2 Kings 9"
+      },
+      {
+        "work": "davis_2kings",
+        "at": "on 2 Kings 9 to 10"
+      }
+    ],
+    "x_widow_nain": [
+      {
+        "work": "calvin_comm",
+        "at": "on Luke 7:11 to 17"
+      },
+      {
+        "work": "esvsb",
+        "at": "note on Luke 7:15"
+      }
+    ],
+    "x_horeb": [
+      {
+        "work": "davis_1kings",
+        "at": "on 1 Kings 19"
+      },
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 19:1 to 18"
+      }
+    ],
+    "x_shema_josiah": [
+      {
+        "work": "provan_kings",
+        "at": "on 2 Kings 23:25"
+      },
+      {
+        "work": "calvin_comm",
+        "at": "on Deuteronomy 6:5"
+      }
+    ],
+    "x_book_found": [
+      {
+        "work": "esvsb",
+        "at": "note on 2 Kings 22:8"
+      },
+      {
+        "work": "davis_2kings",
+        "at": "on 2 Kings 22 to 23"
+      },
+      {
+        "work": "wiseman_kings",
+        "at": "on 2 Kings 22:8"
+      }
+    ],
+    "x_siege_curse": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 5:10"
+      },
+      {
+        "work": "calvin_comm",
+        "at": "on Ezekiel 5:10"
+      }
+    ],
+    "x_life_death": [
+      {
+        "work": "calvin_comm",
+        "at": "on Ezekiel 18:32"
+      },
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 18:30 to 32"
+      }
+    ],
+    "x_glory_cloud": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 10"
+      },
+      {
+        "work": "beale_temple",
+        "says": "On the glory filling and leaving the temple."
+      }
+    ],
+    "x_glory_fills": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 43:1 to 5"
+      },
+      {
+        "work": "beale_temple",
+        "at": "chapter 11, \"The Temple in Ezekiel 40 to 48 and Its Relationship to the New Testament\""
+      }
+    ],
+    "x_two_kingdoms": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 37:15 to 28"
+      },
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 12"
+      }
+    ],
+    "x_david_shepherd": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 34:23 to 24"
+      },
+      {
+        "work": "duguid_ezek",
+        "at": "on Ezekiel 34"
+      }
+    ],
+    "x_judah_right": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 21:25 to 27"
+      },
+      {
+        "work": "calvin_comm",
+        "at": "on Genesis 49:10"
+      }
+    ],
+    "x_right_gabriel": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 21:25 to 27"
+      },
+      {
+        "work": "wsc",
+        "at": "26",
+        "says": "Christ executes the office of a king."
+      }
+    ],
+    "x_shoot_twig": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 17:22 to 24"
+      },
+      {
+        "work": "young_isaiah",
+        "at": "on Isaiah 11:1"
+      }
+    ],
+    "x_jezebel": [
+      {
+        "work": "beale_rev",
+        "at": "on Revelation 2:20"
+      },
+      {
+        "work": "hendriksen",
+        "says": "On the letters to the seven churches."
+      }
+    ],
+    "x_shut_sky": [
+      {
+        "work": "beale_rev",
+        "at": "on Revelation 11:3 to 6"
+      },
+      {
+        "work": "hendriksen",
+        "says": "Reads the two witnesses as the witnessing church."
       }
     ]
   },
@@ -2418,6 +4005,122 @@
         "work": "wcf",
         "at": "20.1",
         "says": "Christ has bought for believers freedom from the curse of the moral law."
+      }
+    ],
+    "ezekiel_through": [
+      {
+        "work": "block_ezek",
+        "says": "The structure of the book and the dates of its oracles."
+      },
+      {
+        "work": "wright_ezek",
+        "says": "An exposition of the whole book."
+      }
+    ],
+    "ezekiel_nt": [
+      {
+        "work": "wcf",
+        "at": "7.5",
+        "says": "The promises, prophecies, and types of the Old Testament foresignified Christ to come."
+      },
+      {
+        "work": "beale_temple",
+        "at": "chapter 11, \"The Temple in Ezekiel 40 to 48 and Its Relationship to the New Testament\""
+      }
+    ],
+    "kings1_through": [
+      {
+        "work": "provan_kings",
+        "says": "A commentary on the whole of 1 and 2 Kings."
+      },
+      {
+        "work": "davis_1kings",
+        "says": "An exposition of the whole of 1 Kings."
+      },
+      {
+        "work": "wiseman_kings",
+        "says": "A commentary on the whole of 1 and 2 Kings."
+      },
+      {
+        "work": "thiele",
+        "says": "The chronology of the kings used for the dates."
+      }
+    ],
+    "kings1_nt": [
+      {
+        "work": "calvin_comm",
+        "says": "Calvin's commentaries on the New Testament passages."
+      },
+      {
+        "work": "wcf",
+        "at": "7.5",
+        "says": "The old covenant ordinances foresignified Christ to come."
+      }
+    ],
+    "kings2_through": [
+      {
+        "work": "provan_kings",
+        "says": "A commentary on the whole of 1 and 2 Kings."
+      },
+      {
+        "work": "davis_2kings",
+        "says": "An exposition of 2 Kings chapter by chapter."
+      },
+      {
+        "work": "wiseman_kings",
+        "says": "A commentary on the whole of 1 and 2 Kings."
+      },
+      {
+        "work": "thiele",
+        "says": "The chronology of the kings followed on this map."
+      }
+    ],
+    "kings2_nt": [
+      {
+        "work": "wlc",
+        "at": "34",
+        "says": "The promises, prophecies, sacrifices, and the passover all pointed ahead to Christ."
+      },
+      {
+        "work": "calvin_comm",
+        "says": "Calvin's Harmony of the Gospels, on the passages on this path."
+      }
+    ],
+    "thread_lamp_david": [
+      {
+        "work": "robertson",
+        "says": "On the covenant with David and how it is fulfilled in Christ."
+      },
+      {
+        "work": "provan_kings",
+        "at": "on 1 Kings 11:36, 15:4, and 2 Kings 8:19",
+        "says": "Comments on these verses."
+      },
+      {
+        "work": "wsc",
+        "at": "26",
+        "says": "Christ executes the office of a king."
+      }
+    ],
+    "thread_glory": [
+      {
+        "work": "beale_temple",
+        "says": "Traces God's presence and the temple from Eden to the new creation."
+      },
+      {
+        "work": "wcf",
+        "at": "8.2",
+        "says": "The Son of God took to himself man's nature."
+      }
+    ],
+    "thread_elijah": [
+      {
+        "work": "calvin_comm",
+        "at": "on Matthew 17:10 to 13 and Luke 1:17"
+      },
+      {
+        "work": "davis_2kings",
+        "at": "on 2 Kings 2"
       }
     ]
   },
@@ -2896,6 +4599,323 @@
         "work": "esvsb",
         "at": "Introduction to Romans",
         "says": "Paul probably wrote from Corinth, on his third missionary journey, in AD 57."
+      }
+    ],
+    "bz_exile597": [
+      {
+        "work": "bab_chr",
+        "says": "Records the capture of Jerusalem and its king in 597 BC."
+      },
+      {
+        "work": "thiele"
+      }
+    ],
+    "bz_signs": [
+      {
+        "work": "block_ezek",
+        "says": "The dates in the book of Ezekiel."
+      }
+    ],
+    "bz_vision592": [
+      {
+        "work": "block_ezek",
+        "says": "The dates in the book of Ezekiel."
+      },
+      {
+        "work": "thiele"
+      }
+    ],
+    "bz_oracles": [
+      {
+        "work": "block_ezek",
+        "says": "The dates in the book of Ezekiel."
+      }
+    ],
+    "bz_report": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 33:21"
+      },
+      {
+        "work": "thiele"
+      }
+    ],
+    "bz_hope": [
+      {
+        "work": "block_ezek",
+        "says": "The dates in the book of Ezekiel."
+      }
+    ],
+    "p_chebar": [
+      {
+        "work": "block_ezek",
+        "at": "on Ezekiel 1:1 to 3"
+      },
+      {
+        "work": "oba"
+      }
+    ],
+    "bk1_solomon": [
+      {
+        "work": "thiele",
+        "says": "Thiele places the division of the kingdom in 931/930 BC."
+      },
+      {
+        "work": "esvsb",
+        "at": "introduction to 1 Kings",
+        "says": "Dates for Solomon's reign."
+      }
+    ],
+    "bk1_temple_done": [
+      {
+        "work": "thiele",
+        "says": "Solomon's years counted from the division."
+      }
+    ],
+    "bk1_division": [
+      {
+        "work": "thiele",
+        "says": "Thiele places the division in 931/930 BC."
+      }
+    ],
+    "bk1_ahab": [
+      {
+        "work": "thiele",
+        "says": "Thiele dates Ahab's reign c. 874 to 853 BC."
+      },
+      {
+        "work": "kurkh",
+        "says": "Names Ahab at Qarqar in 853 BC."
+      }
+    ],
+    "bk1_elijah": [
+      {
+        "work": "thiele",
+        "says": "The reigns of Ahab and Ahaziah."
+      },
+      {
+        "work": "esvsb",
+        "at": "introduction to 1 Kings",
+        "says": "Dates for the kings of the period."
+      }
+    ],
+    "bk1_ramoth": [
+      {
+        "work": "thiele",
+        "says": "Thiele dates Ahab's death to 853 BC."
+      }
+    ],
+    "bk1_stephen": [
+      {
+        "work": "esvsb",
+        "at": "introduction to Acts",
+        "says": "Dates for the early chapters of Acts."
+      }
+    ],
+    "bk1_james": [
+      {
+        "work": "esvsb",
+        "at": "introduction to James",
+        "says": "On the date of the letter."
+      },
+      {
+        "work": "josephus_ant",
+        "at": "20",
+        "says": "Josephus tells of the death of James, the brother of Jesus."
+      }
+    ],
+    "w_shishak": [
+      {
+        "work": "kitchen",
+        "says": "Kitchen identifies Shishak with Shoshenq I and discusses his campaign list at Karnak."
+      },
+      {
+        "work": "shaw",
+        "says": "Shoshenq I and Egypt's Third Intermediate Period."
+      }
+    ],
+    "w_qarqar": [
+      {
+        "work": "kurkh",
+        "says": "Shalmaneser III names Ahab the Israelite at Qarqar."
+      },
+      {
+        "work": "anet",
+        "says": "Translation of the inscription."
+      },
+      {
+        "work": "thiele",
+        "says": "Dates Qarqar to 853 BC and uses it to fix Ahab's last year."
+      }
+    ],
+    "w_mesha": [
+      {
+        "work": "mesha_stele",
+        "says": "Mesha names Omri king of Israel and the LORD."
+      },
+      {
+        "work": "anet",
+        "says": "Translation of the inscription."
+      },
+      {
+        "work": "kitchen",
+        "says": "Discusses the stele beside 2 Kings 3."
+      }
+    ],
+    "w_tel_dan": [
+      {
+        "work": "tel_dan",
+        "says": "The Aramaic inscription with the words house of David."
+      },
+      {
+        "work": "kitchen",
+        "says": "Discusses the stele and its reading."
+      }
+    ],
+    "p_samaria": [
+      {
+        "work": "oba",
+        "says": "The site of Samaria."
+      }
+    ],
+    "p_bethel": [
+      {
+        "work": "oba",
+        "says": "The site of Bethel."
+      }
+    ],
+    "p_dan": [
+      {
+        "work": "oba",
+        "says": "The site of Dan."
+      }
+    ],
+    "p_carmel": [
+      {
+        "work": "oba",
+        "says": "Mount Carmel."
+      }
+    ],
+    "p_zarephath": [
+      {
+        "work": "oba",
+        "says": "The site of Zarephath."
+      }
+    ],
+    "bk2_elijah_up": [
+      {
+        "work": "thiele",
+        "says": "The dates of the kings of Israel in whose reigns Elijah and Elisha served."
+      }
+    ],
+    "bk2_elisha": [
+      {
+        "work": "thiele",
+        "says": "The dates of the kings of Israel from Ahab to Joash."
+      }
+    ],
+    "bk2_jehu": [
+      {
+        "work": "thiele",
+        "says": "Dates the start of Jehu's reign to 841 BC."
+      }
+    ],
+    "bk2_athaliah": [
+      {
+        "work": "thiele",
+        "says": "Dates Athaliah's reign to 841 to 835 BC."
+      }
+    ],
+    "bk2_hezekiah_reform": [
+      {
+        "work": "thiele",
+        "says": "Dates Hezekiah's reign from 716/715 BC and discusses the problem of the synchronisms in 2 Kings 18:1 and 18:9 to 10."
+      },
+      {
+        "work": "esvsb",
+        "says": "Its dates for Hezekiah's reign."
+      }
+    ],
+    "bk2_manasseh": [
+      {
+        "work": "thiele",
+        "says": "Dates Manasseh's reign from 697/696 to 642/641 BC, with a coregency with Hezekiah."
+      }
+    ],
+    "bk2_josiah": [
+      {
+        "work": "thiele",
+        "says": "Dates Josiah's reign from 640/639 BC, so his eighteenth year falls in 622 or 621 BC."
+      }
+    ],
+    "bk2_zechariah": [
+      {
+        "work": "esvsb",
+        "says": "Dates the events of Luke 1 to the last years of Herod the Great."
+      }
+    ],
+    "w_black_obelisk": [
+      {
+        "work": "black_obelisk",
+        "says": "The relief and caption of Jehu bringing tribute."
+      },
+      {
+        "work": "anet",
+        "says": "Translates the captions of the Black Obelisk."
+      },
+      {
+        "work": "kitchen",
+        "says": "Discusses Jehu on the Black Obelisk."
+      }
+    ],
+    "w_megiddo": [
+      {
+        "work": "bab_chr",
+        "says": "The Babylonian Chronicle records the campaigns of 609 BC in which Egypt marched to help Assyria."
+      },
+      {
+        "work": "kuhrt",
+        "says": "The end of Assyria and Egypt's part in it."
+      }
+    ],
+    "w_carchemish": [
+      {
+        "work": "bab_chr",
+        "says": "The Babylonian Chronicle records Nebuchadnezzar's victory over Egypt at Carchemish in 605 BC."
+      },
+      {
+        "work": "kuhrt",
+        "says": "The rise of Nebuchadnezzar II."
+      }
+    ],
+    "w_jehoiachin597": [
+      {
+        "work": "bab_chr",
+        "says": "The Babylonian Chronicle records that Nebuchadnezzar took the city of Judah on the second of Adar in his seventh year, seized its king, and appointed a king of his own choice."
+      },
+      {
+        "work": "thiele",
+        "says": "Dates the capture to March 597 BC."
+      }
+    ],
+    "w_amel_marduk": [
+      {
+        "work": "kuhrt",
+        "says": "On the reign of Amel-Marduk, Nebuchadnezzar's son."
+      },
+      {
+        "work": "jehoiachin_tablets",
+        "says": "Tablets name Jehoiachin, king of Judah, as receiving rations at Babylon."
+      },
+      {
+        "work": "anet",
+        "says": "Translates the ration tablets."
+      }
+    ],
+    "p_damascus": [
+      {
+        "work": "oba",
+        "says": "The kingdom of Aram and its capital Damascus."
       }
     ]
   }
