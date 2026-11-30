@@ -1,0 +1,631 @@
+{
+  "meta": {
+    "title": "Scarlet Thread: 1 Kings",
+    "version": "0.1",
+    "translation": "ESV",
+    "notes": "confidence 'explicit' = a direct textual or narrative connection; read the cited passages and note for the exact claim. 'typology' = interpretive; faithful readers differ. Quotes are short ESV excerpts. A 'book_sequence' edge is a link 1 Kings makes inside itself, where the text carries the reader from one passage to the next in its own words. One stop, k1o_kings_law, is the law for the king in Deuteronomy 17, set inside this book because 1 Kings measures Solomon by it. Where a New Testament writer names an Old Testament story without quoting it, the edge is an 'ot_echo' and the note says so. Links from Elijah or the temple to Jesus that the New Testament does not state are marked typology.",
+    "eyebrow": "1 Kings",
+    "intro_title": "Solomon built a house for God, and the kingdom split. Elijah stood alone for the LORD. Jesus says one greater than Solomon has come.",
+    "intro_text": "Pick a path and move one stop at a time. Or open the map and follow the lines.",
+    "path_word": "path",
+    "subtitle": "a walk through 1 Kings",
+    "picker_label": "1 Kings paths",
+    "graph_label": "1 Kings map of Solomon, the divided kingdom, Elijah, and the New Testament passages that recall them",
+    "tabs": {
+      "walk_long": "Walk a path",
+      "walk_short": "Walk"
+    },
+    "path_line_default": "Each path follows the kings and the prophets toward the King who is greater than Solomon.",
+    "key_note": "A stop's line often runs to the New Testament passage that recalls it, not to the stop beside it. That is why parts of a path are dotted. Open a stop to see the lines it does have.",
+    "edge_labels": {
+      "book_sequence": "Next in 1 Kings"
+    }
+  },
+  "paths": [
+    {
+      "id": "kings1_through",
+      "title": "Through the book",
+      "nodes": [
+        "k1_solomon_throne",
+        "k1_wisdom",
+        "k1_temple",
+        "k1_sheba",
+        "k1o_kings_law",
+        "k1_heart_turned",
+        "k1_division",
+        "k1_calves",
+        "k1_ahab",
+        "k1_elijah_widow",
+        "k1_carmel",
+        "k1_horeb",
+        "k1_naboth",
+        "k1_micaiah"
+      ]
+    },
+    {
+      "id": "kings1_nt",
+      "title": "1 Kings in the New Testament",
+      "nodes": [
+        "k1_solomon_throne",
+        "k1_heart_turned",
+        "k1n_mt1",
+        "k1_wisdom",
+        "k1_sheba",
+        "k1n_mt12",
+        "k1_temple",
+        "k1n_temple",
+        "k1_elijah_widow",
+        "k1n_lk4",
+        "k1_carmel",
+        "k1n_jas5",
+        "k1_horeb",
+        "k1n_rom11"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "k1_solomon_throne",
+      "label": "David's Charge and Solomon's Throne",
+      "type": "event",
+      "refs": [
+        "1 Kings 1:1-53",
+        "1 Kings 2:1-12"
+      ],
+      "quote": {
+        "ref": "1 Kings 2:12",
+        "text": "So Solomon sat on the throne of David his father, and his kingdom was firmly established."
+      },
+      "summary": "King David is old and weak, and his son Adonijah tries to make himself king. Nathan the prophet and Bathsheba remind David of his oath, and David has Solomon anointed. Before he dies, David charges Solomon to keep the law of the LORD, so that God's promise of a son on David's throne will stand.",
+      "see_also": [
+        {
+          "id": "covenant_david",
+          "text": "The Advent map has God's promise to David that this stop begins to keep."
+        }
+      ]
+    },
+    {
+      "id": "k1_wisdom",
+      "label": "Solomon Asks for Wisdom",
+      "type": "event",
+      "refs": [
+        "1 Kings 3:1-28",
+        "1 Kings 4:29-34"
+      ],
+      "quote": {
+        "ref": "1 Kings 3:9",
+        "text": "Give your servant therefore an understanding mind to govern your people, that I may discern between good and evil, for who is able to govern this your great people?"
+      },
+      "summary": "At Gibeon the LORD appears to Solomon in a dream and says, Ask what I shall give you. Solomon asks for an understanding mind to govern God's people. God is pleased, gives him wisdom, and adds riches and honor besides. Soon two women come before the king with one living baby, and his judgment shows that the wisdom of God is in him."
+    },
+    {
+      "id": "k1_temple",
+      "label": "The Temple and the Glory",
+      "type": "event",
+      "refs": [
+        "1 Kings 6:1-38",
+        "1 Kings 8:1-66"
+      ],
+      "quote": {
+        "ref": "1 Kings 8:27",
+        "text": "But will God indeed dwell on the earth? Behold, heaven and the highest heaven cannot contain you; how much less this house that I have built!"
+      },
+      "summary": "In the fourth year of his reign Solomon begins the house of the LORD, and it takes seven years to build. When the ark is brought in, a cloud fills the house, for the glory of the LORD fills it. Solomon prays a long prayer. He knows that heaven itself cannot contain God, and he asks God to hear from heaven whenever his people, or a foreigner, pray toward this house."
+    },
+    {
+      "id": "k1_sheba",
+      "label": "The Queen of Sheba",
+      "type": "event",
+      "refs": [
+        "1 Kings 10:1-13",
+        "1 Kings 10:23-25"
+      ],
+      "quote": {
+        "ref": "1 Kings 10:7",
+        "text": "And behold, the half was not told me. Your wisdom and prosperity surpass the report that I heard."
+      },
+      "summary": "The queen of Sheba hears of Solomon's fame and comes from far away to test him with hard questions. He answers them all. When she sees his wisdom and his house, there is no more breath in her. She blesses the LORD who set Solomon on the throne, and she gives him great gifts. The whole earth seeks Solomon to hear his wisdom."
+    },
+    {
+      "id": "k1o_kings_law",
+      "label": "Deuteronomy: The Law for the King",
+      "type": "teaching",
+      "refs": [
+        "Deuteronomy 17:14-20"
+      ],
+      "quote": {
+        "ref": "Deuteronomy 17:17",
+        "text": "And he shall not acquire many wives for himself, lest his heart turn away, nor shall he acquire for himself excessive silver and gold."
+      },
+      "summary": "Long before Israel had a king, Moses gave a law for one. The king must be the man the LORD chooses, an Israelite. He must not gather many horses, or bring the people back to Egypt to get them. He must not take many wives, lest his heart turn away, or pile up silver and gold. He must keep a copy of the law and read it all his life. 1 Kings tells Solomon's story against this law.",
+      "see_also": [
+        {
+          "id": "dt_moses",
+          "text": "The Deuteronomy map opens with Moses explaining the law that holds this passage."
+        }
+      ]
+    },
+    {
+      "id": "k1_heart_turned",
+      "label": "Solomon's Heart Turned Away",
+      "type": "event",
+      "refs": [
+        "1 Kings 11:1-13",
+        "1 Kings 11:26-40"
+      ],
+      "quote": {
+        "ref": "1 Kings 11:36",
+        "text": "Yet to his son I will give one tribe, that David my servant may always have a lamp before me in Jerusalem, the city where I have chosen to put my name."
+      },
+      "summary": "Solomon loves many foreign women, and when he is old his wives turn away his heart after other gods. The LORD is angry and says he will tear the kingdom from Solomon's son. But for the sake of David his servant he will not tear away all of it. The prophet Ahijah tears a new cloak into twelve pieces and gives ten to Jeroboam. One tribe is kept for David's son, so that David may always have a lamp in Jerusalem."
+    },
+    {
+      "id": "k1_division",
+      "label": "The Kingdom Divided",
+      "type": "event",
+      "refs": [
+        "1 Kings 12:1-24"
+      ],
+      "quote": {
+        "ref": "1 Kings 12:16",
+        "text": "What portion do we have in David? We have no inheritance in the son of Jesse. To your tents, O Israel! Look now to your own house, David."
+      },
+      "summary": "After Solomon dies, the people ask his son Rehoboam to lighten their heavy yoke. Rehoboam ignores the old men's advice, listens to the young men, and answers harshly. The ten northern tribes break away and make Jeroboam their king. Only Judah, with Benjamin, stays with the house of David. The text says this turn of affairs was from the LORD, to keep the word he had spoken by Ahijah."
+    },
+    {
+      "id": "k1_calves",
+      "label": "Jeroboam's Golden Calves",
+      "type": "event",
+      "refs": [
+        "1 Kings 12:25-33",
+        "1 Kings 13:33-34"
+      ],
+      "quote": {
+        "ref": "1 Kings 12:28",
+        "text": "You have gone up to Jerusalem long enough. Behold your gods, O Israel, who brought you up out of the land of Egypt."
+      },
+      "summary": "Jeroboam is afraid that if his people keep going to the temple in Jerusalem, their hearts will turn back to Rehoboam. So he makes two golden calves, sets one at Bethel and one at Dan, appoints his own priests, and invents his own feast. Every later king of the north is measured by whether he walked in the sin of Jeroboam."
+    },
+    {
+      "id": "k1_ahab",
+      "label": "Ahab and Jezebel",
+      "type": "person",
+      "refs": [
+        "1 Kings 16:29-34",
+        "1 Kings 21:25-26"
+      ],
+      "quote": {
+        "ref": "1 Kings 16:30",
+        "text": "And Ahab the son of Omri did evil in the sight of the LORD, more than all who were before him."
+      },
+      "summary": "Ahab rules the northern kingdom from Samaria. He marries Jezebel, daughter of the king of the Sidonians, and serves Baal, building a temple and an altar for him in Samaria. 1 Kings says no king before him did so much to provoke the LORD. Jezebel kills the LORD's prophets. Into this darkness God sends Elijah."
+    },
+    {
+      "id": "k1_elijah_widow",
+      "label": "Elijah, the Ravens, and the Widow",
+      "type": "event",
+      "refs": [
+        "1 Kings 17:1-24"
+      ],
+      "quote": {
+        "ref": "1 Kings 17:16",
+        "text": "The jar of flour was not spent, neither did the jug of oil become empty, according to the word of the LORD that he spoke by Elijah."
+      },
+      "summary": "Elijah tells Ahab that there will be no dew or rain except by his word. God hides him by a brook, where ravens bring him bread and meat. Then God sends him outside Israel, to a widow in Zarephath of Sidon, Jezebel's homeland. Her flour and oil do not run out. When her son dies, Elijah cries to the LORD and the boy lives. She says, Now I know that you are a man of God."
+    },
+    {
+      "id": "k1_carmel",
+      "label": "The LORD, He Is God",
+      "type": "event",
+      "refs": [
+        "1 Kings 18:1-46"
+      ],
+      "quote": {
+        "ref": "1 Kings 18:39",
+        "text": "The LORD, he is God; the LORD, he is God."
+      },
+      "summary": "In the third year Elijah meets Ahab and calls all Israel and the prophets of Baal to Mount Carmel. He asks the people how long they will limp between two opinions. The prophets of Baal cry out all day, and no one answers. Elijah soaks his altar with water and prays once. The fire of the LORD falls, and the people fall on their faces. Then Elijah prays, and the rain comes."
+    },
+    {
+      "id": "k1_horeb",
+      "label": "The Low Whisper at Horeb",
+      "type": "event",
+      "refs": [
+        "1 Kings 19:1-21"
+      ],
+      "quote": {
+        "ref": "1 Kings 19:18",
+        "text": "Yet I will leave seven thousand in Israel, all the knees that have not bowed to Baal, and every mouth that has not kissed him."
+      },
+      "summary": "Jezebel threatens Elijah's life, and he runs into the wilderness and asks to die. An angel feeds him, and he walks forty days and forty nights to Horeb, the mount of God. A wind, an earthquake, and a fire pass by, but the LORD is not in them. Then comes the sound of a low whisper, which older translations call a still small voice. Elijah thinks he alone is left. God says he has kept seven thousand, and sends Elijah to anoint Elisha."
+    },
+    {
+      "id": "k1_naboth",
+      "label": "Naboth's Vineyard",
+      "type": "event",
+      "refs": [
+        "1 Kings 21:1-29"
+      ],
+      "quote": {
+        "ref": "1 Kings 21:3",
+        "text": "The LORD forbid that I should give you the inheritance of my fathers."
+      },
+      "summary": "Ahab wants Naboth's vineyard next to his palace in Jezreel. Naboth will not sell the inheritance of his fathers. Jezebel writes letters in Ahab's name, false witnesses accuse Naboth, and he is stoned. Elijah meets Ahab in the vineyard and announces judgment on his house. When Ahab humbles himself, the LORD delays the disaster until his son's days."
+    },
+    {
+      "id": "k1_micaiah",
+      "label": "Micaiah and Ahab's Last Battle",
+      "type": "prophecy",
+      "refs": [
+        "1 Kings 22:1-40"
+      ],
+      "quote": {
+        "ref": "1 Kings 22:17",
+        "text": "I saw all Israel scattered on the mountains, as sheep that have no shepherd."
+      },
+      "summary": "Ahab and Jehoshaphat of Judah plan to retake Ramoth-gilead. Four hundred prophets promise victory. Micaiah, whom Ahab hates, says he will speak only what the LORD tells him, and he sees Israel scattered like sheep without a shepherd. Ahab goes to battle in disguise, but an arrow shot at random finds him, and he dies. Dogs lick his blood, according to the word of the LORD."
+    },
+    {
+      "id": "k1n_mt12",
+      "label": "Matthew: Something Greater than Solomon",
+      "type": "teaching",
+      "refs": [
+        "Matthew 12:38-42",
+        "Luke 11:31"
+      ],
+      "quote": {
+        "ref": "Matthew 12:42",
+        "text": "The queen of the South will rise up at the judgment with this generation and condemn it, for she came from the ends of the earth to hear the wisdom of Solomon, and behold, something greater than Solomon is here."
+      },
+      "summary": "Some scribes and Pharisees ask Jesus for a sign. He tells them that the queen of the South came from the ends of the earth to hear Solomon's wisdom. At the judgment she will stand up and condemn a generation that would not listen to someone greater than Solomon, who is standing in front of them."
+    },
+    {
+      "id": "k1n_lk4",
+      "label": "Luke: The Widow of Zarephath",
+      "type": "teaching",
+      "refs": [
+        "Luke 4:24-30"
+      ],
+      "quote": {
+        "ref": "Luke 4:25-26",
+        "text": "But in truth, I tell you, there were many widows in Israel in the days of Elijah, when the heavens were shut up three years and six months, and a great famine came over all the land, and Elijah was sent to none of them but only to Zarephath, in the land of Sidon, to a woman who was a widow."
+      },
+      "summary": "In the synagogue at Nazareth Jesus says that no prophet is accepted in his hometown. He reminds them that Elijah was sent to none of the widows in Israel, only to a foreign widow in Sidon. The people are filled with wrath and try to throw him off a cliff, but he passes through their midst and goes away."
+    },
+    {
+      "id": "k1n_jas5",
+      "label": "James: Elijah Prayed",
+      "type": "teaching",
+      "refs": [
+        "James 5:13-18"
+      ],
+      "quote": {
+        "ref": "James 5:17-18",
+        "text": "Elijah was a man with a nature like ours, and he prayed fervently that it might not rain, and for three years and six months it did not rain on the earth. Then he prayed again, and heaven gave rain, and the earth bore its fruit."
+      },
+      "summary": "James tells believers to pray: the sick, the suffering, and those who have sinned. The prayer of a righteous person has great power. His example is Elijah, a man with a nature like ours, whose prayers shut the sky and opened it again."
+    },
+    {
+      "id": "k1n_rom11",
+      "label": "Romans: A Remnant Chosen by Grace",
+      "type": "teaching",
+      "refs": [
+        "Romans 11:1-6"
+      ],
+      "quote": {
+        "ref": "Romans 11:5",
+        "text": "So too at the present time there is a remnant, chosen by grace."
+      },
+      "summary": "Paul asks whether God has rejected his people Israel. By no means. He himself is an Israelite. He quotes Elijah's complaint that he alone was left, and God's answer that he had kept seven thousand. So now too, Paul says, there is a remnant chosen by grace, and if it is by grace, it is no longer on the basis of works."
+    },
+    {
+      "id": "k1n_temple",
+      "label": "John and Acts: A Greater Temple",
+      "type": "teaching",
+      "refs": [
+        "John 2:18-22",
+        "Acts 7:44-50"
+      ],
+      "quote": {
+        "ref": "John 2:19",
+        "text": "Destroy this temple, and in three days I will raise it up."
+      },
+      "summary": "In the temple at Jerusalem Jesus says, Destroy this temple, and in three days I will raise it up. John explains that he was speaking about the temple of his body. Later Stephen tells the council that Solomon built God a house, yet the Most High does not dwell in houses made by hands, just as Solomon himself had prayed."
+    },
+    {
+      "id": "k1n_mt1",
+      "label": "Matthew: The Royal Line",
+      "type": "person",
+      "refs": [
+        "Matthew 1:1",
+        "Matthew 1:6-11"
+      ],
+      "quote": {
+        "ref": "Matthew 1:1",
+        "text": "The book of the genealogy of Jesus Christ, the son of David, the son of Abraham."
+      },
+      "summary": "Matthew opens his Gospel with the family line of Jesus. From David the king it runs through Solomon, Rehoboam, and the kings of Judah, down to Jechoniah at the deportation to Babylon. The kings of 1 Kings are Jesus' ancestors. The lamp God kept burning for David in Jerusalem leads to him."
+    }
+  ],
+  "edges": [
+    {
+      "from": "k1o_kings_law",
+      "to": "k1_solomon_throne",
+      "type": "ot_echo",
+      "confidence": "explicit",
+      "refs": [
+        "Deuteronomy 17:18-20",
+        "1 Kings 2:3-4"
+      ],
+      "note": "David tells Solomon to keep God's statutes and commandments 'as it is written in the Law of Moses' (2:3). The law for the king says he must keep a copy of the law and read it all his life, 'that he may continue long in his kingdom' (Deuteronomy 17:20). David names the Law of Moses. He does not quote Deuteronomy 17 itself, so this is shared thought and not a marked quotation."
+    },
+    {
+      "from": "k1_solomon_throne",
+      "to": "k1_wisdom",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "1 Kings 2:46",
+        "1 Kings 3:3",
+        "1 Kings 3:6-7"
+      ],
+      "note": "Chapter 2 ends, 'So the kingdom was established in the hand of Solomon' (2:46). Chapter 3 says Solomon loved the LORD, walking in the statutes of David his father (3:3). At Gibeon he begins his prayer by remembering that God has made him king in place of David his father (3:7). The text carries the reader from the throne to the prayer."
+    },
+    {
+      "from": "k1_wisdom",
+      "to": "k1_temple",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "1 Kings 5:5",
+        "1 Kings 5:7",
+        "1 Kings 5:12"
+      ],
+      "note": "While Solomon prepares to build, the text says, 'And the LORD gave Solomon wisdom, as he promised him' (5:12). That points back to the promise at Gibeon (3:12). Hiram of Tyre blesses the LORD 'who has given to David a wise son' (5:7). The wisdom God gave is the wisdom that builds the house."
+    },
+    {
+      "from": "k1_wisdom",
+      "to": "k1_sheba",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "1 Kings 3:12",
+        "1 Kings 10:1",
+        "1 Kings 10:24"
+      ],
+      "note": "The queen comes because of Solomon's fame 'concerning the name of the LORD', to test him with hard questions (10:1). The chapter ends with the whole earth seeking Solomon 'to hear his wisdom, which God had put into his mind' (10:24). That is the wisdom promised at Gibeon (3:12)."
+    },
+    {
+      "from": "k1_wisdom",
+      "to": "k1_heart_turned",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "1 Kings 3:5",
+        "1 Kings 9:2",
+        "1 Kings 11:9"
+      ],
+      "note": "The LORD 'was angry with Solomon, because his heart had turned away from the LORD, the God of Israel, who had appeared to him twice' (11:9). The first time was at Gibeon (3:5). The second time was after the temple was finished (9:2). The text itself joins the gift to the fall."
+    },
+    {
+      "from": "k1_temple",
+      "to": "k1_heart_turned",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "1 Kings 9:3-9",
+        "1 Kings 11:9-11"
+      ],
+      "note": "After the temple is dedicated, the LORD appears to Solomon again. He promises to keep David's line on the throne if Solomon walks before him, and warns that if they turn aside to serve other gods, Israel will be cut off and this house will become a heap of ruins (9:4-9). In chapter 11 Solomon does turn aside, and the LORD says, 'you have not kept my covenant and my statutes' (11:11)."
+    },
+    {
+      "from": "k1o_kings_law",
+      "to": "k1_heart_turned",
+      "type": "ot_echo",
+      "confidence": "explicit",
+      "refs": [
+        "Deuteronomy 17:16-17",
+        "1 Kings 10:26-29",
+        "1 Kings 11:3-4"
+      ],
+      "note": "This is shared wording and not a marked quotation. The law forbids the king three things: many horses brought from Egypt, many wives 'lest his heart turn away', and excessive silver and gold (Deuteronomy 17:16-17). 1 Kings tells of Solomon's horses imported from Egypt (10:28), silver as common as stone in Jerusalem (10:27), and 700 wives and 300 concubines: 'And his wives turned away his heart' (11:3). The text does not name Deuteronomy 17. The command it does recall in 11:2 is the one against marrying into the nations (compare Deuteronomy 7:3-4)."
+    },
+    {
+      "from": "k1_heart_turned",
+      "to": "k1_division",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "1 Kings 11:29-39",
+        "1 Kings 12:15"
+      ],
+      "note": "Ahijah the prophet told Jeroboam that God would give him ten tribes (11:31). When Rehoboam refuses the people, the text says, 'it was a turn of affairs brought about by the LORD that he might fulfill his word, which the LORD spoke by Ahijah the Shilonite to Jeroboam the son of Nebat' (12:15). The book names the earlier word and says it was kept."
+    },
+    {
+      "from": "k1_division",
+      "to": "k1_calves",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "1 Kings 12:26-28"
+      ],
+      "note": "Jeroboam reasons, 'If this people go up to offer sacrifices in the temple of the LORD at Jerusalem, then the heart of this people will turn again to their lord, to Rehoboam king of Judah' (12:27). So he makes the calves. The split of the kingdom is the reason the text gives for them."
+    },
+    {
+      "from": "k1_calves",
+      "to": "k1_ahab",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "1 Kings 16:31",
+        "1 Kings 13:33-34"
+      ],
+      "note": "Ahab's reign is introduced this way: 'as if it had been a light thing for him to walk in the sins of Jeroboam the son of Nebat, he took for his wife Jezebel' and served Baal (16:31). The book measures every northern king by Jeroboam's sin, and Ahab goes further."
+    },
+    {
+      "from": "k1_ahab",
+      "to": "k1_elijah_widow",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "1 Kings 16:33",
+        "1 Kings 17:1"
+      ],
+      "note": "Chapter 16 ends with Ahab provoking the LORD more than all the kings before him (16:33). Chapter 17 begins with Elijah speaking to Ahab: 'there shall be neither dew nor rain these years, except by my word' (17:1). The prophet's first word is aimed at this king."
+    },
+    {
+      "from": "k1_elijah_widow",
+      "to": "k1_carmel",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "1 Kings 17:1",
+        "1 Kings 18:1"
+      ],
+      "note": "The drought Elijah announced (17:1) is the setting of Carmel: 'After many days the word of the LORD came to Elijah, in the third year, saying, Go, show yourself to Ahab, and I will send rain upon the earth' (18:1). The rain comes at the end of chapter 18."
+    },
+    {
+      "from": "k1_carmel",
+      "to": "k1_horeb",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "1 Kings 18:40",
+        "1 Kings 19:1-3"
+      ],
+      "note": "'Ahab told Jezebel all that Elijah had done, and how he had killed all the prophets with the sword' (19:1). Jezebel's threat sends Elijah running. The victory on Carmel and the flight to Horeb are one story in the text."
+    },
+    {
+      "from": "k1_ahab",
+      "to": "k1_naboth",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "1 Kings 21:1",
+        "1 Kings 21:25"
+      ],
+      "note": "The vineyard is next to the palace of 'Ahab king of Samaria' (21:1). The chapter adds the book's verdict: 'There was none who sold himself to do what was evil in the sight of the LORD like Ahab, whom Jezebel his wife incited' (21:25)."
+    },
+    {
+      "from": "k1_naboth",
+      "to": "k1_micaiah",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "1 Kings 21:19",
+        "1 Kings 21:29",
+        "1 Kings 22:38",
+        "2 Kings 9:25-26"
+      ],
+      "note": "Elijah told Ahab, 'In the place where dogs licked up the blood of Naboth shall dogs lick your own blood' (21:19). After Ahab's death, dogs lick up his blood at the pool of Samaria, 'according to the word of the LORD that he had spoken' (22:38). The text links the two. It also says the LORD delayed part of the judgment until the days of Ahab's son, because Ahab humbled himself (21:29), and the body of that son is later thrown on Naboth's plot (2 Kings 9:25-26)."
+    },
+    {
+      "from": "k1_sheba",
+      "to": "k1n_mt12",
+      "type": "ot_echo",
+      "confidence": "explicit",
+      "refs": [
+        "1 Kings 10:1-9",
+        "Matthew 12:42"
+      ],
+      "note": "Jesus names the queen of the South and her journey to hear the wisdom of Solomon. He does not quote 1 Kings 10, so this is a reference to the story and not a quotation. Matthew's 'queen of the South' is the queen of Sheba of 1 Kings 10, who came from far away to hear Solomon."
+    },
+    {
+      "from": "k1_wisdom",
+      "to": "k1n_mt12",
+      "type": "ot_echo",
+      "confidence": "explicit",
+      "refs": [
+        "1 Kings 3:12",
+        "1 Kings 4:29-31",
+        "Matthew 12:42"
+      ],
+      "note": "The comparison is Jesus' own: 'something greater than Solomon is here.' 1 Kings says God gave Solomon wisdom beyond measure, so that none like him had been before him (3:12; 4:29-31). Jesus places himself above that. Just before, he said, 'something greater than the temple is here' (12:6). That Jesus is greater than Solomon is stated. How far the details of Solomon's reign picture Christ is a matter of interpretation."
+    },
+    {
+      "from": "k1_elijah_widow",
+      "to": "k1n_lk4",
+      "type": "ot_echo",
+      "confidence": "explicit",
+      "refs": [
+        "1 Kings 17:8-16",
+        "1 Kings 18:1",
+        "Luke 4:25-26"
+      ],
+      "note": "Jesus retells 1 Kings 17 by name: Elijah was sent 'only to Zarephath, in the land of Sidon, to a woman who was a widow'. He does not quote the text. He says the drought lasted 'three years and six months'. 1 Kings 18:1 says the word came 'in the third year', and James 5:17 also gives three years and six months. The point Jesus draws is that God sent his prophet to a foreigner."
+    },
+    {
+      "from": "k1_elijah_widow",
+      "to": "k1n_jas5",
+      "type": "ot_echo",
+      "confidence": "explicit",
+      "refs": [
+        "1 Kings 17:1",
+        "James 5:17"
+      ],
+      "note": "James names Elijah and says he 'prayed fervently that it might not rain'. 1 Kings 17:1 records Elijah's word to Ahab, 'As the LORD, the God of Israel, lives, before whom I stand', but does not mention a prayer for drought. James tells us something the narrative leaves unsaid. He does not quote 1 Kings."
+    },
+    {
+      "from": "k1_carmel",
+      "to": "k1n_jas5",
+      "type": "ot_echo",
+      "confidence": "explicit",
+      "refs": [
+        "1 Kings 18:41-45",
+        "James 5:18"
+      ],
+      "note": "On Carmel Elijah bowed himself down to the earth and put his face between his knees, and the servant went seven times to look for a cloud (18:42-44). Then there was a great rain. James says, 'Then he prayed again, and heaven gave rain'. James names Elijah and refers to the story. He does not quote it."
+    },
+    {
+      "from": "k1_horeb",
+      "to": "k1n_rom11",
+      "type": "quoted_by",
+      "confidence": "explicit",
+      "refs": [
+        "1 Kings 19:10",
+        "1 Kings 19:14",
+        "1 Kings 19:18",
+        "Romans 11:2-4"
+      ],
+      "note": "Paul says, 'Do you not know what the Scripture says of Elijah', and quotes him: 'Lord, they have killed your prophets, they have demolished your altars, and I alone am left, and they seek my life.' Then he gives God's reply: 'I have kept for myself seven thousand men who have not bowed the knee to Baal.' 1 Kings 19:18 has 'I will leave seven thousand in Israel, all the knees that have not bowed to Baal'. Paul's wording is shorter, and he puts Elijah's two clauses about prophets and altars in the reverse order of 19:10."
+    },
+    {
+      "from": "k1_temple",
+      "to": "k1n_temple",
+      "type": "ot_echo",
+      "confidence": "explicit",
+      "refs": [
+        "1 Kings 6:1",
+        "1 Kings 8:27",
+        "Acts 7:47-49",
+        "John 2:19-21"
+      ],
+      "note": "Stephen names Solomon's temple: 'But it was Solomon who built a house for him. Yet the Most High does not dwell in houses made by hands' (Acts 7:47-48). He quotes Isaiah 66:1-2, not 1 Kings, but Solomon said the same thing at the dedication: 'heaven and the highest heaven cannot contain you; how much less this house that I have built!' (8:27). In John 2 the temple Jesus stands in is the rebuilt temple of his day, and John says Jesus 'was speaking about the temple of his body' (2:21). That Jesus' body is the true temple is John's own word. Reading Solomon's temple in particular as a picture of Christ is a further step, and it is a matter of interpretation."
+    },
+    {
+      "from": "k1_solomon_throne",
+      "to": "k1n_mt1",
+      "type": "family_line",
+      "confidence": "explicit",
+      "refs": [
+        "1 Kings 1:39",
+        "1 Kings 2:12",
+        "Matthew 1:6-7"
+      ],
+      "note": "Matthew writes, 'David was the father of Solomon by the wife of Uriah, and Solomon the father of Rehoboam' (1:6-7). Solomon, made king in 1 Kings 1 to 2, and his son Rehoboam, in whose days the kingdom split, are both named in the line of Jesus."
+    },
+    {
+      "from": "k1_heart_turned",
+      "to": "k1n_mt1",
+      "type": "promise_narrowing",
+      "confidence": "typology",
+      "refs": [
+        "1 Kings 11:36",
+        "1 Kings 15:4",
+        "2 Kings 8:19",
+        "Matthew 1:7-11"
+      ],
+      "note": "This line is marked interpretive. 1 Kings says God kept one tribe for Solomon's son 'that David my servant may always have a lamp before me in Jerusalem' (11:36), and repeats the picture in 15:4 and 2 Kings 8:19. Matthew's list runs through those very kings of Judah to the exile (1:7-11). Matthew does not mention the lamp. Reading his list as the lamp that never went out is a reading of the two texts together."
+    }
+  ]
+}

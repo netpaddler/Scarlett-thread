@@ -11,7 +11,7 @@
       "The early date of the Exodus (c. 1446 BC, from 1 Kings 6:1) is primary. The late date (c. 1260s BC) is always shown beside it.",
       "nodes lists the map stops an entry belongs to. books limits an entry to one map. An entry with no books key shows on every map.",
       "Sources are named at the level of the work. Do not add a page number, a date, or an event that has not been checked.",
-      "books uses the map keys advent, deuteronomy, isaiah_book, and revelation. The Isaiah key is isaiah_book because the Advent map already has a stop with the id isaiah."
+      "books uses the map keys advent, deuteronomy, isaiah_book, revelation, ezekiel, kings1, and kings2. The Isaiah key is isaiah_book because the Advent map already has a stop with the id isaiah."
     ]
   },
   "certainty": {
@@ -123,7 +123,7 @@
     {
       "id": "b_sermon",
       "track": "bible",
-      "books": ["deuteronomy"],
+      "books": ["deuteronomy", "kings1"],
       "label": "Moses preaches Deuteronomy",
       "date": { "start": -1406, "end": null, "display": "c. 1406 BC" },
       "certainty": "disputed",
@@ -138,7 +138,7 @@
         }
       ],
       "source": "Deuteronomy 1:1-5",
-      "nodes": ["dt_moses", "dt_decalogue", "dt_shema", "dt_wilderness_test", "dt_prophet", "dt_hanged", "dt_curses", "dt_word_near", "dt_song"]
+      "nodes": ["dt_moses", "dt_decalogue", "dt_shema", "dt_wilderness_test", "dt_prophet", "dt_hanged", "dt_curses", "dt_word_near", "dt_song", "k1o_kings_law"]
     },
     {
       "id": "b_moses_death",
@@ -160,13 +160,13 @@
     {
       "id": "b_david",
       "track": "bible",
-      "books": ["advent"],
+      "books": ["advent", "kings1"],
       "label": "God's covenant with David",
       "date": { "start": -1010, "end": -970, "display": "c. 1010 to 970 BC" },
       "certainty": "approximate",
       "note": "David reigns forty years. During that reign God promises him a house and a throne that will last forever. The exact year of the promise is not given, so the whole reign is shown.",
       "source": "2 Samuel 5:4-5; 2 Samuel 7:12-16. The reign is counted back from the division of the kingdom, c. 930 BC, as dated in Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings.",
-      "nodes": ["covenant_david"]
+      "nodes": ["covenant_david", "k1_solomon_throne"]
     },
     {
       "id": "b_temple",
@@ -176,7 +176,7 @@
       "certainty": "approximate",
       "note": "Solomon begins to build the temple in the fourth year of his reign. 1 Kings 6:1 counts this as the 480th year after the Exodus, which is where the early date of the Exodus comes from.",
       "source": "1 Kings 6:1; 1 Kings 11:42. Solomon's years are counted back from the division of the kingdom, c. 930 BC, as dated in Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings. The ESV Study Bible gives about 966 BC.",
-      "nodes": []
+      "nodes": ["k1_temple"]
     },
     {
       "id": "b_isaiah",
@@ -247,7 +247,7 @@
         }
       ],
       "source": "Matthew 2:1; Luke 2:1-7; Josephus, Jewish Antiquities 17",
-      "nodes": ["jesus_birth", "jesus", "joseph", "mary", "bethlehem", "isn_mt1"]
+      "nodes": ["jesus_birth", "jesus", "joseph", "mary", "bethlehem", "isn_mt1", "k1n_mt1", "k2n_mt1"]
     },
     {
       "id": "b_magi",
@@ -274,13 +274,13 @@
     {
       "id": "b_ministry",
       "track": "bible",
-      "books": ["advent"],
+      "books": ["advent", "ezekiel", "kings1", "kings2"],
       "label": "The public ministry of Jesus",
       "date": { "start": 27, "end": 33, "display": "c. AD 27 to 33" },
       "certainty": "approximate",
       "note": "Jesus preaches, heals, and teaches. In these years he says, \"I am the bread of life.\" The ministry begins c. AD 27 to 29 and ends at the cross, c. AD 30 or 33.",
       "source": "Luke 3:1-2; Luke 3:23; John 6:35",
-      "nodes": ["jesus", "bread_of_life"]
+      "nodes": ["jesus", "bread_of_life", "ezn_jn10", "ezn_jn3", "ezn_jn7", "ezn_jn1", "k1n_mt12", "k1n_temple", "k2n_lk7", "k2n_mt14", "k2n_mt17"]
     },
     {
       "id": "b_cross",
@@ -335,13 +335,13 @@
     {
       "id": "b_romans",
       "track": "bible",
-      "books": ["deuteronomy"],
+      "books": ["deuteronomy", "kings1"],
       "label": "Paul writes Romans",
       "date": { "start": 57, "end": null, "display": "c. AD 57" },
       "certainty": "approximate",
       "note": "Paul writes to the church in Rome near the end of his third missionary journey, probably from Corinth, just before he carries a gift to Jerusalem.",
       "source": "Romans 15:25-26; Romans 16:1; Acts 20:2-3",
-      "nodes": ["nt_rom10"]
+      "nodes": ["nt_rom10", "k1n_rom11"]
     },
 
     {
@@ -462,7 +462,8 @@
       "date": { "start": -722, "end": null, "display": "722 BC" },
       "certainty": "firm",
       "note": "Assyria takes Samaria, the capital of the northern kingdom of Israel, and carries its people into exile. Some books give 723 or 721 BC.",
-      "source": "2 Kings 17:5-6; 2 Kings 18:9-12. Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings, places it in the year that ran from spring 723 to spring 722 BC, and argues for 723."
+      "source": "2 Kings 17:5-6; 2 Kings 18:9-12. Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings, places it in the year that ran from spring 723 to spring 722 BC, and argues for 723.",
+      "nodes": ["k2_samaria_falls"]
     },
     {
       "id": "w_sennacherib",
@@ -471,7 +472,8 @@
       "date": { "start": -701, "end": null, "display": "701 BC" },
       "certainty": "firm",
       "note": "The king of Assyria takes the towns of Judah and threatens Jerusalem in the reign of Hezekiah. The Lord delivers the city. Sennacherib's own record of the campaign survives.",
-      "source": "2 Kings 18:13 to 19:37; Isaiah 36:1 to 37:38; the Taylor Prism, British Museum"
+      "source": "2 Kings 18:13 to 19:37; Isaiah 36:1 to 37:38; the Taylor Prism, British Museum",
+      "nodes": ["k2_hezekiah"]
     },
     {
       "id": "w_babylon",
@@ -504,7 +506,8 @@
           "note": "Scholars differ by one year, because of how the years of the kings are counted. Both 587 and 586 BC are widely used."
         }
       ],
-      "source": "2 Kings 25:1-21; Jeremiah 52:12-30; Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings"
+      "source": "2 Kings 25:1-21; Jeremiah 52:12-30; Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings",
+      "nodes": ["ez_fall_reported", "k2_jerusalem_falls"]
     },
     {
       "id": "w_persia",
@@ -650,13 +653,13 @@
     {
       "id": "bi_hezekiah",
       "track": "bible",
-      "books": ["isaiah_book"],
+      "books": ["isaiah_book", "kings2"],
       "label": "Hezekiah and Sennacherib",
       "date": { "start": -701, "end": null, "display": "701 BC" },
       "certainty": "firm",
       "note": "In the fourteenth year of King Hezekiah, Sennacherib of Assyria takes the fortified towns of Judah and threatens Jerusalem. Hezekiah prays, Isaiah brings God's answer, and the LORD delivers the city. The world history track shows the same year from the Assyrian side.",
       "source": "Isaiah 36:1 to 37:38; 2 Kings 18:13 to 19:37; the Taylor Prism, British Museum",
-      "nodes": ["is_hezekiah"]
+      "nodes": ["is_hezekiah", "k2_hezekiah"]
     },
     {
       "id": "bi_later",
@@ -681,24 +684,24 @@
     {
       "id": "br_ezekiel1",
       "track": "bible",
-      "books": ["revelation"],
+      "books": ["revelation", "ezekiel"],
       "label": "Ezekiel sees the glory of the LORD",
       "date": { "start": -593, "end": null, "display": "593 BC" },
       "certainty": "firm",
       "note": "Ezekiel dates this vision to the fifth year of the exile of King Jehoiachin, who was taken to Babylon in 597 BC. Ezekiel was among the exiles by the Chebar canal in Babylonia, in what is now Iraq.",
       "source": "Ezekiel 1:1-3; 2 Kings 24:10-16; the Babylonian Chronicles, British Museum",
-      "nodes": ["rvo_ezekiel1"]
+      "nodes": ["rvo_ezekiel1", "ez_call"]
     },
     {
       "id": "br_ezekiel47",
       "track": "bible",
-      "books": ["revelation"],
+      "books": ["revelation", "ezekiel"],
       "label": "Ezekiel's vision of the temple river",
       "date": { "start": -573, "end": null, "display": "c. 573 BC" },
       "certainty": "approximate",
       "note": "Ezekiel dates his vision of a new temple to the twenty-fifth year of the exile, the fourteenth year after Jerusalem fell. The river that flows from the temple is part of that vision.",
       "source": "Ezekiel 40:1; Ezekiel 47:1-12",
-      "nodes": ["rvo_ezekiel47"]
+      "nodes": ["rvo_ezekiel47", "ez_temple", "ez_glory_returns", "ez_river", "ez_lord_there"]
     },
     {
       "id": "br_daniel7",
@@ -734,13 +737,13 @@
     {
       "id": "bi_galilee",
       "track": "bible",
-      "books": ["isaiah_book"],
+      "books": ["isaiah_book", "kings1", "kings2"],
       "label": "Jesus begins to preach in Galilee",
       "date": { "start": 27, "end": 29, "display": "c. AD 27 to 29" },
       "certainty": "approximate",
       "note": "After John the Baptist is arrested, Jesus makes his home in Capernaum and preaches through Galilee. In the synagogue at Nazareth he reads from Isaiah 61. Luke dates the preaching of John the Baptist to the fifteenth year of Tiberius, c. AD 28 or 29, or a little earlier if the years are counted from when Tiberius began to share the rule.",
       "source": "Matthew 4:12-17; Luke 3:1-2; Luke 4:14-21",
-      "nodes": ["isn_mt4", "isn_lk4"]
+      "nodes": ["isn_mt4", "isn_lk4", "k1n_lk4", "k2n_lk4"]
     },
     {
       "id": "bi_philip",
@@ -767,7 +770,7 @@
     {
       "id": "br_patmos",
       "track": "bible",
-      "books": ["isaiah_book", "revelation"],
+      "books": ["isaiah_book", "revelation", "ezekiel"],
       "label": "John writes Revelation on Patmos",
       "date": { "start": 95, "end": null, "display": "c. AD 95" },
       "certainty": "disputed",
@@ -782,7 +785,7 @@
         }
       ],
       "source": "Revelation 1:1-3; Revelation 1:9-11; Irenaeus, Against Heresies 5.30.3; Eusebius, Church History 3.18",
-      "nodes": ["rv_christ", "rv_churches", "rv_throne", "rv_lamb", "rv_seals", "rv_multitude", "rv_trumpets", "rv_dragon", "rv_beasts", "rv_babylon", "rv_supper", "rv_return", "rv_millennium", "rv_judgment", "rv_new_creation", "rv_river", "isn_rev21"]
+      "nodes": ["rv_christ", "rv_churches", "rv_throne", "rv_lamb", "rv_seals", "rv_multitude", "rv_trumpets", "rv_dragon", "rv_beasts", "rv_babylon", "rv_supper", "rv_return", "rv_millennium", "rv_judgment", "rv_new_creation", "rv_river", "isn_rev21", "ezn_rev20", "ezn_rev21"]
     },
     {
       "id": "w_domitian",
@@ -793,6 +796,358 @@
       "certainty": "firm",
       "note": "The Roman emperor at the time most scholars place the writing of Revelation. Early Christian writers remember him as a persecutor of the church. Historians today differ on how wide that persecution was.",
       "source": "Suetonius, The Life of Domitian; Eusebius, Church History 3.17 to 3.20; The Oxford Classical Dictionary"
+    },
+    {
+      "id": "bz_exile597",
+      "track": "bible",
+      "books": ["ezekiel"],
+      "label": "Ezekiel taken to Babylon",
+      "date": { "start": -597, "end": null, "display": "597 BC" },
+      "certainty": "firm",
+      "note": "Nebuchadnezzar takes Jerusalem and carries King Jehoiachin to Babylon with the leading men of Judah. Ezekiel, a priest, is among them. He later dates his visions by the years of this exile.",
+      "source": "2 Kings 24:10-16; Ezekiel 1:2; Ezekiel 33:21; the Babylonian Chronicles, British Museum",
+      "nodes": ["ez_call"]
+    },
+    {
+      "id": "bz_signs",
+      "track": "bible",
+      "books": ["ezekiel"],
+      "label": "Ezekiel's sign acts",
+      "date": { "start": -593, "end": -592, "display": "c. 593 to 592 BC" },
+      "certainty": "approximate",
+      "note": "The watchman's charge comes seven days after the call. The sign acts of chapters 4 and 5 follow, before the next dated vision in the sixth year of the exile. Their exact dates are not given.",
+      "source": "Ezekiel 3:16; Ezekiel 4:1 to 5:17; Ezekiel 8:1",
+      "nodes": ["ez_watchman", "ez_siege"]
+    },
+    {
+      "id": "bz_vision592",
+      "track": "bible",
+      "books": ["ezekiel"],
+      "label": "The glory leaves the temple",
+      "date": { "start": -592, "end": null, "display": "592 BC" },
+      "certainty": "firm",
+      "note": "Ezekiel dates this vision to the sixth month of the sixth year of the exile, in the late summer of 592 BC. In it he sees the glory leave the temple, and he hears the first promise of a new heart.",
+      "source": "Ezekiel 8:1; Ezekiel 11:19-23",
+      "nodes": ["ez_glory_departs", "ez_new_heart"]
+    },
+    {
+      "id": "bz_oracles",
+      "track": "bible",
+      "books": ["ezekiel"],
+      "label": "Oracles before the siege",
+      "date": { "start": -592, "end": -588, "display": "c. 592 to 588 BC" },
+      "certainty": "approximate",
+      "note": "Chapters 12 to 23 come between the dated visions of 592 BC (8:1) and 591 BC (20:1) and the start of the siege in 588 BC (24:1). The foundling, the riddle of the cedar, the soul who sins, and the removed crown belong to these years. Their exact dates are not given.",
+      "source": "Ezekiel 8:1; Ezekiel 20:1; Ezekiel 24:1-2",
+      "nodes": ["ez_foundling", "ez_twig", "ez_responsibility", "ez_whose_right"]
+    },
+    {
+      "id": "bz_report",
+      "track": "bible",
+      "books": ["ezekiel"],
+      "label": "News of Jerusalem's fall reaches Ezekiel",
+      "date": { "start": -585, "end": null, "display": "c. 585 BC" },
+      "certainty": "approximate",
+      "note": "A survivor reaches Ezekiel in the tenth month of the twelfth year of the exile, in the winter after the city fell. Counted from Jehoiachin's exile in 597 BC this falls early in 585 BC. The exact date depends on how the years are counted, and it moves with the date of the fall itself, 586 or 587 BC.",
+      "source": "Ezekiel 33:21; 2 Kings 25:8; Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings",
+      "nodes": ["ez_fall_reported"]
+    },
+    {
+      "id": "bz_hope",
+      "track": "bible",
+      "books": ["ezekiel"],
+      "label": "Ezekiel's promises of restoration",
+      "date": { "start": -585, "end": -573, "display": "c. 585 to 573 BC" },
+      "certainty": "approximate",
+      "note": "Chapters 34 to 39 follow the news of the city's fall and come before the dated temple vision of 573 BC. The shepherd, the second promise of a new heart, the dry bones, the two sticks, and Gog belong to these years. Their exact dates are not given.",
+      "source": "Ezekiel 33:21; Ezekiel 34:1 to 39:29; Ezekiel 40:1",
+      "nodes": ["ez_shepherd", "ez_new_heart", "ez_dry_bones", "ez_two_sticks", "ez_gog"]
+    },
+    {
+      "id": "bk1_solomon",
+      "track": "bible",
+      "books": ["kings1"],
+      "label": "Solomon reigns",
+      "date": { "start": -970, "end": -931, "display": "c. 970 to 931 BC" },
+      "certainty": "approximate",
+      "note": "Solomon reigns forty years (1 Kings 11:42). The years are counted back from the division of the kingdom. Edwin Thiele places the division in the year 931/930 BC, so other entries on this site that say c. 930 BC agree with this one.",
+      "source": "1 Kings 11:42; 1 Kings 12:1-20. Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings.",
+      "nodes": ["k1_solomon_throne", "k1_wisdom", "k1_sheba", "k1_heart_turned"]
+    },
+    {
+      "id": "bk1_temple_done",
+      "track": "bible",
+      "books": ["kings1"],
+      "label": "The temple finished",
+      "date": { "start": -959, "end": null, "display": "c. 959 BC" },
+      "certainty": "approximate",
+      "note": "The temple is finished in the eleventh year of Solomon, seven years after it was begun (1 Kings 6:38). The dedication in chapter 8 is held in the seventh month, and the text does not say in which year, so its exact date is not known.",
+      "source": "1 Kings 6:1; 1 Kings 6:37-38; 1 Kings 8:2. Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings.",
+      "nodes": ["k1_temple"]
+    },
+    {
+      "id": "bk1_division",
+      "track": "bible",
+      "books": ["kings1"],
+      "label": "The kingdom divides",
+      "date": { "start": -931, "end": null, "display": "c. 931 BC" },
+      "certainty": "approximate",
+      "note": "After Solomon dies the ten northern tribes make Jeroboam king, and Judah stays with Rehoboam. Jeroboam sets up the golden calves at Bethel and Dan soon after. Thiele places the division in 931/930 BC. Some chronologies place it a few years earlier or later.",
+      "source": "1 Kings 12:1-33. Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings.",
+      "nodes": ["k1_division", "k1_calves"]
+    },
+    {
+      "id": "bk1_ahab",
+      "track": "bible",
+      "books": ["kings1"],
+      "label": "Ahab reigns in Samaria",
+      "date": { "start": -874, "end": -853, "display": "c. 874 to 853 BC" },
+      "certainty": "approximate",
+      "note": "Ahab reigns twenty-two years over Israel in Samaria (1 Kings 16:29). Thiele dates the reign c. 874 to 853 BC, fixed at its end by the battle of Qarqar in 853 BC, where Assyrian records name Ahab. Naboth's vineyard falls in these years. The text does not give its year.",
+      "source": "1 Kings 16:29; 1 Kings 21:1-29. Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings.",
+      "nodes": ["k1_ahab", "k1_naboth"]
+    },
+    {
+      "id": "bk1_elijah",
+      "track": "bible",
+      "books": ["kings1", "kings2"],
+      "label": "Elijah's ministry",
+      "date": { "start": -860, "end": -850, "display": "c. 860 to 850 BC" },
+      "certainty": "approximate",
+      "note": "Elijah prophesies in the reigns of Ahab and his son Ahaziah. Scripture does not give the year of the drought, of Carmel, or of his flight to Horeb, so these are approximate. The drought lasted into a third year (1 Kings 18:1). Jesus and James say three years and six months.",
+      "source": "1 Kings 17:1; 1 Kings 18:1; 2 Kings 1:17; Luke 4:25; James 5:17",
+      "nodes": ["k1_elijah_widow", "k1_carmel", "k1_horeb"]
+    },
+    {
+      "id": "bk1_ramoth",
+      "track": "bible",
+      "books": ["kings1"],
+      "label": "Ahab dies at Ramoth-gilead",
+      "date": { "start": -853, "end": null, "display": "c. 853 BC" },
+      "certainty": "approximate",
+      "note": "Micaiah warns Ahab, and Ahab is killed in battle against Syria at Ramoth-gilead. Thiele places his death in 853 BC, later in the same year as the battle of Qarqar.",
+      "source": "1 Kings 22:1-40. Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings.",
+      "nodes": ["k1_micaiah"]
+    },
+    {
+      "id": "bk1_stephen",
+      "track": "bible",
+      "books": ["kings1"],
+      "label": "Stephen speaks to the council",
+      "date": { "start": 31, "end": 36, "display": "c. AD 31 to 36" },
+      "certainty": "approximate",
+      "note": "Stephen tells the council that Solomon built God a house, yet the Most High does not dwell in houses made by hands. He is stoned soon after, before Saul's conversion. Acts gives no year, so the range is an estimate that follows from the date of the cross.",
+      "source": "Acts 6:8 to 7:60; Acts 8:1",
+      "nodes": ["k1n_temple"]
+    },
+    {
+      "id": "bk1_james",
+      "track": "bible",
+      "books": ["kings1"],
+      "label": "James writes his letter",
+      "date": { "start": 45, "end": 50, "display": "c. AD 45 to 50" },
+      "certainty": "disputed",
+      "note": "James, the brother of the Lord, writes to the twelve tribes in the dispersion. Many conservative scholars date the letter early, before the Jerusalem council of Acts 15.",
+      "alternatives": [
+        {
+          "display": "c. AD 60 to 62",
+          "note": "Others date it late in James's life. Josephus records that James was put to death in Jerusalem in AD 62. Scholars who doubt that James wrote it date it later still."
+        }
+      ],
+      "source": "James 1:1; Acts 15:13; Galatians 1:19; Josephus, Jewish Antiquities 20",
+      "nodes": ["k1n_jas5"]
+    },
+    {
+      "id": "w_shishak",
+      "track": "world",
+      "books": ["kings1"],
+      "label": "Shishak of Egypt invades",
+      "date": { "start": -925, "end": null, "display": "c. 925 BC" },
+      "certainty": "approximate",
+      "note": "In the fifth year of Rehoboam, Shishak king of Egypt comes against Jerusalem and takes the treasures of the temple and the palace (1 Kings 14:25-26). He is usually identified with Pharaoh Shoshenq I, whose list of conquered towns is carved on a temple wall at Karnak in Egypt.",
+      "source": "1 Kings 14:25-26; 2 Chronicles 12:2-9; K. A. Kitchen, On the Reliability of the Old Testament; Ian Shaw, ed., The Oxford History of Ancient Egypt"
+    },
+    {
+      "id": "w_qarqar",
+      "track": "world",
+      "label": "The battle of Qarqar",
+      "date": { "start": -853, "end": null, "display": "853 BC" },
+      "certainty": "firm",
+      "note": "Shalmaneser III of Assyria fights a league of western kings at Qarqar in Syria. His Kurkh Monolith names Ahab the Israelite among them, with two thousand chariots. The Bible does not mention this battle. The Assyrian year is fixed by the Assyrian lists of officials and an eclipse.",
+      "source": "The Kurkh Monolith, British Museum; James B. Pritchard, ed., Ancient Near Eastern Texts; Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings",
+      "nodes": ["k1_ahab"]
+    },
+    {
+      "id": "w_mesha",
+      "track": "world",
+      "books": ["kings1", "kings2"],
+      "label": "The Mesha Stele",
+      "date": { "start": -840, "end": null, "display": "c. 840 BC" },
+      "certainty": "approximate",
+      "note": "Mesha king of Moab sets up a stone telling how Omri king of Israel humbled Moab for many days, and how Mesha threw off Israel's rule. It names the LORD, the God of Israel. 2 Kings 3:4-5 says Mesha rebelled after Ahab died. The stone is now in the Louvre in Paris.",
+      "source": "2 Kings 3:4-5; the Mesha Stele, Louvre Museum; James B. Pritchard, ed., Ancient Near Eastern Texts",
+      "nodes": ["k1_ahab"]
+    },
+    {
+      "id": "w_tel_dan",
+      "track": "world",
+      "books": ["kings1", "kings2"],
+      "label": "The Tel Dan Stele",
+      "date": { "start": -841, "end": -800, "display": "c. 841 to 800 BC" },
+      "certainty": "approximate",
+      "note": "Pieces of an Aramaic victory stone found at Tel Dan in 1993 and 1994. A king of Aram, most likely Hazael, boasts of killing a king of Israel and a king of the house of David. Most scholars read the words house of David as a name for the royal family of Judah. That makes it the oldest known mention of David outside the Bible. A few scholars have read the words another way. 2 Kings 9 credits Jehu with the deaths of those two kings.",
+      "source": "2 Kings 8:28 to 9:28; the Tel Dan Stele, Israel Museum; K. A. Kitchen, On the Reliability of the Old Testament",
+      "nodes": ["k1_heart_turned"]
+    },
+    {
+      "id": "bk2_elijah_up",
+      "track": "bible",
+      "books": ["kings2"],
+      "label": "Elijah taken up",
+      "date": { "start": -850, "end": null, "display": "c. 850 BC" },
+      "certainty": "approximate",
+      "note": "Elijah is taken up by a whirlwind early in the reign of Joram of Israel, about the time of the war with Moab. The text gives no year, so this date is only an estimate from the reigns of the kings.",
+      "source": "2 Kings 1:17; 2 Kings 2:1-15; 2 Kings 3:1. The kings' years follow Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings.",
+      "nodes": ["k2_chariot"]
+    },
+    {
+      "id": "bk2_elisha",
+      "track": "bible",
+      "books": ["kings2"],
+      "label": "Elisha the prophet",
+      "date": { "start": -850, "end": -795, "display": "c. 850 to 795 BC" },
+      "certainty": "approximate",
+      "note": "Elisha served for more than fifty years, from Elijah's departure into the reign of Joash of Israel, when he fell sick and died. The miracles in 2 Kings 4 to 6 are not dated, and they may not be told in the order they happened.",
+      "source": "2 Kings 2:15; 2 Kings 4:1 to 6:23; 2 Kings 13:14-20. The kings' years follow Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings.",
+      "nodes": ["k2_shunammite", "k2_loaves", "k2_naaman", "k2_dothan"]
+    },
+    {
+      "id": "bk2_jehu",
+      "track": "bible",
+      "books": ["kings2"],
+      "label": "Jehu becomes king of Israel",
+      "date": { "start": -841, "end": null, "display": "841 BC" },
+      "certainty": "firm",
+      "note": "Jehu kills Joram of Israel and Ahaziah of Judah on the same day and takes the throne. The year is fixed by Assyrian records: Shalmaneser III received Jehu's tribute in his eighteenth year, 841 BC. Some books give 842 BC.",
+      "source": "2 Kings 9:1 to 10:36; the Black Obelisk, British Museum; Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings",
+      "nodes": ["k2_jehu"]
+    },
+    {
+      "id": "bk2_athaliah",
+      "track": "bible",
+      "books": ["kings2"],
+      "label": "Athaliah rules, Joash is hidden",
+      "date": { "start": -841, "end": -835, "display": "c. 841 to 835 BC" },
+      "certainty": "approximate",
+      "note": "After Jehu kills her son Ahaziah, Athaliah rules Judah for six years while the baby Joash is hidden in the temple. In the seventh year Jehoiada the priest crowns Joash.",
+      "source": "2 Kings 11:1-21. The years follow Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings.",
+      "nodes": ["k2_joash"]
+    },
+    {
+      "id": "bk2_hezekiah_reform",
+      "track": "bible",
+      "books": ["kings2"],
+      "label": "Hezekiah's reform",
+      "date": { "start": -715, "end": null, "display": "c. 715 BC" },
+      "certainty": "disputed",
+      "note": "Hezekiah removes the high places and breaks the bronze serpent. 2 Chronicles 29:3 places the start of his reform in the first year of his reign. Thiele dates the start of his sole reign to 716/715 BC.",
+      "alternatives": [
+        {
+          "label": "Hezekiah's reign (earlier start)",
+          "start": -729,
+          "end": null,
+          "display": "c. 729 BC",
+          "note": "2 Kings 18:1 and 18:9 to 10 tie Hezekiah's first years to Hoshea of Israel, which points to a start c. 729 BC. Some scholars take that as a coregency with his father Ahaz, and others as the true start of his reign. The dates of Hezekiah are among the hardest in Kings."
+        }
+      ],
+      "source": "2 Kings 18:1-8; 2 Chronicles 29:3; Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings",
+      "nodes": ["k2_hezekiah"]
+    },
+    {
+      "id": "bk2_manasseh",
+      "track": "bible",
+      "books": ["kings2"],
+      "label": "Manasseh reigns",
+      "date": { "start": -697, "end": -642, "display": "c. 697 to 642 BC" },
+      "certainty": "approximate",
+      "note": "Manasseh reigns fifty-five years, the longest of any king of Judah. On Thiele's reckoning the first ten or so years were shared with his father Hezekiah, and his sole reign began c. 686 BC.",
+      "source": "2 Kings 21:1; Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings",
+      "nodes": ["k2_manasseh"]
+    },
+    {
+      "id": "bk2_josiah",
+      "track": "bible",
+      "books": ["kings2"],
+      "label": "Josiah finds the Book of the Law",
+      "date": { "start": -622, "end": null, "display": "622 BC" },
+      "certainty": "approximate",
+      "note": "The book is found in the eighteenth year of Josiah's reign, and his reform and Passover follow in the same year. Some books give 621 BC, depending on how the start of his reign is counted.",
+      "source": "2 Kings 22:3; 2 Kings 23:23; Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings",
+      "nodes": ["k2_josiah"]
+    },
+    {
+      "id": "bk2_zechariah",
+      "track": "bible",
+      "books": ["kings2"],
+      "label": "Gabriel speaks to Zechariah",
+      "date": { "start": -7, "end": -6, "display": "c. 7 to 6 BC" },
+      "certainty": "approximate",
+      "note": "Gabriel tells the priest Zechariah in the temple that his son John will go before the Lord in the spirit and power of Elijah. Luke places it in the days of Herod, king of Judea, about six months before Gabriel comes to Mary.",
+      "source": "Luke 1:5-25; Luke 1:26",
+      "nodes": ["k2n_lk1"]
+    },
+    {
+      "id": "w_black_obelisk",
+      "track": "world",
+      "books": ["kings2"],
+      "label": "Jehu on the Black Obelisk",
+      "date": { "start": -841, "end": null, "display": "841 BC" },
+      "certainty": "firm",
+      "note": "The Black Obelisk of Shalmaneser III of Assyria shows a man bowing before the king, and the caption calls him Jehu, son of Omri, bringing tribute. Omri was not Jehu's father. Assyria called the kings of Israel by the name of the dynasty that built Samaria. It is the only picture of an Israelite king known from the time.",
+      "source": "The Black Obelisk, British Museum; James B. Pritchard, Ancient Near Eastern Texts; 2 Kings 9 to 10",
+      "nodes": ["k2_jehu"]
+    },
+    {
+      "id": "w_megiddo",
+      "track": "world",
+      "books": ["kings2"],
+      "label": "Josiah killed at Megiddo",
+      "date": { "start": -609, "end": null, "display": "609 BC" },
+      "certainty": "firm",
+      "note": "Pharaoh Necho II of Egypt marches north to help what is left of Assyria against Babylon. Josiah goes out to meet him at Megiddo and is killed. Megiddo is a ruin mound in northern Israel today.",
+      "source": "2 Kings 23:29-30; 2 Chronicles 35:20-24; the Babylonian Chronicles, British Museum",
+      "nodes": ["k2_josiah"]
+    },
+    {
+      "id": "w_carchemish",
+      "track": "world",
+      "label": "The battle of Carchemish",
+      "date": { "start": -605, "end": null, "display": "605 BC" },
+      "certainty": "firm",
+      "note": "Nebuchadnezzar, the crown prince of Babylon, defeats the army of Egypt at Carchemish on the Euphrates, on today's border of Turkey and Syria. Later that year he becomes king. Babylon now rules the lands west of the Euphrates, including Judah.",
+      "source": "2 Kings 24:7; Jeremiah 46:2; the Babylonian Chronicles, British Museum",
+      "nodes": ["k2_jerusalem_falls"]
+    },
+    {
+      "id": "w_jehoiachin597",
+      "track": "world",
+      "label": "Nebuchadnezzar takes Jerusalem",
+      "date": { "start": -597, "end": null, "display": "597 BC" },
+      "certainty": "firm",
+      "note": "Nebuchadnezzar besieges Jerusalem, and King Jehoiachin surrenders after reigning three months. He is taken to Babylon with his household, the leaders, and the craftsmen, and Zedekiah is made king. The Babylonian Chronicle dates the capture to the second of Adar, in March 597 BC. Ezekiel was among those taken.",
+      "source": "2 Kings 24:10-17; Ezekiel 1:2; the Babylonian Chronicles, British Museum",
+      "nodes": ["k2_jerusalem_falls", "k2_jehoiachin"]
+    },
+    {
+      "id": "w_amel_marduk",
+      "track": "world",
+      "books": ["kings2"],
+      "label": "Jehoiachin released",
+      "date": { "start": -561, "end": null, "display": "c. 561 BC" },
+      "certainty": "approximate",
+      "note": "Amel-Marduk, called Evil-merodach in the Bible, succeeds his father Nebuchadnezzar and reigns 562 to 560 BC. In the year he begins to reign, the thirty-seventh year of Jehoiachin's exile, he frees him from prison. Depending on how the years are counted, the release falls in 562 or 561 BC. Ration tablets from Babylon name Jehoiachin, king of Judah, and his sons.",
+      "source": "2 Kings 25:27-30; Jeremiah 52:31-34; the Jehoiachin ration tablets, Vorderasiatisches Museum, Berlin; Amélie Kuhrt, The Ancient Near East, c. 3000 to 330 BC",
+      "nodes": ["k2_jehoiachin"]
     }
   ],
   "places": [
@@ -817,13 +1172,13 @@
     },
     {
       "id": "p_sinai",
-      "books": ["deuteronomy"],
+      "books": ["deuteronomy", "kings1"],
       "label": "Mount Sinai (Horeb)",
       "modern": "Sinai Peninsula, Egypt, by tradition",
       "certainty": "traditional",
       "note": "A long Christian tradition identifies it with Jebel Musa in the south of the Sinai Peninsula, where Saint Catherine's Monastery stands. The Bible does not fix the spot, and other sites have been proposed.",
       "source": "Exodus 19:1-2; Deuteronomy 5:2; The Oxford Bible Atlas",
-      "nodes": ["dt_decalogue"]
+      "nodes": ["dt_decalogue", "k1_horeb"]
     },
     {
       "id": "p_moab",
@@ -872,17 +1227,17 @@
       "certainty": "firm",
       "note": "David's capital and the city of the temple. It stands on the same hills today.",
       "source": "2 Samuel 5:6-9; Luke 2:22",
-      "nodes": ["is_opening", "is_call", "is_hezekiah"]
+      "nodes": ["is_opening", "is_call", "is_hezekiah", "ez_glory_departs", "ez_fall_reported", "k1_solomon_throne", "k1_temple", "k1_sheba", "k2_joash", "k2_hezekiah", "k2_josiah", "k2_jerusalem_falls"]
     },
     {
       "id": "p_assyria",
-      "books": ["advent", "isaiah_book"],
+      "books": ["advent", "isaiah_book", "kings2"],
       "label": "Assyria and Nineveh",
       "modern": "Northern Iraq, by Mosul",
       "certainty": "firm",
       "note": "The Assyrian heartland lay along the Tigris River. The ruins of Nineveh are across the river from the modern city of Mosul.",
       "source": "2 Kings 19:36; Amélie Kuhrt, The Ancient Near East, c. 3000 to 330 BC",
-      "nodes": []
+      "nodes": ["k2_samaria_falls"]
     },
     {
       "id": "p_babylon",
@@ -891,7 +1246,7 @@
       "certainty": "firm",
       "note": "The city of Nebuchadnezzar and the place of Judah's exile. Its ruins are near the modern city of Hillah in Iraq.",
       "source": "2 Kings 25:8-11; Amélie Kuhrt, The Ancient Near East, c. 3000 to 330 BC",
-      "nodes": ["is_babylon", "rvo_daniel7"]
+      "nodes": ["is_babylon", "rvo_daniel7", "ez_call", "k2_jerusalem_falls", "k2_jehoiachin"]
     },
     {
       "id": "p_persia",
@@ -951,6 +1306,76 @@
       "note": "Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia, and Laodicea were cities of the Roman province of Asia. All seven sites are in western Turkey. Smyrna is the modern city of Izmir, Pergamum is Bergama, Thyatira is Akhisar, and Philadelphia is Alaşehir. Ephesus, Sardis, and Laodicea are ruins, near Selçuk, Sart, and Denizli.",
       "source": "Revelation 1:11; Revelation 2:1 to 3:22; The Oxford Bible Atlas",
       "nodes": ["rv_churches"]
+    },
+    {
+      "id": "p_chebar",
+      "books": ["ezekiel"],
+      "label": "The Chebar canal",
+      "modern": "Southern Iraq, near Nippur",
+      "certainty": "approximate",
+      "note": "Ezekiel lived among the exiles at Tel-abib by the Chebar canal. Babylonian business records from Nippur name a canal called the Kabaru, and most scholars identify it with Ezekiel's Chebar. Nippur's ruins are in southern Iraq, southeast of Babylon. The site of Tel-abib is not known.",
+      "source": "Ezekiel 1:1-3; Ezekiel 3:15; Daniel I. Block, The Book of Ezekiel; The Oxford Bible Atlas",
+      "nodes": ["ez_call", "ez_watchman"]
+    },
+    {
+      "id": "p_samaria",
+      "books": ["kings1", "kings2"],
+      "label": "Samaria",
+      "modern": "The West Bank, at Sebastia near Nablus",
+      "certainty": "firm",
+      "note": "Omri bought the hill of Samaria and built his capital there (1 Kings 16:24). It was the capital of the northern kingdom until Assyria took it. Its ruins are at the village of Sebastia, northwest of Nablus.",
+      "source": "1 Kings 16:24; 2 Kings 17:5-6; The Oxford Bible Atlas",
+      "nodes": ["k1_ahab", "k1_micaiah", "k2_samaria_falls", "k2_jehu"]
+    },
+    {
+      "id": "p_bethel",
+      "books": ["kings1"],
+      "label": "Bethel",
+      "modern": "The West Bank, near Ramallah",
+      "certainty": "traditional",
+      "note": "Where Jacob dreamed of the ladder, and where Jeroboam set one of his golden calves. It is usually identified with the village of Beitin, north of Jerusalem near Ramallah. A few scholars have proposed a site nearby.",
+      "source": "Genesis 28:19; 1 Kings 12:29; The Oxford Bible Atlas",
+      "nodes": ["k1_calves"]
+    },
+    {
+      "id": "p_dan",
+      "books": ["kings1"],
+      "label": "Dan",
+      "modern": "Northern Israel, near the Golan Heights",
+      "certainty": "firm",
+      "note": "The northernmost city of Israel, at the springs of the Jordan. Jeroboam set his other golden calf there. Excavations at Tel Dan have uncovered a large platform from the time of the kings, and the Tel Dan Stele was found there.",
+      "source": "Judges 18:29; 1 Kings 12:29; The Oxford Bible Atlas",
+      "nodes": ["k1_calves"]
+    },
+    {
+      "id": "p_carmel",
+      "books": ["kings1"],
+      "label": "Mount Carmel",
+      "modern": "Northern Israel, by Haifa",
+      "certainty": "firm",
+      "note": "A mountain ridge that runs down to the Mediterranean Sea at Haifa. The exact place of Elijah's altar is not known. A long tradition puts it at el-Muhraqa, near the southeast end of the ridge.",
+      "source": "1 Kings 18:19-20; 1 Kings 18:42; The Oxford Bible Atlas",
+      "nodes": ["k1_carmel"]
+    },
+    {
+      "id": "p_zarephath",
+      "books": ["kings1"],
+      "label": "Zarephath",
+      "modern": "Southern Lebanon, on the coast",
+      "certainty": "firm",
+      "note": "A town on the coast between Tyre and Sidon, where Elijah stayed with the widow. Its site is at Sarafand in southern Lebanon. Luke 4:26 calls it Zarephath, in the land of Sidon.",
+      "source": "1 Kings 17:9; Luke 4:26; The Oxford Bible Atlas",
+      "nodes": ["k1_elijah_widow", "k1n_lk4"]
+    },
+    {
+      "id": "p_damascus",
+      "books": ["kings2"],
+      "label": "Damascus",
+      "modern": "Damascus, Syria",
+      "certainty": "firm",
+      "note": "The capital of Aram, the kingdom the English Bible often calls Syria. Naaman came from there, and boasted of its rivers, the Abana and the Pharpar. It is the capital of Syria today and one of the oldest cities in the world still lived in.",
+      "source": "2 Kings 5:12; 2 Kings 8:7; The Oxford Bible Atlas",
+      "nodes": ["k2_naaman"]
     }
   ]
 }

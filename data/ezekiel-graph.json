@@ -1,0 +1,771 @@
+{
+  "meta": {
+    "title": "Scarlet Thread: Ezekiel",
+    "version": "0.1",
+    "translation": "ESV",
+    "notes": "confidence 'explicit' = a direct textual or narrative connection; read the cited passages and note for the exact claim. 'typology' = interpretive; faithful readers differ. Quotes are short ESV excerpts. A 'book_sequence' edge is a link Ezekiel makes inside his own book, in his own words. An 'ot_echo' edge marks shared wording with no citation formula. On the temple of chapters 40 to 48 and on Gog and Magog, the stop describes the symbolic reading held by most Reformed interpreters and the literal future reading held by dispensational interpreters, labels both as interpretation, and does not choose. The Revelation map already holds two Ezekiel stops (rvo_ezekiel1 and rvo_ezekiel47). They are unchanged, and the matching stops here point to them.",
+    "eyebrow": "Ezekiel",
+    "intro_title": "Ezekiel saw the glory of God leave the temple and come back. The New Testament shows where that glory came to live.",
+    "intro_text": "Pick a path and move one stop at a time. Or open the map and follow the lines. Where faithful readers differ, the stop says so.",
+    "path_word": "path",
+    "subtitle": "a walk through Ezekiel",
+    "picker_label": "Ezekiel paths",
+    "graph_label": "Ezekiel map of the prophet's visions and the New Testament passages that take them up",
+    "tabs": {
+      "walk_long": "Walk a path",
+      "walk_short": "Walk"
+    },
+    "path_line_default": "Each path follows the glory of God from the exile to Jesus.",
+    "key_note": "Ezekiel often ties one vision to another in his own words, and those lines are solid. A stop's line to the New Testament is often dashed, because the New Testament echoes Ezekiel without quoting him. Open a stop to see the lines it does have.",
+    "edge_labels": {
+      "book_sequence": "Next in Ezekiel"
+    }
+  },
+  "paths": [
+    {
+      "id": "ezekiel_through",
+      "title": "Through the book",
+      "nodes": [
+        "ez_call",
+        "ez_watchman",
+        "ez_siege",
+        "ez_glory_departs",
+        "ez_new_heart",
+        "ez_foundling",
+        "ez_twig",
+        "ez_responsibility",
+        "ez_whose_right",
+        "ez_fall_reported",
+        "ez_shepherd",
+        "ez_dry_bones",
+        "ez_two_sticks",
+        "ez_gog",
+        "ez_temple",
+        "ez_glory_returns",
+        "ez_river",
+        "ez_lord_there"
+      ]
+    },
+    {
+      "id": "ezekiel_nt",
+      "title": "Ezekiel in the New Testament",
+      "nodes": [
+        "ez_shepherd",
+        "ezn_jn10",
+        "ez_new_heart",
+        "ezn_jn3",
+        "ez_river",
+        "ezn_jn7",
+        "ez_glory_returns",
+        "ezn_jn1",
+        "ez_gog",
+        "ezn_rev20",
+        "ez_temple",
+        "ez_lord_there",
+        "ezn_rev21"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "ez_call",
+      "label": "The Glory by the Chebar Canal",
+      "type": "event",
+      "refs": [
+        "Ezekiel 1:1-28",
+        "Ezekiel 2:1-10",
+        "Ezekiel 3:1-15"
+      ],
+      "quote": {
+        "ref": "Ezekiel 1:1",
+        "text": "As I was among the exiles by the Chebar canal, the heavens were opened, and I saw visions of God."
+      },
+      "summary": "Ezekiel was a priest carried off to Babylon with King Jehoiachin. Five years into the exile, by a canal far from the temple, he sees the throne of God carried by living creatures and wheels. He falls on his face. God sends him to his own people, who will not want to listen, and gives him a scroll to eat.",
+      "see_also": [
+        {
+          "id": "rvo_ezekiel1",
+          "text": "The Revelation map has this vision as a root of John's vision of the throne."
+        }
+      ]
+    },
+    {
+      "id": "ez_watchman",
+      "label": "The Watchman",
+      "type": "teaching",
+      "refs": [
+        "Ezekiel 3:16-21",
+        "Ezekiel 33:1-20"
+      ],
+      "quote": {
+        "ref": "Ezekiel 3:17",
+        "text": "Son of man, I have made you a watchman for the house of Israel. Whenever you hear a word from my mouth, you shall give them warning from me."
+      },
+      "summary": "A watchman on the wall warns the city when an enemy comes. God makes Ezekiel a watchman for his people. If he warns them and they do not turn, they answer for it. If he keeps silent, he answers for it. God gives the charge again in chapter 33, with his own plea: he has no pleasure in the death of the wicked."
+    },
+    {
+      "id": "ez_siege",
+      "label": "The Sign Acts and the Siege",
+      "type": "event",
+      "refs": [
+        "Ezekiel 4:1-17",
+        "Ezekiel 5:1-17"
+      ],
+      "quote": {
+        "ref": "Ezekiel 4:3",
+        "text": "This is a sign for the house of Israel."
+      },
+      "summary": "Ezekiel is told to act out what is coming. He draws Jerusalem on a brick and builds a little siege around it. He lies on his side for many days, eats measured bread, and shaves his head and divides the hair into thirds. Each act is a picture of the siege, the famine, and the scattering that will fall on the city."
+    },
+    {
+      "id": "ez_glory_departs",
+      "label": "The Glory Leaves the Temple",
+      "type": "event",
+      "refs": [
+        "Ezekiel 8:1-18",
+        "Ezekiel 10:1-22",
+        "Ezekiel 11:22-25"
+      ],
+      "quote": {
+        "ref": "Ezekiel 10:18",
+        "text": "Then the glory of the LORD went out from the threshold of the house, and stood over the cherubim."
+      },
+      "summary": "In a vision Ezekiel is carried to Jerusalem. In the temple courts he sees idols and men bowing to the sun. Then he sees the glory of God, the same glory he saw by the canal, rise from the temple, pause at the east gate, and leave the city for the mountain on the east. God will not stay in a house given over to idols.",
+      "see_also": [
+        {
+          "id": "k1_temple",
+          "text": "The 1 Kings map has the day the glory filled Solomon's temple."
+        }
+      ]
+    },
+    {
+      "id": "ez_new_heart",
+      "label": "A New Heart and a New Spirit",
+      "type": "promise",
+      "refs": [
+        "Ezekiel 11:16-20",
+        "Ezekiel 36:22-32"
+      ],
+      "quote": {
+        "ref": "Ezekiel 36:26",
+        "text": "And I will give you a new heart, and a new spirit I will put within you. And I will remove the heart of stone from your flesh and give you a heart of flesh."
+      },
+      "summary": "God promises to do what his people could not do for themselves. He will wash them clean, take out their heart of stone, give them a heart of flesh, and put his own Spirit within them, so that they walk in his ways. The promise comes first in chapter 11 and again, more fully, in chapter 36."
+    },
+    {
+      "id": "ez_foundling",
+      "label": "The Foundling Who Became a Bride",
+      "type": "teaching",
+      "refs": [
+        "Ezekiel 16:1-63"
+      ],
+      "quote": {
+        "ref": "Ezekiel 16:6",
+        "text": "And when I passed by you and saw you wallowing in your blood, I said to you in your blood, 'Live!'"
+      },
+      "summary": "God tells Jerusalem's story as a parable. She was a baby thrown out in a field on the day she was born. He passed by, told her to live, and raised her. Later he made a covenant with her, washed her, and dressed her like a queen. She gave his gifts to other lovers. The chapter is hard to read. It ends with grace: God will remember his covenant and atone for all she has done."
+    },
+    {
+      "id": "ez_twig",
+      "label": "The Tender Twig on a High Mountain",
+      "type": "prophecy",
+      "refs": [
+        "Ezekiel 17:1-24"
+      ],
+      "quote": {
+        "ref": "Ezekiel 17:22",
+        "text": "I will break off from the topmost of its young twigs a tender one, and I myself will plant it on a high and lofty mountain."
+      },
+      "summary": "Ezekiel tells a riddle of two eagles and a cedar. It is about the kings of Judah: Jehoiachin carried to Babylon, and Zedekiah, who broke his oath. Then God says that he himself will take a tender twig from the top of the cedar and plant it on a high mountain. It will become a noble cedar, and birds of every kind will nest in it."
+    },
+    {
+      "id": "ez_responsibility",
+      "label": "The Soul Who Sins",
+      "type": "teaching",
+      "refs": [
+        "Ezekiel 18:1-32"
+      ],
+      "quote": {
+        "ref": "Ezekiel 18:32",
+        "text": "For I have no pleasure in the death of anyone, declares the Lord GOD; so turn, and live."
+      },
+      "summary": "The exiles had a proverb: the fathers ate sour grapes, and the children's teeth are set on edge. They blamed their parents. God answers that every life belongs to him and each one answers for his own sin. A wicked man who turns will live. A righteous man who turns to evil will die. Then God calls them to turn and live."
+    },
+    {
+      "id": "ez_whose_right",
+      "label": "Until He Comes",
+      "type": "prophecy",
+      "refs": [
+        "Ezekiel 21:25-27"
+      ],
+      "quote": {
+        "ref": "Ezekiel 21:27",
+        "text": "This also shall not be, until he comes, the one to whom judgment belongs, and I will give it to him."
+      },
+      "summary": "God speaks to Zedekiah, the last king in Jerusalem. The turban and the crown will be taken off. The throne will be a ruin, and it will stay empty until someone comes to whom it belongs, and God gives it to him. Older English versions put it, until he comes whose right it is."
+    },
+    {
+      "id": "ez_fall_reported",
+      "label": "The City Has Been Struck Down",
+      "type": "event",
+      "refs": [
+        "Ezekiel 24:25-27",
+        "Ezekiel 33:21-33"
+      ],
+      "quote": {
+        "ref": "Ezekiel 33:21",
+        "text": "In the twelfth year of our exile, in the tenth month, on the fifth day of the month, a fugitive from Jerusalem came to me and said, 'The city has been struck down.'"
+      },
+      "summary": "For years Ezekiel had warned that Jerusalem would fall, and many did not believe him. Then a survivor arrives in Babylon with the news. The night before, God had opened Ezekiel's mouth, which had been closed except when God gave him a word. From here the book turns from judgment toward hope."
+    },
+    {
+      "id": "ez_shepherd",
+      "label": "The Shepherds and the One Shepherd",
+      "type": "promise",
+      "refs": [
+        "Ezekiel 34:1-31"
+      ],
+      "quote": {
+        "ref": "Ezekiel 34:23",
+        "text": "And I will set up over them one shepherd, my servant David, and he shall feed them: he shall feed them and be their shepherd."
+      },
+      "summary": "God condemns the shepherds of Israel, the kings and leaders who fed themselves and let the flock scatter. Then he says, I myself will search for my sheep. He will seek the lost and bind up the injured. And he will set over them one shepherd, my servant David. David had been dead four hundred years. This is a promise of a king from David's line."
+    },
+    {
+      "id": "ez_dry_bones",
+      "label": "The Valley of Dry Bones",
+      "type": "prophecy",
+      "refs": [
+        "Ezekiel 37:1-14"
+      ],
+      "quote": {
+        "ref": "Ezekiel 37:3",
+        "text": "And he said to me, 'Son of man, can these bones live?' And I answered, 'O Lord GOD, you know.'"
+      },
+      "summary": "The Spirit sets Ezekiel down in a valley full of very dry bones. God tells him to preach to them. The bones come together and are covered with flesh, but there is no breath in them. Then he prophesies to the breath, and they live and stand up, a great army. God explains: these bones are the whole house of Israel, who say their hope is lost. He will open their graves and put his Spirit in them."
+    },
+    {
+      "id": "ez_two_sticks",
+      "label": "Two Sticks Made One",
+      "type": "prophecy",
+      "refs": [
+        "Ezekiel 37:15-28"
+      ],
+      "quote": {
+        "ref": "Ezekiel 37:24",
+        "text": "My servant David shall be king over them, and they shall all have one shepherd."
+      },
+      "summary": "Ezekiel writes Judah on one stick and Joseph, the northern tribes, on another, and holds them together as one. The kingdom split after Solomon will be one again, under one king from David's line. God will make an everlasting covenant of peace with them and set his sanctuary among them forever."
+    },
+    {
+      "id": "ez_gog",
+      "label": "Gog of the Land of Magog",
+      "type": "prophecy",
+      "refs": [
+        "Ezekiel 38:1-23",
+        "Ezekiel 39:1-29"
+      ],
+      "quote": {
+        "ref": "Ezekiel 38:23",
+        "text": "So I will show my greatness and my holiness and make myself known in the eyes of many nations. Then they will know that I am the LORD."
+      },
+      "summary": "In the latter days a ruler called Gog gathers a great army from the far north and many nations against God's people, who are living in peace. God himself fights for them and destroys the army. The point of the battle is that the nations will know the LORD. Interpretation: readers differ on who Gog is and when this battle comes. Many Reformed interpreters read Gog as a picture of the last great attack of the nations on God's people, which God himself ends. They note that Revelation takes up the names Gog and Magog for the nations Satan gathers at the end (Revelation 20:8). Dispensational interpreters expect a literal invasion of the land of Israel by a coalition of nations in the future. This map does not choose between them."
+    },
+    {
+      "id": "ez_temple",
+      "label": "The Vision of the New Temple",
+      "type": "prophecy",
+      "refs": [
+        "Ezekiel 40:1-4",
+        "Ezekiel 40:1 to 42:20",
+        "Ezekiel 43:10-12"
+      ],
+      "quote": {
+        "ref": "Ezekiel 40:2",
+        "text": "In visions of God he brought me to the land of Israel, and set me down on a very high mountain, on which was a structure like a city to the south."
+      },
+      "summary": "Fourteen years after Jerusalem fell, Ezekiel is shown a temple on a very high mountain. A man with a measuring reed takes him through its gates and courts. The vision runs for nine chapters, with walls, altar, priests, and land, and Ezekiel is told to describe it so the people will be ashamed of their sins. Interpretation: faithful readers differ on what this vision describes. Most Reformed interpreters read it as a picture, drawn in the language of Ezekiel's own priestly world, of God living with a cleansed people. They see it fulfilled in Christ, who called his body the temple, in the church, which the apostles call God's temple, and finally in the new creation, where John sees no temple because God and the Lamb are its temple. Dispensational interpreters read it as a real temple still to be built in Jerusalem during Christ's thousand year reign, pointing to its exact measurements and to the fact that no temple like it was ever built after the exile. This map does not choose between them."
+    },
+    {
+      "id": "ez_glory_returns",
+      "label": "The Glory Returns",
+      "type": "event",
+      "refs": [
+        "Ezekiel 43:1-9"
+      ],
+      "quote": {
+        "ref": "Ezekiel 43:5",
+        "text": "The Spirit lifted me up and brought me into the inner court; and behold, the glory of the LORD filled the temple."
+      },
+      "summary": "Ezekiel stands at the east gate, the gate the glory had left by. Now the glory of God comes back from the east, with a sound like many waters, and the earth shines. It fills the house. God says this is the place of his throne, where he will live among his people forever."
+    },
+    {
+      "id": "ez_river",
+      "label": "The River from the Temple",
+      "type": "prophecy",
+      "refs": [
+        "Ezekiel 47:1-12"
+      ],
+      "quote": {
+        "ref": "Ezekiel 47:9",
+        "text": "So everything will live where the river goes."
+      },
+      "summary": "Water trickles out from under the threshold of the temple. Ezekiel's guide measures it, and it rises from ankle deep to a river no one can cross. It runs down to the Dead Sea and makes the salt water fresh. Trees grow on its banks with fruit every month and leaves for healing.",
+      "see_also": [
+        {
+          "id": "rvo_ezekiel47",
+          "text": "The Revelation map has this river as a root of the river of life."
+        }
+      ]
+    },
+    {
+      "id": "ez_lord_there",
+      "label": "The LORD Is There",
+      "type": "promise",
+      "refs": [
+        "Ezekiel 48:30-35"
+      ],
+      "quote": {
+        "ref": "Ezekiel 48:35",
+        "text": "And the name of the city from that time on shall be, The LORD Is There."
+      },
+      "summary": "The book ends with a city. It has twelve gates, three on each side, each named for a tribe of Israel. Its name says everything the book has been working toward. The glory that left Jerusalem in chapter 10 has come back, and the city is named for the God who lives in it."
+    },
+    {
+      "id": "ezn_jn10",
+      "label": "John: The Good Shepherd",
+      "type": "teaching",
+      "refs": [
+        "John 10:11-16"
+      ],
+      "quote": {
+        "ref": "John 10:16",
+        "text": "So there will be one flock, one shepherd."
+      },
+      "summary": "Jesus says, I am the good shepherd. Unlike the hired hand who runs when the wolf comes, he lays down his life for the sheep. He has other sheep, not of this fold, and he will bring them too, so there will be one flock and one shepherd."
+    },
+    {
+      "id": "ezn_jn3",
+      "label": "John: Born of Water and the Spirit",
+      "type": "teaching",
+      "refs": [
+        "John 3:1-10"
+      ],
+      "quote": {
+        "ref": "John 3:5",
+        "text": "Truly, truly, I say to you, unless one is born of water and the Spirit, he cannot enter the kingdom of God."
+      },
+      "summary": "Nicodemus, a teacher of Israel, comes to Jesus by night. Jesus tells him he must be born again, born of water and the Spirit. When Nicodemus does not understand, Jesus asks how the teacher of Israel can fail to know these things. Many readers hear in this the promise of Ezekiel 36, clean water and a new spirit."
+    },
+    {
+      "id": "ezn_jn7",
+      "label": "John: Rivers of Living Water",
+      "type": "teaching",
+      "refs": [
+        "John 7:37-39"
+      ],
+      "quote": {
+        "ref": "John 7:37",
+        "text": "If anyone thirsts, let him come to me and drink."
+      },
+      "summary": "On the last day of the Feast of Booths, Jesus stands up and cries out to anyone who is thirsty. He says that, as the Scripture has said, rivers of living water will flow from within the one who believes. John explains that he meant the Spirit, who would be given once Jesus was glorified."
+    },
+    {
+      "id": "ezn_jn1",
+      "label": "John: The Word Dwelt Among Us",
+      "type": "teaching",
+      "refs": [
+        "John 1:14",
+        "John 2:19-21"
+      ],
+      "quote": {
+        "ref": "John 1:14",
+        "text": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth."
+      },
+      "summary": "John says the eternal Word became flesh and dwelt among us, and we have seen his glory. A chapter later, in the temple courts, Jesus says, Destroy this temple, and in three days I will raise it up. John explains that he was speaking about the temple of his body.",
+      "see_also": [
+        {
+          "id": "k1n_temple",
+          "text": "The 1 Kings map sets these words beside Solomon's temple."
+        }
+      ]
+    },
+    {
+      "id": "ezn_rev20",
+      "label": "Revelation: Gog and Magog",
+      "type": "prophecy",
+      "refs": [
+        "Revelation 20:7-10"
+      ],
+      "quote": {
+        "ref": "Revelation 20:8",
+        "text": "and will come out to deceive the nations that are at the four corners of the earth, Gog and Magog, to gather them for battle; their number is like the sand of the sea."
+      },
+      "summary": "When the thousand years are ended, Satan is released and deceives the nations, which John calls Gog and Magog. They surround the camp of the saints and the beloved city. Fire comes down from heaven and consumes them, and the devil is thrown into the lake of fire.",
+      "see_also": [
+        {
+          "id": "rv_millennium",
+          "text": "The Revelation map has this passage within its stop on the thousand years, where the views are explained."
+        }
+      ]
+    },
+    {
+      "id": "ezn_rev21",
+      "label": "Revelation: The City and the River",
+      "type": "prophecy",
+      "refs": [
+        "Revelation 21:1-3",
+        "Revelation 21:10-27",
+        "Revelation 22:1-5"
+      ],
+      "quote": {
+        "ref": "Revelation 21:22",
+        "text": "And I saw no temple in the city, for its temple is the Lord God the Almighty and the Lamb."
+      },
+      "summary": "Like Ezekiel, John is carried to a great, high mountain and shown a city. Its gates bear the names of the twelve tribes, and an angel measures it. A river flows from the throne, with the tree of life on its banks. But John sees no temple, because God and the Lamb are its temple, and God lives with his people.",
+      "see_also": [
+        {
+          "id": "rv_new_creation",
+          "text": "The Revelation map has the new heaven and new earth as a stop."
+        },
+        {
+          "id": "rv_river",
+          "text": "The Revelation map has the river and the tree of life as a stop."
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "ez_call",
+      "to": "ez_watchman",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "Ezekiel 3:15-17"
+      ],
+      "note": "Ezekiel sat among the exiles at Tel-abib, overwhelmed, for seven days (3:15). 'And at the end of seven days, the word of the LORD came to me' (3:16), and the next words are the charge to be a watchman. The text joins the call and the charge."
+    },
+    {
+      "from": "ez_watchman",
+      "to": "ez_siege",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "Ezekiel 3:22-27",
+        "Ezekiel 4:1"
+      ],
+      "note": "After the watchman's charge God sends Ezekiel out to the valley, tells him to shut himself in his house, and says he will be unable to speak except when God opens his mouth (3:22-27). The next words are, 'And you, son of man, take a brick' (4:1). The sign acts follow straight on."
+    },
+    {
+      "from": "ez_call",
+      "to": "ez_glory_departs",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "Ezekiel 8:4",
+        "Ezekiel 10:15",
+        "Ezekiel 10:20"
+      ],
+      "note": "Ezekiel says so himself. In the temple he sees 'the glory of the God of Israel', 'like the vision that I saw in the valley' (8:4). Of the creatures under the throne he says, 'These were the living creatures that I saw by the Chebar canal' (10:15, 10:20). The glory that leaves the temple is the glory he saw at his call."
+    },
+    {
+      "from": "ez_glory_departs",
+      "to": "ez_new_heart",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "Ezekiel 11:16-20",
+        "Ezekiel 11:22-24"
+      ],
+      "note": "The first promise of a new heart is given inside the vision of the departing glory. God says he has been a sanctuary to the exiles for a while (11:16), and that he will give them one heart and a new spirit (11:19). Then the glory leaves the city (11:23), and the vision ends (11:24)."
+    },
+    {
+      "from": "ez_glory_departs",
+      "to": "ez_glory_returns",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "Ezekiel 10:19",
+        "Ezekiel 11:23",
+        "Ezekiel 43:2-4"
+      ],
+      "note": "Ezekiel ties the two visions together in his own words. The glory left by the east gate (10:19) and stood on the mountain east of the city (11:23). In chapter 43 it comes 'from the east' and enters 'by the gate facing east' (43:2, 43:4). He says the vision was 'like the vision that I had seen when he came to destroy the city, and just like the vision that I had seen by the Chebar canal' (43:3)."
+    },
+    {
+      "from": "ez_watchman",
+      "to": "ez_responsibility",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "Ezekiel 3:18-21",
+        "Ezekiel 18:21-24",
+        "Ezekiel 33:10-20"
+      ],
+      "note": "The watchman's charge already names the cases chapter 18 explains: the wicked man warned, and the righteous man who turns from his righteousness (3:18-21). When God renews the charge in chapter 33 he repeats the teaching of chapter 18 almost word for word, including the plea, 'why will you die, O house of Israel?' (18:31 and 33:11)."
+    },
+    {
+      "from": "ez_responsibility",
+      "to": "ez_new_heart",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "Ezekiel 18:31",
+        "Ezekiel 36:26"
+      ],
+      "note": "The same words appear twice, once as a command and once as a gift. In 18:31 God commands, 'make yourselves a new heart and a new spirit!' In 36:26 he promises, 'I will give you a new heart, and a new spirit I will put within you.' What God requires, he gives."
+    },
+    {
+      "from": "ez_siege",
+      "to": "ez_fall_reported",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "Ezekiel 4:1-3",
+        "Ezekiel 24:1-2",
+        "Ezekiel 33:21"
+      ],
+      "note": "Ezekiel acted out the siege of Jerusalem in chapter 4. In 24:1-2 God tells him the date the king of Babylon laid siege to the city. In 33:21 a survivor reports that the city has been struck down. The book follows the siege from sign to fact."
+    },
+    {
+      "from": "ez_watchman",
+      "to": "ez_fall_reported",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "Ezekiel 3:26-27",
+        "Ezekiel 24:27",
+        "Ezekiel 33:22"
+      ],
+      "note": "When he was made watchman, Ezekiel was told he would be mute except when God opened his mouth (3:26-27). In 24:27 God says, 'On that day your mouth will be opened to the fugitive.' In 33:22 Ezekiel reports, 'so my mouth was opened, and I was no longer mute.' The watchman's charge is renewed in the same chapter (33:1-9)."
+    },
+    {
+      "from": "ez_twig",
+      "to": "ez_shepherd",
+      "type": "promise_narrowing",
+      "confidence": "typology",
+      "refs": [
+        "Ezekiel 17:3-4",
+        "Ezekiel 17:22-24",
+        "Ezekiel 34:23-24"
+      ],
+      "note": "This line is marked interpretive. The riddle names the top of the cedar as the king carried to Babylon (17:3-4, 17:12), so the twig God plants comes from the royal line of David. Chapter 34 promises 'my servant David' as the one shepherd. Ezekiel does not join the two passages himself. Reading them together as one promise of a king from David's line is a common reading."
+    },
+    {
+      "from": "ez_whose_right",
+      "to": "ez_shepherd",
+      "type": "promise_narrowing",
+      "confidence": "typology",
+      "refs": [
+        "Ezekiel 21:25-27",
+        "Ezekiel 34:23-24",
+        "Ezekiel 37:24-25"
+      ],
+      "note": "This line is marked interpretive. Chapter 21 says the crown is removed until one comes to whom it belongs, and God will give it to him. Chapters 34 and 37 promise that 'my servant David' will be prince and king. Ezekiel does not say in so many words that these are the same person. Many readers take them together."
+    },
+    {
+      "from": "ez_shepherd",
+      "to": "ez_two_sticks",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "Ezekiel 34:23-24",
+        "Ezekiel 37:24-25"
+      ],
+      "note": "Chapter 37 repeats chapter 34 in nearly the same words. 'I will set up over them one shepherd, my servant David' (34:23) becomes 'My servant David shall be king over them, and they shall all have one shepherd' (37:24). Both chapters also promise a covenant of peace (34:25 and 37:26)."
+    },
+    {
+      "from": "ez_new_heart",
+      "to": "ez_dry_bones",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "Ezekiel 36:27",
+        "Ezekiel 37:14"
+      ],
+      "note": "The vision of the bones acts out the promise just before it. In 36:27 God says, 'I will put my Spirit within you'. In 37:14 he says the same words again: 'And I will put my Spirit within you, and you shall live'. The breath that raises the bones is God's Spirit."
+    },
+    {
+      "from": "ez_dry_bones",
+      "to": "ez_two_sticks",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "Ezekiel 37:11-12",
+        "Ezekiel 37:15",
+        "Ezekiel 37:21-22"
+      ],
+      "note": "The two signs stand side by side in one chapter. The bones are 'the whole house of Israel' (37:11), whom God will bring 'into the land of Israel' (37:12). The next word joins the two kingdoms and again brings them 'to their own land' (37:21-22)."
+    },
+    {
+      "from": "ez_two_sticks",
+      "to": "ez_gog",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "Ezekiel 37:25-28",
+        "Ezekiel 38:8",
+        "Ezekiel 38:11-12"
+      ],
+      "note": "Gog's attack is aimed at the people chapters 36 and 37 have just gathered and settled. He comes against 'the land that is restored from war', whose people were 'gathered from many peoples upon the mountains of Israel' and now dwell securely (38:8). The book itself carries the reader from the restoration to the attack."
+    },
+    {
+      "from": "ez_two_sticks",
+      "to": "ez_temple",
+      "type": "book_sequence",
+      "confidence": "typology",
+      "refs": [
+        "Ezekiel 37:26-28",
+        "Ezekiel 40:1-4",
+        "Ezekiel 43:7"
+      ],
+      "note": "This line is dashed. In 37:26-28 God promises to set his sanctuary in their midst forevermore and to make his dwelling place with them. Chapters 40 to 48 show Ezekiel a sanctuary, and 43:7 says God will dwell there among his people forever. The promise and the vision fit together. Ezekiel does not say outright that the one is the other."
+    },
+    {
+      "from": "ez_temple",
+      "to": "ez_glory_returns",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "Ezekiel 42:15",
+        "Ezekiel 43:1-2"
+      ],
+      "note": "When the measuring of the temple is finished, the guide leads Ezekiel 'to the gate, the gate facing east' (42:15 and 43:1), and there he sees the glory coming. The return of the glory is part of the same vision."
+    },
+    {
+      "from": "ez_glory_returns",
+      "to": "ez_river",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "Ezekiel 43:4",
+        "Ezekiel 47:1"
+      ],
+      "note": "The glory came into the temple by the east gate (43:4). In 47:1 the guide brings Ezekiel 'back to the door of the temple', and water is flowing out 'toward the east'. Life flows out the way the glory came in."
+    },
+    {
+      "from": "ez_river",
+      "to": "ez_lord_there",
+      "type": "book_sequence",
+      "confidence": "explicit",
+      "refs": [
+        "Ezekiel 47:13",
+        "Ezekiel 48:30-35"
+      ],
+      "note": "Both belong to the one vision that began in 40:1. After the river, God gives the borders of the land and the shares of the tribes (47:13 to 48:29), and the vision closes with the city and its name (48:35)."
+    },
+    {
+      "from": "ez_shepherd",
+      "to": "ezn_jn10",
+      "type": "ot_echo",
+      "confidence": "explicit",
+      "refs": [
+        "Ezekiel 34:11-16",
+        "Ezekiel 34:23",
+        "Ezekiel 37:24",
+        "John 10:11",
+        "John 10:16"
+      ],
+      "note": "This is shared wording and not a marked quotation. Ezekiel promises 'one shepherd' (34:23 and 37:24). Jesus says, 'I am the good shepherd' and 'there will be one flock, one shepherd' (John 10:11, 10:16). In Ezekiel God says, 'I myself will search for my sheep' (34:11), and promises David as their shepherd. Jesus speaks as both. Jesus does not name Ezekiel."
+    },
+    {
+      "from": "ez_new_heart",
+      "to": "ezn_jn3",
+      "type": "ot_echo",
+      "confidence": "typology",
+      "refs": [
+        "Ezekiel 36:25-27",
+        "John 3:5",
+        "John 3:10"
+      ],
+      "note": "This line is marked interpretive. Ezekiel 36 joins clean water and a new spirit: 'I will sprinkle clean water on you' and 'a new spirit I will put within you'. Jesus speaks of being 'born of water and the Spirit' (John 3:5), and asks how 'the teacher of Israel' could fail to understand (3:10), which suggests an Old Testament text a teacher should know. Many readers take Ezekiel 36 as that text. Jesus does not name it."
+    },
+    {
+      "from": "ez_river",
+      "to": "ezn_jn7",
+      "type": "ot_echo",
+      "confidence": "typology",
+      "refs": [
+        "Ezekiel 47:1-12",
+        "John 7:37-39",
+        "Zechariah 14:8"
+      ],
+      "note": "This line is marked interpretive. Jesus says, 'as the Scripture has said, Out of his heart will flow rivers of living water' (John 7:38). No single Old Testament verse has those words. Ezekiel's river flowing from the temple is one of the passages most often proposed, along with Zechariah 14:8. John says Jesus meant the Spirit (7:39)."
+    },
+    {
+      "from": "ez_glory_returns",
+      "to": "ezn_jn1",
+      "type": "type_to_christ",
+      "confidence": "typology",
+      "refs": [
+        "Ezekiel 43:5",
+        "Ezekiel 43:7",
+        "John 1:14",
+        "John 2:19-21"
+      ],
+      "note": "This line is marked interpretive. Ezekiel sees the glory of the LORD fill the temple, where God will dwell among his people forever (43:5, 43:7). John says the Word 'dwelt among us, and we have seen his glory' (1:14), and that Jesus spoke of 'the temple of his body' (2:21). John does not quote Ezekiel. Reading Jesus as the place where God's glory came back to dwell with his people is a common Reformed reading."
+    },
+    {
+      "from": "ez_gog",
+      "to": "ezn_rev20",
+      "type": "ot_echo",
+      "confidence": "explicit",
+      "refs": [
+        "Ezekiel 38:2",
+        "Ezekiel 38:22",
+        "Ezekiel 39:6",
+        "Revelation 20:8-9"
+      ],
+      "note": "This is shared wording and not a marked quotation. The names Gog and Magog appear together only here and in Revelation 20:8. In Ezekiel, Gog is a ruler 'of the land of Magog' (38:2). In Revelation both names stand for the nations Satan gathers. In both, God sends fire on the attackers (Ezekiel 38:22 and 39:6, Revelation 20:9). Many readers also hear Ezekiel 39:17-20 in the feast of the birds in Revelation 19:17-18. What the battle refers to is a matter of interpretation."
+    },
+    {
+      "from": "ez_temple",
+      "to": "ezn_rev21",
+      "type": "ot_echo",
+      "confidence": "explicit",
+      "refs": [
+        "Ezekiel 40:2-3",
+        "Revelation 21:10",
+        "Revelation 21:15",
+        "Revelation 21:22"
+      ],
+      "note": "This is shared wording and not a marked quotation. Ezekiel is set down 'on a very high mountain' and sees a man with a measuring reed (40:2-3). John is carried 'to a great, high mountain' and an angel measures the city with a golden rod (21:10, 21:15). There is a striking difference. Ezekiel's vision is centered on a temple. John says, 'I saw no temple in the city, for its temple is the Lord God the Almighty and the Lamb' (21:22)."
+    },
+    {
+      "from": "ez_lord_there",
+      "to": "ezn_rev21",
+      "type": "ot_echo",
+      "confidence": "explicit",
+      "refs": [
+        "Ezekiel 48:31-35",
+        "Revelation 21:3",
+        "Revelation 21:12-13"
+      ],
+      "note": "This is shared wording and not a marked quotation. Ezekiel's city has twelve gates, three on each side, named for the tribes of Israel (48:31-34). John's city has twelve gates, three on each side, with the names of the twelve tribes on them (21:12-13). Ezekiel's city is named The LORD Is There. John hears that 'the dwelling place of God is with man' (21:3)."
+    },
+    {
+      "from": "ez_river",
+      "to": "ezn_rev21",
+      "type": "ot_echo",
+      "confidence": "explicit",
+      "refs": [
+        "Ezekiel 47:1",
+        "Ezekiel 47:12",
+        "Revelation 22:1-2"
+      ],
+      "note": "This is shared wording and not a marked quotation. Ezekiel's river has trees on both banks bearing fruit every month, with 'their leaves for healing' (47:12). John's river has the tree of life on either side, yielding its fruit each month, and 'the leaves of the tree were for the healing of the nations' (22:2). In Ezekiel the water comes from the temple. In Revelation it comes from the throne of God and of the Lamb."
+    },
+    {
+      "from": "ez_foundling",
+      "to": "ezn_rev21",
+      "type": "type_to_christ",
+      "confidence": "typology",
+      "refs": [
+        "Ezekiel 16:8-14",
+        "Ezekiel 16:60",
+        "Revelation 21:2",
+        "Ephesians 5:25-27"
+      ],
+      "note": "This line is marked interpretive. In Ezekiel 16 God washes the foundling, enters a covenant with her, and adorns her (16:8-11). John sees the holy city 'prepared as a bride adorned for her husband' (Revelation 21:2), and Paul says Christ cleanses the church 'by the washing of water with the word' to present her in splendor (Ephesians 5:26-27). Neither John nor Paul quotes Ezekiel. Reading the faithless bride made new as the church is an interpretation."
+    }
+  ]
+}

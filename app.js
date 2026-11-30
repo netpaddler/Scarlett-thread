@@ -61,7 +61,13 @@
     isaiah_through: "Read Isaiah in order, from the opening charge to the new heavens and the new earth.",
     isaiah_nt: "Set Isaiah's words beside the New Testament writers who use them of Jesus.",
     rev_through: "Follow John's visions in the order he tells them, from Patmos to the river of life.",
-    rev_ot: "Set John's visions beside the Old Testament passages they echo."
+    rev_ot: "Set John's visions beside the Old Testament passages they echo.",
+    ezekiel_through: "Read Ezekiel in order, from the glory by the Chebar canal to the city named The LORD Is There.",
+    ezekiel_nt: "Set Ezekiel's words beside the New Testament passages that take them up.",
+    kings1_through: "Read 1 Kings in order, from Solomon's throne to Ahab's last battle.",
+    kings1_nt: "Set the stories of 1 Kings beside the New Testament passages that recall them.",
+    kings2_through: "Read 2 Kings in order, from Elijah's chariot to a king of David's line set free in Babylon.",
+    kings2_nt: "Set the stories of 2 Kings beside the New Testament passages that recall them."
   };
 
   var KIND_ORDER = ["promise", "covenant", "prophecy", "person", "place", "event", "teaching"];
@@ -103,7 +109,10 @@
     /* Advent already has a stop with the id "isaiah", and "#explore/isaiah" must
        keep opening it, so this book's key is not the bare name. */
     { key: "isaiah_book", file: "data/isaiah-graph.json", label: "Isaiah", name: "Isaiah" },
-    { key: "revelation", file: "data/revelation-graph.json", label: "Revelation", name: "Revelation" }
+    { key: "revelation", file: "data/revelation-graph.json", label: "Revelation", name: "Revelation" },
+    { key: "ezekiel", file: "data/ezekiel-graph.json", label: "Ezekiel", name: "Ezekiel" },
+    { key: "kings1", file: "data/1kings-graph.json", label: "1 Kings", name: "1 Kings" },
+    { key: "kings2", file: "data/2kings-graph.json", label: "2 Kings", name: "2 Kings" }
   ];
 
   /* Advent's graph file carries none of these keys, so Advent falls back to the

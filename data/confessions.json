@@ -450,6 +450,54 @@
         "explain": "The paragraph says that in the covenant of grace God freely offers to sinners life and salvation by Jesus Christ. Revelation 22:17, the invitation to take the water of life without price, is one of the Scripture proofs listed with it.",
         "relevant_proofs": "Revelation 22:17; John 3:16; Isaiah 42:6"
       }
+    ],
+    "ez_new_heart": [
+      {
+        "section": "wcf-7-3",
+        "line": "These verses are among the proofs printed with the confession's paragraph on the covenant of grace.",
+        "explain": "The paragraph says that in the covenant of grace God promises to give his Holy Spirit to all who are ordained to eternal life, to make them willing and able to believe. Ezekiel 36:26-27, the new heart and the Spirit within, is one of the Scripture proofs listed with it.",
+        "relevant_proofs": "Ezekiel 36:26-27; John 6:37, 44-45"
+      }
+    ],
+    "ez_temple": [
+      {
+        "section": "wcf-7-5",
+        "line": "The confession says the sacrifices and types of the law all pointed forward to Christ.",
+        "explain": "The paragraph says that under the law the covenant of grace was administered by promises, prophecies, sacrifices, and other types and ordinances, all foresignifying Christ to come. That is the ground of the typological reading of Ezekiel's temple held by most Reformed interpreters.",
+        "relevant_proofs": "1 Corinthians 5:7; 1 Corinthians 10:1-4; Hebrews 8-10"
+      }
+    ],
+    "ez_shepherd": [
+      {
+        "section": "wsc-26",
+        "line": "The catechism describes Christ's office as king in shepherd's terms: ruling and defending his people.",
+        "explain": "The answer says Christ executes the office of a king in subduing us to himself, in ruling and defending us, and in restraining and conquering all his and our enemies. Ezekiel's one shepherd, my servant David, who feeds and protects the flock, is a picture of that office.",
+        "relevant_proofs": "Psalm 110:3; Colossians 1:13"
+      }
+    ],
+    "ezn_jn1": [
+      {
+        "section": "wsc-21",
+        "line": "John 1:14 is among the proofs printed with this answer.",
+        "explain": "The answer says the only redeemer of God's elect is the Lord Jesus Christ, who, being the eternal Son of God, became man. John 1:14, the Word became flesh and dwelt among us, is one of the Scripture proofs listed with it.",
+        "relevant_proofs": "John 1:14; Galatians 4:4"
+      }
+    ],
+    "k1_temple": [
+      {
+        "section": "wcf-7-5",
+        "line": "The confession says the covenant under the law was administered by sacrifices and other types and ordinances, all foresignifying Christ to come.",
+        "explain": "The temple, with its sacrifices and its priests, was the center of those ordinances. This paragraph is why a Reformed reader sees the temple as pointing ahead to Christ. Hebrews 8 to 10, which explains the old sanctuary and its sacrifices as a copy and shadow, is among the proofs printed with it.",
+        "relevant_proofs": "Hebrews 8-10"
+      }
+    ],
+    "k1n_mt1": [
+      {
+        "section": "wcf-8-1",
+        "line": "The confession names Christ as Prophet, Priest, and King, the Head and Savior of his church.",
+        "explain": "Matthew's list of the kings of Judah leads to the King the confession describes. Among the proofs printed with this paragraph are Luke 1:33, where Gabriel says his kingdom will have no end, and Acts 2:29-36, where Peter says God swore to set one of David's descendants on his throne and that this is the risen Jesus.",
+        "relevant_proofs": "Luke 1:33; Acts 2:29-36"
+      }
     ]
   },
   "paths": {
@@ -619,7 +667,70 @@
       "rvo_zechariah4": "This vision is a standard text for the Reformed conviction that the church is built by the Spirit of God through ordinary and unimpressive means. The day of small things is not to be despised. In Revelation the lampstands are congregations.",
       "rvo_seed": "In Reformed theology, Genesis 3:15 is the first gospel promise. Confession 8.6 identifies Christ as the seed of the woman who should bruise the serpent's head, and says the benefits of his redemption were given to the elect in all ages from the beginning of the world.",
       "rvo_isaiah65": "Reformed teaching holds that God's purpose in redemption is as wide as creation. The God who created the heavens and the earth will create them new. Grace does not abandon the world God made. It restores it.",
-      "rvo_ezekiel47": "Reformed readers generally take Ezekiel's temple and river as prophecy in the forms of the old covenant, fulfilled in Christ and his Spirit and finally in the new creation, and not as a building still to be put up. Life flows from where God dwells, and in the end he dwells with his people."
+      "rvo_ezekiel47": "Reformed readers generally take Ezekiel's temple and river as prophecy in the forms of the old covenant, fulfilled in Christ and his Spirit and finally in the new creation, and not as a building still to be put up. Life flows from where God dwells, and in the end he dwells with his people.",
+      "ez_call": "God's glory is not confined to one building or land. Reformed theology confesses that God is everywhere present and yet makes himself known where and as he wills, here to exiles far from the temple.",
+      "ez_watchman": "The watchman's charge shows that the preaching of the Word is God's appointed means of warning and calling sinners. The minister is answerable for faithful speaking, while the response remains in God's hands.",
+      "ez_siege": "The siege shows the covenant's threatened curses coming true. Reformed theology reads God's judgments in history as just, and as warnings that point to the final judgment.",
+      "ez_glory_departs": "God's presence among his people is a gift, not a possession. The Confession teaches that the outward ordinances of worship were given to lead to God, and that worship corrupted with idols provokes his departure.",
+      "ez_new_heart": "This is one of the clearest Old Testament promises of the new birth. The Westminster Confession describes effectual calling in Ezekiel's own words, God taking away the heart of stone and giving a heart of flesh.",
+      "ez_foundling": "The parable shows grace that comes before any worth in the one who receives it. Reformed theology reads the everlasting covenant of 16:60 within the one covenant of grace, whose atonement is accomplished by Christ.",
+      "ez_twig": "The twig from the cedar top points to Christ, the king from David's line, whom God himself raises up. His humble beginnings and his kingdom's growth fit the catechism's account of his humiliation and exaltation.",
+      "ez_responsibility": "Ezekiel 18 answers a proverb used to excuse sin, and calls each person to repent. Reformed theology holds this together with the teaching that all sinned in Adam, and the Confession cites this chapter for repentance unto life.",
+      "ez_whose_right": "The empty throne waits for its rightful king. Reformed theology confesses that Christ, of David's line, now reigns as king and will judge the world.",
+      "ez_fall_reported": "God's word through his prophet came true to the day. Reformed theology confesses the full truthfulness of Scripture because it is the word of God.",
+      "ez_shepherd": "God promises both to shepherd his people himself and to set David over them. Reformed theology finds the two joined in Christ, truly God and truly man, the one mediator and king.",
+      "ez_dry_bones": "The Spirit gives life where there is none. Reformed theology sees here the new birth, which is God's work and not ours, and also hears the hope of the resurrection of the body.",
+      "ez_two_sticks": "One people under one king. Reformed theology confesses one people of God in one covenant of grace, gathered by Christ from Israel and the nations into one body.",
+      "ez_gog": "Whatever view of the time is taken, the passage teaches that Christ's enemies will be finally defeated by God. The Standards confess Christ's kingly office in restraining and conquering all his and our enemies.",
+      "ez_temple": "Most Reformed interpreters read the temple vision typologically, fulfilled in Christ, the church, and the new creation. The Confession teaches that the ceremonial law was a shadow of Christ and is now abrogated under the new testament, which is why Reformed churches do not expect animal sacrifices to return.",
+      "ez_glory_returns": "God's dwelling with his people is the goal of the covenant. Reformed theology sees it fulfilled in the incarnation, continued by the Spirit in the church, and completed in the new creation.",
+      "ez_river": "Life flows from God's presence. Reformed theology reads the river as a picture of the life the Spirit gives through Christ, which reaches out to the nations.",
+      "ez_lord_there": "The end of all God's works is that he dwells with his people. The catechism's first answer, that man's chief end is to glorify God and enjoy him forever, finds its picture in this city.",
+      "ezn_jn10": "Christ the good shepherd lays down his life for his sheep. Reformed theology sees in these words the particular, effective love of Christ for his people, and one flock gathered from Israel and the nations.",
+      "ezn_jn3": "The new birth is the sovereign work of the Holy Spirit. The Confession teaches that in effectual calling God renews the will, and that the elect are drawn to Christ yet come most freely.",
+      "ezn_jn7": "The gift of the Spirit follows Christ's glorification. Reformed theology teaches that the Spirit applies to believers the redemption Christ purchased.",
+      "ezn_jn1": "The Word became flesh, and the eternal Son took a true human nature. The Confession states that he is one person, truly God and truly man.",
+      "ezn_rev20": "The last rebellion fails before it begins. The Standards confess that Christ will come again to judge the world and that his enemies will be overthrown, without setting out a doctrine of the thousand years.",
+      "ezn_rev21": "God's dwelling with his people in the new creation is the goal of history. The Confession looks for the day when the righteous enter into everlasting life and receive fullness of joy in the presence of the Lord.",
+      "k1_solomon_throne": "Reformed theology reads the promise to David within the one covenant of grace. Solomon's throne is a real, partial keeping of that promise, and its full keeping is Christ, whom the Confession calls King and Head of his church (Confession 8.1).",
+      "k1_wisdom": "Wisdom is God's gift and not a human achievement. Solomon's wisdom points to Christ, in whom are hidden all the treasures of wisdom and knowledge, and who is made wisdom to his people.",
+      "k1_temple": "The temple was one of the types and ordinances of the old covenant that foresignified Christ (Confession 7.5). God's presence among his people is now found in Christ and, by his Spirit, in the church.",
+      "k1_sheba": "The nations coming to hear Solomon is a glimpse of the gospel going to every people. Jesus uses the queen to warn that those who hear one greater than Solomon and refuse him will be judged.",
+      "k1o_kings_law": "Reformed theology holds that God's law binds kings as well as subjects. The king was to rule under the word, not above it. Christ is the King who kept the law perfectly in his people's place.",
+      "k1_heart_turned": "God disciplines the sons of David for their sin without breaking his covenant (2 Samuel 7:14-15). The lamp for David shows his faithfulness to his promise when his people are unfaithful, and that faithfulness leads to Christ.",
+      "k1_division": "The split of the kingdom is both human folly and God's purpose. The text says the LORD brought it about to keep his word, which fits the Reformed teaching that God's providence governs all things without making him the author of sin.",
+      "k1_calves": "The second commandment forbids worshiping God by images or in any way not appointed in his word. Jeroboam's calves are a clear case of worship invented for political ends.",
+      "k1_ahab": "Ahab shows how far a covenant people can fall when its rulers lead it into idolatry. Even so, God sends his word to him and takes notice when he humbles himself.",
+      "k1_elijah_widow": "God sustains his servants by ordinary and extraordinary means. His mercy to a foreign widow anticipates the gospel going to the nations, as Jesus himself points out.",
+      "k1_carmel": "There is one living and true God. The contest on Carmel calls Israel to the first commandment. Elijah's prayer asks God himself to turn the people's hearts, which is the work of his grace.",
+      "k1_horeb": "God keeps a remnant by his own choosing. Paul reads the seven thousand as a remnant chosen by grace, which is the teaching of the Confession on election: God chose his people out of his free grace and love, not because of anything he foresaw in them (Confession 3.5).",
+      "k1_naboth": "God's law protects the weak against the powerful. The story shows that no king is above the commandments, and that God sees and judges injustice even when it is dressed in legal form.",
+      "k1_micaiah": "The true prophet speaks only what God says, even against the majority. God governs even the random arrow, and his word comes to pass.",
+      "k1n_mt12": "Jesus is the greater Solomon, the wise King to whom the nations come. To refuse to listen to him is more serious than any refusal in the Old Testament.",
+      "k1n_lk4": "God's grace is not bound to one nation. Jesus' use of Elijah and Elisha shows that the gospel was always meant to reach the Gentiles.",
+      "k1n_jas5": "Prayer is a means God has appointed for his people. Elijah was an ordinary sinner whose prayers God heard, which encourages every believer to pray.",
+      "k1n_rom11": "Paul's remnant chosen by grace is the Reformed doctrine of unconditional election. If it is by grace, it is not by works.",
+      "k1n_temple": "Christ is the true temple, where God dwells with his people and where sin is atoned for. The Confession counts the old covenant ordinances, the temple among them, as foresignifying Christ (Confession 7.5).",
+      "k1n_mt1": "The genealogy shows God keeping his covenant with David through generations of unfaithful kings. The Confession names Christ the King of his church (Confession 8.1).",
+      "k2_chariot": "Reformed theology reads the prophets as servants of the word, not owners of power. The confession says God's works of providence serve his own glory and the good of his church. Elisha's question, Where is the LORD, the God of Elijah, puts the trust in God and not in the prophet.",
+      "k2_shunammite": "The raising of the child shows that life and death are in God's hand. The catechisms teach that Christ will raise the dead at the last day. Raisings like this one were signs of that power, and each person raised still died again.",
+      "k2_loaves": "The story credits the food to the word of the LORD. Reformed theology sees God's ordinary and extraordinary providence as the same care, and reads such signs as pointing to Christ, the bread of life.",
+      "k2_naaman": "Naaman is cleansed by obeying God's word, not by paying or by ceremony. Reformed readers have often seen here a picture of grace freely given to an outsider. Faith receives what God offers, as the Shorter Catechism says faith receives and rests upon Christ alone.",
+      "k2_dothan": "The confession teaches that God upholds and governs all his creatures by his providence. The angels are his servants for the good of his people. Elisha's prayer is for sight to see what is already true.",
+      "k2_jehu": "Jehu carried out God's judgment on Ahab's house, and yet kept Jeroboam's calves. Reformed teaching distinguishes outward zeal from a heart renewed by grace. The second commandment, as the catechism explains it, forbids worshiping God by images.",
+      "k2_joash": "The covenant with David rests on God's promise, not on the kings' faithfulness. Reformed theology reads the preserving of David's line as God keeping the covenant of grace until Christ, the son of David, came.",
+      "k2_samaria_falls": "The exile shows the justice of God and the seriousness of covenant breaking. Reformed theology reads the warnings of the law and prophets as a call to repentance, and the judgment as a sign of the deeper curse from which Christ redeems his people.",
+      "k2_hezekiah": "Hezekiah broke the bronze serpent because it had become an object of worship. The Shorter Catechism teaches that God may not be worshiped by images or any way not appointed in his word. A gift that points to God must never take his place.",
+      "k2_manasseh": "Manasseh's sins brought lasting harm on Judah, and 2 Chronicles says he repented and was heard. The confession teaches that there is no sin so great that it can bring damnation upon those who truly repent, and also that sin has consequences in this life.",
+      "k2_josiah": "Reform came when the written word was found and read. The confession teaches that God committed his word wholly to writing and that Scripture is the rule of faith and life. Josiah's tender heart was a work of grace.",
+      "k2_jerusalem_falls": "The fall of Jerusalem is God's covenant judgment, as Moses had warned. Reformed theology sees in it the weight of sin and the need for a better covenant and a mediator who would bear the curse for his people.",
+      "k2_jehoiachin": "God's promise to David was not cancelled by the exile. Reformed theology reads the survival of David's line as part of the one covenant of grace, which reaches its goal in Christ, the son of David and eternal king.",
+      "k2n_lk4": "Jesus' examples show that God's grace was never limited to Israel by birth. The confession says the covenant of grace is held out under the gospel to all nations, both Jews and Gentiles.",
+      "k2n_lk7": "Jesus raises the dead by his own word. The catechisms confess that the Son is truly God and truly man, and that he will raise the dead at the last day. The raising at Nain is a sign of that coming resurrection.",
+      "k2n_mt14": "Christ feeds the crowd as their compassionate shepherd. Reformed theology reads the sign as pointing to Christ himself as the bread of life, received by faith.",
+      "k2n_lk1": "John's coming fulfills the promise of Malachi. Reformed theology reads John as the last prophet of the old administration of the covenant of grace, who points to Christ.",
+      "k2n_mt17": "The voice from the cloud names Jesus as the Son and tells the disciples to listen to him. The catechism says Christ executes the office of a prophet in revealing to us, by his word and Spirit, the will of God for our salvation.",
+      "k2n_mt1": "Christ is the son of David according to the flesh. The confession teaches that the eternal Son took a true human nature, so the long line of kings, with its failures and its exile, truly leads to him."
     },
     "paths": {
       "week1_seed": "This week follows promises that Reformed theology reads within the one covenant of grace. Christ is their substance and fulfillment.",
@@ -632,7 +743,13 @@
       "isaiah_through": "Read straight through, Isaiah moves from the holiness of God and the guilt of his people to a servant who bears that guilt and a creation made new. Reformed theology finds its main themes here in order: sin, judgment, a remnant kept by grace, a substitute, a free invitation, and a final renewal. The Confession says the covenant of grace was administered before Christ by promises and prophecies that pointed to him, and Isaiah is the fullest example.",
       "isaiah_nt": "This path shows the apostles, and Jesus himself, reading Isaiah as a word about Christ. Reformed theology explains that with one covenant of grace under two administrations. The quotations are not pulled loose from their setting. Each uses Isaiah for something Isaiah was already saying, and adds what the apostles state openly, that it has come true in Jesus.",
       "rev_through": "Reformed readers come to Revelation with humility about its details and confidence about its center. The Standards confess what the book shows most plainly: Christ is exalted and reigns, he will return to judge, the dead will be raised, and God will dwell with his people forever. On the questions the Standards do not settle, such as the thousand years, Reformed teachers have held differing views.",
-      "rev_ot": "This path shows why Reformed theology speaks of one covenant of grace and one story. John describes the end in words taken from Moses, Isaiah, Ezekiel, Daniel, and Zechariah, because the God who made those promises is the one who keeps them in Christ. The path also takes care over the difference between what the text states and what readers infer."
+      "rev_ot": "This path shows why Reformed theology speaks of one covenant of grace and one story. John describes the end in words taken from Moses, Isaiah, Ezekiel, Daniel, and Zechariah, because the God who made those promises is the one who keeps them in Christ. The path also takes care over the difference between what the text states and what readers infer.",
+      "ezekiel_through": "Ezekiel shows the holiness of God in judgment and his faithfulness in restoration. Reformed theology reads the book within the one covenant of grace, with the departing and returning glory finding its fulfillment in Christ.",
+      "ezekiel_nt": "The New Testament reads Ezekiel's promises as fulfilled in Christ and his Spirit. The Confession teaches that the Old Testament types and promises foresignified Christ to come, and this path follows that pattern.",
+      "kings1_through": "1 Kings shows the covenant of grace under the old administration: a promise to David, a temple full of types, and prophets who call the people back to God's law. Its failures make plain that Israel needed a better King, and God's faithfulness through them leads to Christ.",
+      "kings1_nt": "The New Testament reads 1 Kings as Scripture about Christ and his church. Jesus is greater than Solomon and is the true temple. The remnant chosen by grace and the Gentile widow show the gospel's reach.",
+      "kings2_through": "2 Kings shows the covenant curses of Deuteronomy falling on a people who would not listen, and God keeping his promise to David all the same. Reformed theology reads both as parts of the one covenant of grace, which needed a better king.",
+      "kings2_nt": "The Westminster Standards say the Old Testament promises, prophecies, and types all pointed to Christ to come. This path keeps stated fulfillments and interpretive likenesses apart, as the Standards' own care with Scripture requires."
     }
   }
 }

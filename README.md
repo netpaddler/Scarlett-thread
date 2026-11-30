@@ -4,7 +4,7 @@ Scarlet Thread tells Bible stories as one connected graph that points to Jesus C
 
 The perspective is Reformed and Christ-centered, in the line of the Westminster Standards. The wording is meant for a new believer. Scripture quotations are short excerpts from the ESV.
 
-This first version is an Advent map for 2026. It has 17 nodes, 21 edges, and five guided paths: the four Advent Sundays, then Christmas Day. Three more books sit beside it and are described below: a pilot through Deuteronomy, Isaiah, and Revelation.
+This first version is an Advent map for 2026. It has 17 nodes, 21 edges, and five guided paths: the four Advent Sundays, then Christmas Day. Six more books sit beside it and are described below: a pilot through Deuteronomy, Isaiah, Revelation, Ezekiel, 1 Kings, and 2 Kings.
 
 ## How to read it
 
@@ -110,17 +110,31 @@ The Isaiah book's key is `isaiah_book`, not `isaiah`, because the Advent map alr
 
 Where faithful Reformed readers differ, the stop describes the main views, labels them "Interpretation", and does not choose. On Revelation 20 the amillennial, postmillennial, and historic premillennial views are each described, with what all three share. Dispensational timelines are named and not laid out. The same rule covers the seals, the 144,000, the two witnesses, the woman of chapter 12, the beasts and 666, Babylon, the rider of 19:11, the four broad approaches to the book, and its date. In Isaiah it covers the near meaning of the Immanuel sign, the Servant Songs as one figure, Isaiah 14:12, Isaiah 65:20, and the date of chapters 40 to 66. In the visions, a `book_sequence` edge is the order John tells them in. The join between chapters 19 and 20 is drawn dashed because that order is the disputed point.
 
+## The Ezekiel, 1 Kings, and 2 Kings books
+
+Three more books follow the same pattern: `data/ezekiel-graph.json` (key `ezekiel`), `data/1kings-graph.json` (key `kings1`), and `data/2kings-graph.json` (key `kings2`). The keys for the two books of Kings do not begin with a digit, so `#explore/kings1` and `#explore/kings2` open those maps. Each book has two paths, "Through the book" and "[Book] in the New Testament", and uses the same schema and `meta` keys as Isaiah and Revelation. Their Go deeper and Go deepest text is in the shared `data/deeper.json` and `data/confessions.json`. None has sermon links yet. None were invented.
+
+The Ezekiel map has 24 nodes and 28 edges. "Through the book" reads eighteen stops in the book's own order, from the glory by the Chebar canal to the city named The LORD Is There. "Ezekiel in the New Testament" sets Ezekiel beside the passages that take it up, thirteen stops: John 10, John 3, John 7, John 1 and 2, and Revelation 20 to 22. Most of its `book_sequence` lines are links Ezekiel makes himself, such as the glory that leaves by the east gate in chapter 10 and comes back by it in chapter 43. The Revelation map already had stops on Ezekiel 1 and 47 (`rvo_ezekiel1`, `rvo_ezekiel47`). They are unchanged, and `same_passage` links join them to the Ezekiel stops.
+
+The 1 Kings map has 20 nodes and 24 edges. "Through the book" reads fourteen stops from Solomon's throne to Ahab's last battle. One of them, `k1o_kings_law`, is the law for the king in Deuteronomy 17:14 to 20, set inside the book because 1 Kings measures Solomon by it, in the way the Revelation map holds its Old Testament roots. "1 Kings in the New Testament" has fourteen stops, with Matthew 12:42, Luke 4:25 to 26, James 5:17 to 18, Romans 11:2 to 5, John 2 and Acts 7 on the temple, and Matthew 1 on the royal line.
+
+The 2 Kings map has 19 nodes and 17 edges. "Through the book" reads thirteen stops from Elijah's chariot to Jehoiachin set free in Babylon. "2 Kings in the New Testament" has eleven stops. The link from Elijah to John the Baptist is stated in the New Testament (Luke 1:17, Matthew 17:12 to 13) and is drawn solid. Reading Elisha's miracles as pictures of Jesus is interpretive and drawn dashed. The 2 Kings stop on Hezekiah tells of his trust and reform and points to the Isaiah map for the siege by Sennacherib, which the two books tell in almost the same words, instead of telling it twice.
+
+### Disputed passages in these books
+
+On the temple of Ezekiel 40 to 48 and on Gog and Magog in Ezekiel 38 and 39, the stop describes the symbolic or typological reading held by most Reformed interpreters, fulfilled in Christ, the church, and the new creation, and the literal future reading held by dispensational interpreters, labels both "Interpretation", and does not choose. The dispensational commentary cited for the literal reading is listed on the Sources page under its own heading, "Works from other traditions". The same rule covers the book Josiah found, the reading of the Tel Dan Stele, the date of James, and how Jeremiah 22:30 fits Matthew's genealogy.
+
 ## Lines between the books and the All books view
 
 `data/cross-links.json` ties the books together. It adds no stops and changes none. It has three parts.
 
-- `links`: one line from a stop in one book to a stop in another. Each has an `id`, `from` (the earlier text), `to` (the later one), a `type`, `refs`, and a `note` in plain words. The types are `quotation` (the later writer quotes the earlier words and says so), `fulfillment` (the New Testament states the earlier word came true), `allusion` (shared wording with no citation formula), `typology` (interpretive, drawn dashed, and the note says what Scripture does and does not state), and `same_passage` (two books each have a stop on the same passage). Only add a link the text supports, and quote the ESV exactly.
-- `threads`: guided paths across the books, such as "The Lamb". A thread is a list of existing stop ids. Where two neighbouring stops have no line between them the walk shows a dotted join.
+- `links`: one line from a stop in one book to a stop in another. Each has an `id`, `from` (the earlier text), `to` (the later one), a `type`, `refs`, and a `note` in plain words. The types are `quotation` (the later writer quotes the earlier words and says so), `fulfillment` (a later passage states that the earlier word came true, such as Solomon at the temple or Jehu at Jezreel), `allusion` (shared wording with no citation formula), `typology` (interpretive, drawn dashed, and the note says what Scripture does and does not state), and `same_passage` (two books each have a stop on the same passage). Only add a link the text supports, and quote the ESV exactly.
+- `threads`: guided paths across the books, such as "The Lamb". A thread is a list of existing stop ids. Where two neighbouring stops have no line between them the walk shows a dotted join. Three threads follow the Ezekiel and Kings books: "The Lamp for David" traces the line of David from 2 Samuel 7 through the lamp of 1 Kings 11:36 and 2 Kings 8:19, Joash, and Jehoiachin to Christ; "The Glory and the Temple" follows God's glory from Solomon's temple through Ezekiel to the Word made flesh and the city with no temple; and "Elijah and the One Who Comes" follows Elijah to John the Baptist. "The King" now passes through Ezekiel's one shepherd.
 - `overview`: the wording for the All books view.
 
 In the app a stop with links shows them under "In other books", as "Also in Isaiah: ..." with the kind of link, the note, and the references. The chip is a plain hash, so it opens the stop in the other book and Back returns. A `see_also` entry that a link already covers is not shown twice.
 
-"All books" is the last button in the book switcher. It is not a file. The app builds it from the books that loaded plus the links. Each book is a box on the map, laid out as on its own map, and the thick lines are the links between books. The Walk tab walks the threads, and the timeline shows every entry from every book. Its hashes are `#explore/all`, `#explore/all/<stop id>`, and `#walk/<thread id>/<step>`. If `cross-links.json` fails to load, the four books read as before and the All books button is not shown.
+"All books" is the last button in the book switcher. It is not a file. The app builds it from the books that loaded plus the links. Each book is a box on the map, laid out as on its own map, and the thick lines are the links between books. The Walk tab walks the threads, and the timeline shows every entry from every book. Its hashes are `#explore/all`, `#explore/all/<stop id>`, and `#walk/<thread id>/<step>`. If `cross-links.json` fails to load, the books read as before and the All books button is not shown.
 
 ## The timeline
 
@@ -146,7 +160,7 @@ Everything on the band comes from `data/timeline.json`. No date lives in the cod
 - `certainty`: `firm`, `approximate`, `disputed`, `traditional`, or `undated`. The file's top level `certainty` object holds the sentence the reader sees for each.
 - `alternatives`: optional. The other view on a disputed date. Each has `display` and `note`. One that also has `start` is drawn on the band as its own dashed marker.
 - `nodes`: the map stops the entry belongs to. This is the link between the band and the map.
-- `books`: optional. Limits an entry to the maps it names: `advent`, `deuteronomy`, `isaiah_book`, or `revelation`. Without it the entry shows on every map.
+- `books`: optional. Limits an entry to the maps it names: `advent`, `deuteronomy`, `isaiah_book`, `revelation`, `ezekiel`, `kings1`, or `kings2`. Without it the entry shows on every map.
 
 ### Timeline rules
 
@@ -209,7 +223,7 @@ Issues created this way are public, and so are the names people type. The form s
 
 ## Run it locally
 
-The app is static. It has no build step and no server of its own. The browser loads the four graph files in `data/`.
+The app is static. It has no build step and no server of its own. The browser loads the seven graph files in `data/`.
 
 From the project folder:
 
@@ -254,6 +268,9 @@ The ESV excerpts and references were independently checked against esv.org in No
 - `data/deuteronomy-graph.json`: the Deuteronomy map.
 - `data/isaiah-graph.json`: the Isaiah map.
 - `data/revelation-graph.json`: the Revelation map.
+- `data/ezekiel-graph.json`: the Ezekiel map.
+- `data/1kings-graph.json`: the 1 Kings map.
+- `data/2kings-graph.json`: the 2 Kings map.
 - `data/sermons.json`: Faith Presbyterian sermon links for Advent nodes.
 - `data/deuteronomy-sermons.json`: Faith Presbyterian sermon links for Deuteronomy nodes.
 - `data/confessions.json`: Westminster Confession and Catechism quotations for each stop.
