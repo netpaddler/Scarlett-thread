@@ -2814,7 +2814,7 @@
       {
         "work": "esvsb",
         "at": "notes on 2 Kings 22:8",
-        "says": "Notes that the book found was probably Deuteronomy or a form of it."
+        "says": "Notes that the Book of the Law may mean all or part of the Pentateuch, and that most scholars think a portion of Deuteronomy was found."
       },
       {
         "work": "wcf",
@@ -4093,7 +4093,8 @@
       },
       {
         "work": "provan_kings",
-        "says": "On the lamp for David as a thread through Kings."
+        "at": "on 1 Kings 11:36, 15:4, and 2 Kings 8:19",
+        "says": "Comments on these verses."
       },
       {
         "work": "wsc",
@@ -4832,7 +4833,7 @@
       },
       {
         "work": "esvsb",
-        "says": "Gives Hezekiah's reign with a coregency."
+        "says": "Its dates for Hezekiah's reign."
       }
     ],
     "bk2_manasseh": [
@@ -4900,7 +4901,7 @@
     "w_amel_marduk": [
       {
         "work": "kuhrt",
-        "says": "Amel-Marduk reigned 562 to 560 BC."
+        "says": "On the reign of Amel-Marduk, Nebuchadnezzar's son."
       },
       {
         "work": "jehoiachin_tablets",

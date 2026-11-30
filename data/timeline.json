@@ -1079,7 +1079,7 @@
       "track": "bible",
       "books": ["kings2"],
       "label": "Josiah finds the Book of the Law",
-      "date": { "start": -622, "end": null, "display": "622 BC" },
+      "date": { "start": -622, "end": null, "display": "c. 622 BC" },
       "certainty": "approximate",
       "note": "The book is found in the eighteenth year of Josiah's reign, and his reform and Passover follow in the same year. Some books give 621 BC, depending on how the start of his reign is counted.",
       "source": "2 Kings 22:3; 2 Kings 23:23; Edwin R. Thiele, The Mysterious Numbers of the Hebrew Kings",
@@ -1103,7 +1103,7 @@
       "label": "Jehu on the Black Obelisk",
       "date": { "start": -841, "end": null, "display": "841 BC" },
       "certainty": "firm",
-      "note": "The Black Obelisk of Shalmaneser III of Assyria shows a man bowing before the king, and the caption calls him Jehu, son of Omri, bringing tribute. Omri was not Jehu's father. Assyria called the kings of Israel by the name of the dynasty that built Samaria. It is the only picture of an Israelite king known from the time.",
+      "note": "The Black Obelisk of Shalmaneser III of Assyria shows a man bowing before the king, and the caption calls him Jehu, son of Omri, bringing tribute. Omri was not Jehu's father. Assyria called the kings of Israel by the name of the dynasty that built Samaria. Most take the bowing man to be Jehu himself and not his envoy. If so, it is the only picture of a king of Israel known from the time.",
       "source": "The Black Obelisk, British Museum; James B. Pritchard, Ancient Near Eastern Texts; 2 Kings 9 to 10",
       "nodes": ["k2_jehu"]
     },
@@ -1145,7 +1145,7 @@
       "label": "Jehoiachin released",
       "date": { "start": -561, "end": null, "display": "c. 561 BC" },
       "certainty": "approximate",
-      "note": "Amel-Marduk, called Evil-merodach in the Bible, succeeds his father Nebuchadnezzar and reigns 562 to 560 BC. In the year he begins to reign, the thirty-seventh year of Jehoiachin's exile, he frees him from prison. Depending on how the years are counted, the release falls in 562 or 561 BC. Ration tablets from Babylon name Jehoiachin, king of Judah, and his sons.",
+      "note": "Amel-Marduk, called Evil-merodach in the Bible, succeeds his father Nebuchadnezzar and reigns 562 to 560 BC. In the year he begins to reign, the thirty-seventh year of Jehoiachin's exile, he frees him from prison. Depending on how the years are counted, books date the release from late 562 to 560 BC. The date most often given is 561 BC. Ration tablets from Babylon name Jehoiachin, king of Judah, and his sons.",
       "source": "2 Kings 25:27-30; Jeremiah 52:31-34; the Jehoiachin ration tablets, Vorderasiatisches Museum, Berlin; Amélie Kuhrt, The Ancient Near East, c. 3000 to 330 BC",
       "nodes": ["k2_jehoiachin"]
     }
