@@ -221,6 +221,33 @@ To open it:
 
 Issues created this way are public, and so are the names people type. The form says the submission is read. It does not promise privacy.
 
+## Narration
+
+Every stop's Go deeper reading can be heard as well as read. Open Go deeper and tap Listen. The player has play and pause, a bar to move through the recording, speeds of 1x, 1.25x, and 1.5x, and two voices: Heart (a woman) and Michael (a man). The site remembers the voice a reader chose. Nothing plays until the reader taps Listen, and a phone downloads nothing until then. Moving to another stop stops the audio. If a recording is missing, the player does not appear.
+
+The narration reads, in order: the stop title, The story paragraphs, each key passage (its reference, then the verse as written), and the How it connects text. It does not read the questions, the New Testament section, or the word study. The weekly readings are not narrated.
+
+The recordings were made ahead of time with Kokoro (Kokoro-82M), an open-source voice model under the Apache 2.0 license, with the voices `af_heart` and `am_michael` at speed 0.95. They are mono MP3 files, 64 kbps. They live in `audio/heart/` and `audio/michael/`, one file per stop id. `audio/manifest.json` lists each stop and the length of each voice's file in seconds. The site reads the manifest to decide whether to show the player. All together they come to about 5.6 hours for Heart and 6.2 hours for Michael and 325 MB on disk.
+
+The text is changed only as far as speech needs. A Bible reference is spoken in full, so `Isaiah 53:4-6` becomes "Isaiah, chapter 53, verses 4 through 6" and is never read as a time of day. `1 Kings` becomes "First Kings", `Westminster Confession 8.6` becomes "Westminster Confession, chapter 8, section 6", and a regnal number like `Shalmaneser III` becomes "Shalmaneser the Third". Book abbreviations, `v.`, and `vv.` are expanded. URLs, bracketed citation markers, and source lists are left out. Scripture is read exactly as written.
+
+### Re-render the narration
+
+Rendering runs on a Mac in the Kokoro virtual environment. The script is `tools/render_narration.py`. CPU is faster than MPS for this model on an Apple Silicon Mac, so it uses the CPU. A full run takes about 55 minutes per voice.
+
+```bash
+~/scarlet/voice/venv/bin/python tools/render_narration.py --repo .
+```
+
+The script is safe to stop and start again. It skips any file that already exists and is not empty, and it writes each file in one step, so an interrupted run never leaves half a file. At the end it rewrites `audio/manifest.json` from the files on disk.
+
+- To re-record a stop after its text changes, delete its two MP3 files and run the script again. Use `--only <stop id>` to render just that stop.
+- To see exactly what will be spoken, without making audio, add `--dump`.
+- To rebuild only the manifest, add `--manifest-only`.
+- `--bitrate 48k` makes smaller files. GitHub Pages sites must stay under 1 GB.
+
+The deploy workflow copies the whole `audio/` folder to the site.
+
 ## Run it locally
 
 The app is static. It has no build step and no server of its own. The browser loads the seven graph files in `data/`.
@@ -281,5 +308,7 @@ The ESV excerpts and references were independently checked against esv.org in No
 - `fonts/`: Source Serif 4 and its license.
 - `config/requests.js`: the public endpoint and site key for the form.
 - `worker/`: the Cloudflare Worker behind Comments/Requests.
+- `audio/`: the Go deeper narration, one MP3 per stop for each voice, and `manifest.json`.
+- `tools/render_narration.py`: renders the narration with Kokoro.
 - `favicon.svg`: the mark.
 - `.github/workflows/pages.yml`: the Pages deploy.
