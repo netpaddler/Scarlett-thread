@@ -846,8 +846,256 @@
     return edge.cross ? citationsFor("links", edge.id) : citationsFor("edges", edge.from + ">" + edge.to);
   }
 
+  /* Narration. Pre-recorded audio of the Go deeper text for each stop, in two
+     voices, listed in audio/manifest.json. One shared audio element plays at a
+     time. Changing stops stops it. Nothing plays until the reader taps Listen,
+     and preload is off so phones download nothing until then. If the manifest
+     or a file is missing, the player is simply not shown. */
+  var NARRATION_VOICES = [
+    { key: "heart", label: "Heart", hint: "woman" },
+    { key: "michael", label: "Michael", hint: "man" }
+  ];
+  var NARRATION_RATES = [1, 1.25, 1.5];
+  var NARRATION_STORE = "scarlet-thread-voice";
+  var narration = { manifest: null, audio: null, stopId: null, voice: null, rate: 1, uis: [], pending: null, checked: {} };
+
+  function narrationVoices(stopId) {
+    var row = narration.manifest && narration.manifest.stops ? narration.manifest.stops[stopId] : null;
+    if (!row) return [];
+    return NARRATION_VOICES.filter(function (voice) { return row[voice.key] > 0; });
+  }
+
+  function preferredVoice(available) {
+    var stored = null;
+    try { stored = localStorage.getItem(NARRATION_STORE); } catch (err) { stored = null; }
+    var keys = available.map(function (voice) { return voice.key; });
+    if (narration.voice && keys.indexOf(narration.voice) !== -1) return narration.voice;
+    if (stored && keys.indexOf(stored) !== -1) return stored;
+    return keys[0];
+  }
+
+  function formatClock(seconds) {
+    if (!isFinite(seconds) || seconds < 0) seconds = 0;
+    var s = Math.floor(seconds);
+    var m = Math.floor(s / 60);
+    return m + ":" + String(s % 60).padStart(2, "0");
+  }
+
+  function stopNarration() {
+    if (narration.audio) {
+      narration.audio.pause();
+      narration.audio.removeAttribute("src");
+      narration.audio.load();
+    }
+    narration.stopId = null;
+    narration.uis = [];
+    narration.pending = null;
+  }
+
+  /* With preload off, metadata arrives only when playback starts. A seek or a
+     voice change before then is kept as a fraction and applied on arrival. */
+  function setNarrationSrc(stopId, voice) {
+    var audio = narration.audio;
+    audio.src = narrationSrc(stopId, voice);
+    audio.playbackRate = narration.rate;
+  }
+
+  function narrationHidden(root) {
+    /* A collapsed Go deeper fold still counts as on screen; a hidden mode does not. */
+    var probe = root.closest("details") || root;
+    return !root.isConnected || probe.getClientRects().length === 0;
+  }
+
+  function narrationSrc(stopId, voice) {
+    return "audio/" + voice + "/" + encodeURIComponent(stopId) + ".mp3";
+  }
+
+  function narrationAudio() {
+    if (narration.audio) return narration.audio;
+    var audio = new Audio();
+    audio.preload = "none";
+    function sync() {
+      narration.uis.forEach(function (ui) { ui.sync(); });
+    }
+    ["play", "pause", "ended", "timeupdate", "loadedmetadata", "durationchange", "ratechange", "waiting", "playing"].forEach(function (name) {
+      audio.addEventListener(name, sync);
+    });
+    audio.addEventListener("loadedmetadata", function () {
+      if (narration.pending != null && isFinite(audio.duration)) {
+        audio.currentTime = narration.pending * audio.duration;
+      }
+      narration.pending = null;
+    });
+    audio.addEventListener("timeupdate", function () {
+      /* The panel was replaced or hidden without a stop change reaching us.
+         Do not keep talking from a player nobody can see. */
+      var seen = narration.uis.some(function (ui) { return !ui.root.hidden && !narrationHidden(ui.root); });
+      if (!seen) audio.pause();
+    });
+    audio.addEventListener("error", function () {
+      if (!audio.getAttribute("src")) return;
+      narration.uis.forEach(function (ui) { ui.root.hidden = true; });
+    });
+    narration.audio = audio;
+    return audio;
+  }
+
+  function buildNarrationPlayer(node) {
+    var available = narrationVoices(node.id);
+    if (!available.length || typeof Audio === "undefined") return null;
+    var audio = narrationAudio();
+    if (narration.stopId !== node.id) {
+      stopNarration();
+      narration.stopId = node.id;
+      narration.voice = preferredVoice(available);
+      setNarrationSrc(node.id, narration.voice);
+    }
+    var durations = narration.manifest.stops[node.id];
+
+    var root = h("section", { class: "narration", "aria-label": "Listen to this section" });
+    var play = h("button", { type: "button", class: "narration-play", "aria-label": "Listen" });
+    var playIcon = h("span", { class: "narration-icon", "aria-hidden": "true" });
+    var playText = h("span", { class: "narration-play-text", text: "Listen" });
+    play.append(playIcon, playText);
+    var seek = h("input", {
+      type: "range",
+      class: "narration-seek",
+      min: "0",
+      max: "1000",
+      step: "1",
+      value: "0",
+      "aria-label": "Position in the recording"
+    });
+    var clock = h("span", { class: "narration-clock", "aria-live": "off" });
+    var top = h("div", { class: "narration-row" }, [play, h("div", { class: "narration-track" }, [seek, clock])]);
+
+    var voiceGroup = h("div", { class: "narration-choices", role: "group", "aria-label": "Voice" });
+    voiceGroup.append(h("span", { class: "narration-choice-label", text: "Voice:" }));
+    available.forEach(function (voice) {
+      voiceGroup.append(h("button", {
+        type: "button",
+        class: "narration-chip",
+        "data-voice": voice.key,
+        text: voice.label + " (" + voice.hint + ")",
+        onClick: function () { setVoice(voice.key); }
+      }));
+    });
+    var rateGroup = h("div", { class: "narration-choices", role: "group", "aria-label": "Speed" });
+    rateGroup.append(h("span", { class: "narration-choice-label", text: "Speed:" }));
+    NARRATION_RATES.forEach(function (rate) {
+      rateGroup.append(h("button", {
+        type: "button",
+        class: "narration-chip",
+        "data-rate": String(rate),
+        text: rate + "x",
+        onClick: function () {
+          narration.rate = rate;
+          audio.playbackRate = rate;
+          narration.uis.forEach(function (each) { each.sync(); });
+        }
+      }));
+    });
+    var credit = h("p", {
+      class: "narration-credit",
+      text: "Narration generated with Kokoro, an open-source voice model (Apache 2.0)."
+    });
+    root.append(top, h("div", { class: "narration-options" }, [voiceGroup, rateGroup]), credit);
+
+    var seeking = false;
+    function duration() {
+      if (isFinite(audio.duration) && audio.duration > 0) return audio.duration;
+      return durations[narration.voice] || 0;
+    }
+
+    function position() {
+      return narration.pending != null ? narration.pending * duration() : audio.currentTime;
+    }
+
+    function setVoice(key) {
+      if (key === narration.voice) return;
+      var wasPlaying = !audio.paused;
+      /* Keep the place roughly. The two voices read the same words at a
+         similar pace, so the same fraction lands near the same sentence. */
+      var fraction = duration() ? position() / duration() : 0;
+      narration.voice = key;
+      try { localStorage.setItem(NARRATION_STORE, key); } catch (err) { /* private mode */ }
+      setNarrationSrc(node.id, key);
+      narration.pending = fraction > 0 ? fraction : null;
+      checkFile();
+      if (wasPlaying) audio.play().catch(function () { ui.sync(); });
+      narration.uis.forEach(function (each) { each.sync(); });
+    }
+
+    /* The manifest says the file exists; make sure the server agrees before
+       offering it, so a missing file hides the player instead of failing on tap. */
+    function checkFile() {
+      var src = narrationSrc(node.id, narration.voice);
+      if (narration.checked[src] === false) { root.hidden = true; return; }
+      if (narration.checked[src] || typeof fetch !== "function") return;
+      fetch(src, { method: "HEAD" }).then(function (response) {
+        narration.checked[src] = response.ok;
+        if (!response.ok) root.hidden = true;
+      }).catch(function () { /* offline or blocked: let the audio element decide */ });
+    }
+
+    play.addEventListener("click", function () {
+      if (audio.paused) {
+        audio.playbackRate = narration.rate;
+        audio.play().catch(function () { ui.sync(); });
+        if ("mediaSession" in navigator && typeof MediaMetadata !== "undefined") {
+          try {
+            navigator.mediaSession.metadata = new MediaMetadata({ title: node.label, artist: "The Scarlet Thread" });
+          } catch (err) { /* not supported */ }
+        }
+      } else {
+        audio.pause();
+      }
+    });
+    seek.addEventListener("input", function () {
+      seeking = true;
+      clock.textContent = formatClock(seek.value / 1000 * duration()) + " / " + formatClock(duration());
+    });
+    seek.addEventListener("change", function () {
+      seeking = false;
+      if (audio.readyState === 0) narration.pending = seek.value / 1000;
+      else audio.currentTime = seek.value / 1000 * duration();
+      ui.sync();
+    });
+
+    var ui = {
+      root: root,
+      sync: function () {
+        var playing = !audio.paused && !audio.ended;
+        root.classList.toggle("is-playing", playing);
+        play.setAttribute("aria-label", playing ? "Pause" : "Listen");
+        var total = duration();
+        var at = position();
+        playText.textContent = playing ? "Pause" : (at > 0 && !audio.ended ? "Resume" : "Listen");
+        if (!seeking) {
+          seek.value = total ? String(Math.round(at / total * 1000)) : "0";
+          clock.textContent = formatClock(at) + " / " + formatClock(total);
+        }
+        seek.style.setProperty("--fill", (seek.value / 10) + "%");
+        voiceGroup.querySelectorAll("[data-voice]").forEach(function (button) {
+          button.setAttribute("aria-pressed", button.getAttribute("data-voice") === narration.voice ? "true" : "false");
+        });
+        rateGroup.querySelectorAll("[data-rate]").forEach(function (button) {
+          button.setAttribute("aria-pressed", Number(button.getAttribute("data-rate")) === narration.rate ? "true" : "false");
+        });
+      }
+    };
+    narration.uis = narration.uis.filter(function (each) { return each.root.isConnected; });
+    narration.uis.push(ui);
+    checkFile();
+    ui.sync();
+    return root;
+  }
+
   function appendLayers(parent, node) {
+    if (narration.stopId && narration.stopId !== node.id) stopNarration();
     var deeperFold = fold("Go deeper", "The verses, the story, and how the lines connect", function (body) {
+      var player = deeperEntry("nodes", node.id) ? buildNarrationPlayer(node) : null;
+      if (player) body.append(player);
       appendRichDeeper(body, deeperEntry("nodes", node.id), node.id);
     });
     if (deeperFold) parent.append(deeperFold);
@@ -3232,7 +3480,9 @@
     loadJson("data/cross-links.json").catch(function () { return null; }),
     /* The sources are an extra as well. Without the file the stops still read,
        and the Sources page says the list did not load. */
-    loadJson("data/sources.json").catch(function () { return null; })
+    loadJson("data/sources.json").catch(function () { return null; }),
+    /* Narration is an extra. Without the manifest no player is shown. */
+    loadJson("audio/manifest.json").catch(function () { return null; })
   ])
     .then(function (files) {
       var graphs = files[0];
@@ -3256,6 +3506,7 @@
       deeper = files[4] && files[4].nodes ? files[4] : null;
       timeline = validTimeline(files[5]) ? files[5] : null;
       sources = files[7] && files[7].works && typeof files[7].works === "object" ? files[7] : null;
+      narration.manifest = files[8] && files[8].stops && typeof files[8].stops === "object" ? files[8] : null;
       buildAllBooks(files[6]);
       start();
     })

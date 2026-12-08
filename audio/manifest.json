@@ -1,0 +1,575 @@
+{
+ "voices": {
+  "heart": "af_heart",
+  "michael": "am_michael"
+ },
+ "bitrate": "64k",
+ "speed": 0.95,
+ "model": "Kokoro-82M",
+ "stops": {
+  "promise_seed": {
+   "heart": 126.12,
+   "michael": 138.55
+  },
+  "promise_abraham": {
+   "heart": 118.88,
+   "michael": 129.0
+  },
+  "promise_judah": {
+   "heart": 100.12,
+   "michael": 109.05
+  },
+  "jesse_root": {
+   "heart": 76.62,
+   "michael": 82.92
+  },
+  "covenant_david": {
+   "heart": 168.78,
+   "michael": 184.25
+  },
+  "prophecy_immanuel": {
+   "heart": 83.3,
+   "michael": 90.97
+  },
+  "prophecy_child": {
+   "heart": 122.08,
+   "michael": 134.03
+  },
+  "prophecy_bethlehem": {
+   "heart": 91.05,
+   "michael": 99.78
+  },
+  "bethlehem": {
+   "heart": 114.8,
+   "michael": 126.17
+  },
+  "mary": {
+   "heart": 88.88,
+   "michael": 97.25
+  },
+  "joseph": {
+   "heart": 111.72,
+   "michael": 122.43
+  },
+  "annunciation": {
+   "heart": 96.1,
+   "michael": 104.6
+  },
+  "jesus_birth": {
+   "heart": 158.2,
+   "michael": 173.03
+  },
+  "jesus": {
+   "heart": 195.88,
+   "michael": 214.32
+  },
+  "magi": {
+   "heart": 89.1,
+   "michael": 96.55
+  },
+  "bread_of_life": {
+   "heart": 63.95,
+   "michael": 70.05
+  },
+  "isaiah": {
+   "heart": 130.7,
+   "michael": 142.47
+  },
+  "dt_moses": {
+   "heart": 65.9,
+   "michael": 72.6
+  },
+  "dt_decalogue": {
+   "heart": 105.67,
+   "michael": 117.22
+  },
+  "dt_shema": {
+   "heart": 209.15,
+   "michael": 230.2
+  },
+  "dt_wilderness_test": {
+   "heart": 127.6,
+   "michael": 140.5
+  },
+  "dt_prophet": {
+   "heart": 155.05,
+   "michael": 172.03
+  },
+  "dt_hanged": {
+   "heart": 92.22,
+   "michael": 101.95
+  },
+  "dt_curses": {
+   "heart": 111.38,
+   "michael": 123.1
+  },
+  "dt_word_near": {
+   "heart": 143.82,
+   "michael": 157.97
+  },
+  "dt_song": {
+   "heart": 148.78,
+   "michael": 163.45
+  },
+  "dt_death": {
+   "heart": 128.82,
+   "michael": 142.85
+  },
+  "nt_temptation": {
+   "heart": 110.67,
+   "michael": 122.08
+  },
+  "nt_greatest": {
+   "heart": 92.47,
+   "michael": 101.78
+  },
+  "nt_acts3": {
+   "heart": 128.78,
+   "michael": 142.4
+  },
+  "nt_gal3": {
+   "heart": 136.0,
+   "michael": 149.72
+  },
+  "nt_rom10": {
+   "heart": 124.6,
+   "michael": 136.18
+  },
+  "is_opening": {
+   "heart": 108.38,
+   "michael": 118.15
+  },
+  "is_call": {
+   "heart": 182.53,
+   "michael": 199.62
+  },
+  "is_immanuel": {
+   "heart": 223.18,
+   "michael": 244.72
+  },
+  "is_child": {
+   "heart": 195.68,
+   "michael": 214.03
+  },
+  "is_shoot": {
+   "heart": 118.88,
+   "michael": 129.85
+  },
+  "is_babylon": {
+   "heart": 103.3,
+   "michael": 113.83
+  },
+  "is_hezekiah": {
+   "heart": 155.2,
+   "michael": 171.07
+  },
+  "is_comfort": {
+   "heart": 135.7,
+   "michael": 148.62
+  },
+  "is_servant_chosen": {
+   "heart": 125.75,
+   "michael": 138.75
+  },
+  "is_cyrus": {
+   "heart": 123.7,
+   "michael": 135.3
+  },
+  "is_servant_light": {
+   "heart": 136.95,
+   "michael": 150.18
+  },
+  "is_servant_obedient": {
+   "heart": 117.83,
+   "michael": 128.75
+  },
+  "is_servant_suffering": {
+   "heart": 247.75,
+   "michael": 271.02
+  },
+  "is_invitation": {
+   "heart": 97.88,
+   "michael": 106.67
+  },
+  "is_anointed": {
+   "heart": 136.03,
+   "michael": 149.45
+  },
+  "is_new_creation": {
+   "heart": 136.78,
+   "michael": 149.57
+  },
+  "isn_mt1": {
+   "heart": 107.6,
+   "michael": 118.53
+  },
+  "isn_mt4": {
+   "heart": 99.95,
+   "michael": 110.03
+  },
+  "isn_lk4": {
+   "heart": 129.32,
+   "michael": 142.9
+  },
+  "isn_jn12": {
+   "heart": 149.65,
+   "michael": 165.0
+  },
+  "isn_acts8": {
+   "heart": 131.7,
+   "michael": 144.55
+  },
+  "isn_1pet2": {
+   "heart": 125.97,
+   "michael": 138.7
+  },
+  "isn_rev21": {
+   "heart": 127.67,
+   "michael": 140.8
+  },
+  "rv_christ": {
+   "heart": 176.62,
+   "michael": 193.12
+  },
+  "rv_churches": {
+   "heart": 145.83,
+   "michael": 158.32
+  },
+  "rv_throne": {
+   "heart": 191.78,
+   "michael": 210.0
+  },
+  "rv_lamb": {
+   "heart": 220.4,
+   "michael": 240.1
+  },
+  "rv_seals": {
+   "heart": 175.68,
+   "michael": 191.95
+  },
+  "rv_multitude": {
+   "heart": 153.82,
+   "michael": 167.38
+  },
+  "rv_trumpets": {
+   "heart": 195.85,
+   "michael": 213.72
+  },
+  "rv_dragon": {
+   "heart": 192.18,
+   "michael": 211.55
+  },
+  "rv_beasts": {
+   "heart": 222.15,
+   "michael": 243.1
+  },
+  "rv_babylon": {
+   "heart": 159.32,
+   "michael": 175.1
+  },
+  "rv_supper": {
+   "heart": 101.83,
+   "michael": 111.08
+  },
+  "rv_return": {
+   "heart": 128.93,
+   "michael": 141.05
+  },
+  "rv_millennium": {
+   "heart": 326.73,
+   "michael": 357.52
+  },
+  "rv_judgment": {
+   "heart": 154.72,
+   "michael": 168.38
+  },
+  "rv_new_creation": {
+   "heart": 200.25,
+   "michael": 219.55
+  },
+  "rv_river": {
+   "heart": 161.0,
+   "michael": 175.85
+  },
+  "rvo_daniel7": {
+   "heart": 242.0,
+   "michael": 265.62
+  },
+  "rvo_ezekiel1": {
+   "heart": 150.05,
+   "michael": 164.18
+  },
+  "rvo_passover": {
+   "heart": 127.28,
+   "michael": 139.12
+  },
+  "rvo_zechariah4": {
+   "heart": 165.45,
+   "michael": 181.65
+  },
+  "rvo_seed": {
+   "heart": 113.75,
+   "michael": 124.58
+  },
+  "rvo_isaiah65": {
+   "heart": 111.53,
+   "michael": 121.4
+  },
+  "rvo_ezekiel47": {
+   "heart": 166.35,
+   "michael": 181.93
+  },
+  "ez_call": {
+   "heart": 137.43,
+   "michael": 149.65
+  },
+  "ez_watchman": {
+   "heart": 179.72,
+   "michael": 197.3
+  },
+  "ez_siege": {
+   "heart": 124.6,
+   "michael": 135.88
+  },
+  "ez_glory_departs": {
+   "heart": 174.45,
+   "michael": 191.8
+  },
+  "ez_new_heart": {
+   "heart": 189.68,
+   "michael": 210.0
+  },
+  "ez_foundling": {
+   "heart": 119.97,
+   "michael": 132.6
+  },
+  "ez_twig": {
+   "heart": 106.9,
+   "michael": 117.05
+  },
+  "ez_responsibility": {
+   "heart": 133.9,
+   "michael": 147.25
+  },
+  "ez_whose_right": {
+   "heart": 120.58,
+   "michael": 129.9
+  },
+  "ez_fall_reported": {
+   "heart": 134.07,
+   "michael": 147.68
+  },
+  "ez_shepherd": {
+   "heart": 197.9,
+   "michael": 215.68
+  },
+  "ez_dry_bones": {
+   "heart": 131.03,
+   "michael": 144.7
+  },
+  "ez_two_sticks": {
+   "heart": 182.15,
+   "michael": 199.55
+  },
+  "ez_gog": {
+   "heart": 233.07,
+   "michael": 255.88
+  },
+  "ez_temple": {
+   "heart": 264.32,
+   "michael": 289.18
+  },
+  "ez_glory_returns": {
+   "heart": 184.23,
+   "michael": 201.63
+  },
+  "ez_river": {
+   "heart": 168.07,
+   "michael": 184.32
+  },
+  "ez_lord_there": {
+   "heart": 102.42,
+   "michael": 113.17
+  },
+  "ezn_jn10": {
+   "heart": 112.58,
+   "michael": 122.45
+  },
+  "ezn_jn3": {
+   "heart": 114.12,
+   "michael": 126.35
+  },
+  "ezn_jn7": {
+   "heart": 116.38,
+   "michael": 128.07
+  },
+  "ezn_jn1": {
+   "heart": 110.47,
+   "michael": 119.83
+  },
+  "ezn_rev20": {
+   "heart": 127.1,
+   "michael": 138.43
+  },
+  "ezn_rev21": {
+   "heart": 217.3,
+   "michael": 238.62
+  },
+  "k1_solomon_throne": {
+   "heart": 176.45,
+   "michael": 194.55
+  },
+  "k1_wisdom": {
+   "heart": 223.18,
+   "michael": 244.32
+  },
+  "k1_temple": {
+   "heart": 232.8,
+   "michael": 256.55
+  },
+  "k1_sheba": {
+   "heart": 134.72,
+   "michael": 147.53
+  },
+  "k1o_kings_law": {
+   "heart": 164.57,
+   "michael": 180.82
+  },
+  "k1_heart_turned": {
+   "heart": 275.8,
+   "michael": 302.48
+  },
+  "k1_division": {
+   "heart": 142.2,
+   "michael": 156.6
+  },
+  "k1_calves": {
+   "heart": 124.2,
+   "michael": 137.03
+  },
+  "k1_ahab": {
+   "heart": 150.9,
+   "michael": 165.75
+  },
+  "k1_elijah_widow": {
+   "heart": 195.88,
+   "michael": 216.35
+  },
+  "k1_carmel": {
+   "heart": 162.85,
+   "michael": 178.38
+  },
+  "k1_horeb": {
+   "heart": 162.8,
+   "michael": 179.0
+  },
+  "k1_naboth": {
+   "heart": 151.85,
+   "michael": 168.03
+  },
+  "k1_micaiah": {
+   "heart": 138.9,
+   "michael": 152.2
+  },
+  "k1n_mt12": {
+   "heart": 116.92,
+   "michael": 128.72
+  },
+  "k1n_lk4": {
+   "heart": 101.53,
+   "michael": 111.38
+  },
+  "k1n_jas5": {
+   "heart": 109.6,
+   "michael": 120.75
+  },
+  "k1n_rom11": {
+   "heart": 104.05,
+   "michael": 114.38
+  },
+  "k1n_temple": {
+   "heart": 131.3,
+   "michael": 143.1
+  },
+  "k1n_mt1": {
+   "heart": 121.88,
+   "michael": 133.45
+  },
+  "k2_chariot": {
+   "heart": 161.53,
+   "michael": 176.25
+  },
+  "k2_shunammite": {
+   "heart": 113.1,
+   "michael": 123.5
+  },
+  "k2_loaves": {
+   "heart": 87.25,
+   "michael": 94.62
+  },
+  "k2_naaman": {
+   "heart": 111.75,
+   "michael": 122.08
+  },
+  "k2_dothan": {
+   "heart": 85.95,
+   "michael": 93.42
+  },
+  "k2_jehu": {
+   "heart": 112.78,
+   "michael": 124.2
+  },
+  "k2_joash": {
+   "heart": 137.57,
+   "michael": 151.05
+  },
+  "k2_samaria_falls": {
+   "heart": 117.72,
+   "michael": 129.47
+  },
+  "k2_hezekiah": {
+   "heart": 125.78,
+   "michael": 139.47
+  },
+  "k2_manasseh": {
+   "heart": 129.82,
+   "michael": 143.3
+  },
+  "k2_josiah": {
+   "heart": 164.3,
+   "michael": 180.0
+  },
+  "k2_jerusalem_falls": {
+   "heart": 176.0,
+   "michael": 194.45
+  },
+  "k2_jehoiachin": {
+   "heart": 173.95,
+   "michael": 191.55
+  },
+  "k2n_lk4": {
+   "heart": 87.88,
+   "michael": 96.65
+  },
+  "k2n_lk7": {
+   "heart": 107.15,
+   "michael": 117.28
+  },
+  "k2n_mt14": {
+   "heart": 92.78,
+   "michael": 100.65
+  },
+  "k2n_lk1": {
+   "heart": 145.47,
+   "michael": 160.28
+  },
+  "k2n_mt17": {
+   "heart": 136.35,
+   "michael": 149.03
+  },
+  "k2n_mt1": {
+   "heart": 119.03,
+   "michael": 130.83
+  }
+ }
+}
